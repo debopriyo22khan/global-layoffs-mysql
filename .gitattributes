@@ -1,0 +1,5 @@
+*.csv -text
+*.sql text eol=lf
+sql/run_all.sql linguist-generated=true
+index.html linguist-generated=true
+*.bim linguist-generated=true

@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Global layoffs</title>
+<style>
+:root{--ink:#132e39;--sub:#516773;--line:#d8e2e6;--accent:#ad4a28;--pale:#ffe7d8;--deep:#422d2d}
+*{box-sizing:border-box}body{margin:0;background:#f4f6f7;color:var(--ink);font:14px/1.5 "Segoe UI",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main,header>div{width:min(1220px,94%);margin:auto}
+header{background:var(--deep);color:white;padding:25px 0 30px}header>div,.tools,.top,.actions,#pages{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+header p{margin:0;color:#dbe5ed}header small,.kicker{text-transform:uppercase;font-weight:700;font-size:11px;letter-spacing:1.8px}
+header small{display:flex;align-items:center;gap:9px;color:white}header svg{width:25px;height:25px}h1{margin:10px 0 4px;font-size:clamp(28px,4vw,40px);letter-spacing:-1.2px;line-height:1.14}
+h2{font-size:18px;letter-spacing:-.45px;margin:0}p{margin:5px 0 16px}button,select,input{font:inherit;font-size:14px;border:1px solid #c9d6da;background:#fff;color:var(--ink);border-radius:7px;padding:9px 12px;min-height:40px;max-width:100%}button,select{cursor:pointer}button{font-weight:600}button:hover,button:focus-visible{border-color:var(--accent);background:var(--pale);color:var(--ink)}button:disabled{opacity:.45;cursor:default}header button{color:white;background:transparent;border-color:#ffffff80}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #dca234}
+nav{display:flex;align-items:flex-end;gap:12px;flex-wrap:wrap;margin:20px 0}
+label{flex:1;min-width:145px;color:var(--sub);font-size:12px;font-weight:600}select{display:block;width:100%;margin-top:4px;font-weight:400}
+#stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+article,section{border:1px solid var(--line);border-radius:12px;background:white;min-width:0;padding:20px}
+article{padding:18px 20px}article b{display:block;font-size:clamp(21px,2.6vw,34px);letter-spacing:-1.2px;color:var(--ink);line-height:1.4}
+article:first-child{background:var(--pale);border-color:transparent}article span{font-weight:600;font-size:13px}
+small,section p,footer{color:var(--sub);font-size:13px}aside{border-left:4px solid var(--accent);background:white;padding:13px 17px;margin:16px 0}
+#charts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;margin-bottom:16px}
+.bar{display:grid;align-items:center;grid-template-columns:minmax(100px,1.25fr) 1.6fr auto;gap:13px;margin:14px 0}
+.bar span{overflow-wrap:anywhere;font-weight:600}.bar small{display:block;font-weight:400;font-size:12px}.bar b{text-align:right;min-width:65px}
+.track{border-radius:4px;height:12px;background:#edf1f3;overflow:hidden}.track i{display:block;height:100%;background:var(--accent);border-radius:4px}
+section:nth-child(even) .track i{background:#4769a4}
+.plot{display:flex;align-items:stretch;height:190px;gap:clamp(1px,.25vw,4px);margin:24px 0 5px;background:repeating-linear-gradient(to bottom,#e8edf0 0 1px,transparent 1px 25%)}
+.plot button{display:flex;align-items:flex-end;min-width:0;flex:1;padding:0;border:0;background:transparent;border-radius:0}
+.plot i{width:100%;background:var(--accent);border-radius:3px 3px 0 0}
+.plot button:hover i,.plot button:focus i,.plot button.active i{background:#d17b30}
+.axis{display:flex;justify-content:space-between;color:var(--sub);font-size:12px}.call{background:#f2f6f7;padding:10px 13px;margin-top:12px;border-radius:6px}
+.scroller{overflow:auto;margin-top:12px}table{border-collapse:collapse;width:100%;text-align:left;font-size:13px;white-space:nowrap}
+th,td{border-bottom:1px solid #e3eaed;padding:10px 12px}th{color:var(--sub);background:#f4f7f8}td{max-width:360px;white-space:normal;min-width:78px}tr:hover{background:var(--pale)}
+input{width:210px}#pages{margin-top:14px}#pages span{color:var(--sub)}footer{padding:22px 2px 35px}
+@media(max-width:780px){#stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}#charts{grid-template-columns:1fr}article,section{padding:14px}.bar{gap:7px;font-size:13px}.actions{width:100%}label{min-width:135px}header{padding:20px 0}.tools{gap:8px}nav{gap:9px}input{max-width:100%}.plot{height:145px}}
+@media print{header{background:white;color:black}header p,header small{color:#333}#records,button:not(.plot button){display:none}section{break-inside:avoid}*{print-color-adjust:exact}}
+</style>
+</head><body>
+<header><div><div><small><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M3 26V15h6v11zM12 26V9h6v17zM21 26V3h6v23z" fill="currentColor"/></svg>03   /   Workforce reports    •    2020–2023</small>
+<h1>Global layoffs</h1><p>Trace reported job losses from monthly totals back to individual events.</p></div>
+<button id="example">Trace undated records &nbsp; ↗</button></div></header>
+<main>
+<nav aria-label="Filter data" id="filters"><button id="reset">Reset</button></nav>
+<div id="stats" aria-live="polite"></div><aside id="insight"></aside>
+<div id="charts"></div>
+<section id="records"><div class="top"><h2>Event ledger</h2><div class="tools">
+<input type="search" id="search" aria-label="Search visible record fields" placeholder="Search these records">
+<button id="save">Export CSV ↓</button></div></div>
+<div class="scroller"><table><thead id="head"></thead><tbody id="body"></tbody></table></div>
+<div id="pages"><span id="count"></span><div><button id="prev">Previous</button> <button id="next">Next</button></div></div></section>
+<footer>Coverage runs from 11 March 2020 to 6 March 2023. Missing counts remain unknown. Workforce share is a fraction of the company workforce. &nbsp; Search and export apply to the table. Top filters update the entire report.</footer>
+</main><script>
+'use strict';
+const data=/*DATA*/;
+const el=id=>document.getElementById(id);
+const text=v=>String(v).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const number=n=>n.toLocaleString('en-US'), percent=v=>(100*v).toFixed(2)+'%';
+const cash=n=>n.toLocaleString('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0});
+const sum=(rows,key)=>rows.reduce((s,r)=>s+Number(r[key]),0);
+function group(rows,key){
+ const m=new Map();
+ for(const r of rows){const v=r[key];if(!m.has(v))m.set(v,[]);m.get(v).push(r)}
+ return Array.from(m).sort((a,b)=>a[0].localeCompare(b[0],'en',{numeric:true}));
+}
+function bars(title,caption,items,limit=1){
+ return '<section><h2>'+title+'</h2><p>'+caption+'</p>'+items.map(([label,n,formatted,extra])=>
+ '<div class="bar"><span>'+text(label)+'<small>'+text(extra)+'</small></span><div class="track"><i style="width:'+
+ (100*n/(limit||1))+'%"></i></div><b>'+text(formatted)+'</b></div>').join('')+'</section>'
+}
+function timeline(title,points,format){
+ if(!points.length)return '<section><h2>'+title+'</h2><p>No dated records in this selection.</p></section>';
+ const peak=Math.max(...points.map(p=>p[1])), message=p=>p[0]+' · '+p[2];
+ const items=points.map(([month,value,desc])=>'<button class="period" title="'+text(month+' · '+desc)+
+ '" aria-label="'+text(month+' · '+desc)+'"><i style="height:'+100*value/(peak||1)+'%"></i></button>').join('');
+ return '<section><h2>'+title+'</h2><p>Peak '+format(peak)+' · Select a bar to inspect the month.</p><div class="plot">'+
+ items+'</div><div class="axis"><span>'+points[0][0]+'</span><span>'+points.at(-1)[0]+
+ '</span></div><div id="periodInfo" class="call" aria-live="polite">'+text(message(points.find(p=>p[1]===peak)))+'</div></section>'
+}
+function monthly(rows,key,year,makePoint){
+ const map=new Map(group(rows.filter(r=>r.ym), 'ym'));
+ if(!map.size)return [];
+ const months=group(data.filter(r=>r.ym&&(!year||r.yr===year)),'ym').map(p=>p[0]);
+ return months.map(m=>[m,sum(map.get(m)||[],key),makePoint(map.get(m)||[])])
+}
+/*APP*/
+let filtered=[],found=[],page=0;
+const size=10,choices={};
+for(const [key,title] of filters){
+ const l=document.createElement('label'),s=document.createElement('select');
+ l.textContent=title;s.id='filter_'+key;s.add(new Option('All',''));
+ for(const [name] of group(data,key))s.add(new Option(name,name));
+ l.append(s);el('filters').insertBefore(l,el('reset'));choices[key]=s;
+ s.onchange=update;
+}
+function apply(values={}){
+ for(const [k,s] of Object.entries(choices))s.value=values[k]||'';
+ update()
+}
+function update(){
+ const values=Object.fromEntries(Object.entries(choices).map(([k,s])=>[k,s.value]));
+ filtered=data.filter(r=>Object.entries(values).every(([k,v])=>!v||r[k]===v));
+ const report=filtered.length?calculate(filtered,values):{stats:[],charts:'',note:'No records match. Reset the filters or choose another group.'};
+ el('stats').innerHTML=report.stats.map(([k,v,hint])=>'<article><span>'+k+'</span><b>'+text(v)+'</b><small>'+text(hint)+'</small></article>').join('');
+ el('charts').innerHTML=report.charts;el('insight').textContent=report.note;
+ document.querySelectorAll('.period').forEach(b=>{
+  b.onmouseenter=b.onfocus=b.onclick=()=>{document.querySelectorAll('.period').forEach(s=>s.classList.remove('active'));b.classList.add('active');el('periodInfo').textContent=b.title}
+ });
+ el('search').value='';search()
+}
+function search(){
+ page=0;
+ const term=el('search').value.trim().toLowerCase();
+ found=filtered.filter(r=>!term||columns.some(([k])=>String(r[k]).toLowerCase().includes(term)));
+ renderPage()
+}
+function renderPage(){
+ const start=page*size;
+ el('body').innerHTML=found.slice(start,start+size).map(r=>'<tr>'+columns.map(([k])=>'<td>'+text(r[k]||'—')+'</td>').join('')+'</tr>').join('');
+ el('count').textContent=found.length?number(start+1)+'–'+number(Math.min(start+size,found.length))+' of '+number(found.length):'No matching records';
+ el('prev').disabled=!page;el('next').disabled=start+size>=found.length;el('save').disabled=!found.length
+}
+function download(){
+ const quote=value=>{
+  let s=String(value);
+  if(/^[=+@-]/.test(s)&&!Number.isFinite(Number(s)))s="'"+s;
+  return '"'+s.replaceAll('"','""')+'"';
+ };
+ const rows=[columns.map(([_,v])=>v),...found.map(r=>columns.map(([k])=>r[k]))];
+ const csv=rows.map(row=>row.map(quote).join(',')).join('\r\n');
+ const link=document.createElement('a');link.download='selection.csv';
+ link.href=URL.createObjectURL(new Blob(['\ufeff'+csv],{type:'text/csv;charset=utf-8'}));
+ link.click();setTimeout(()=>URL.revokeObjectURL(link.href),1000)
+}
+el('reset').onclick=()=>apply();el('example').onclick=()=>apply(example);
+el('search').oninput=search;el('prev').onclick=()=>{page--;renderPage()};
+el('next').onclick=()=>{page++;renderPage()};el('save').onclick=download;
+el('head').innerHTML='<tr>'+columns.map(([_,v])=>'<th>'+text(v)+'</th>').join('')+'</tr>';
+update()
+</script></body></html>

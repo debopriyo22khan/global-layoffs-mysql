@@ -1,0 +1,1996 @@
+source_id,company,city,country,industry,inferred,event_day,jobs,workforce_share,stage_name,funds_m
+1,Atlassian,Sydney,Australia,Other,0,2023-03-06,500,0.050000,Post-IPO,210.000
+2,SiriusXM,New York City,United States,Media,0,2023-03-06,475,0.080000,Post-IPO,525.000
+3,Alerzo,Ibadan,Nigeria,Retail,0,2023-03-06,400,,Series B,16.000
+4,UpGrad,Mumbai,India,Education,0,2023-03-06,120,,Unknown,631.000
+5,Loft,Sao Paulo,Brazil,Real Estate,0,2023-03-03,340,0.150000,Unknown,788.000
+6,Embark Trucks,SF Bay Area,United States,Transportation,0,2023-03-03,230,0.700000,Post-IPO,317.000
+7,Lendi,Sydney,Australia,Real Estate,0,2023-03-03,100,,Unknown,59.000
+8,UserTesting,SF Bay Area,United States,Marketing,0,2023-03-03,63,,Acquired,152.000
+9,Airbnb,SF Bay Area,United States,Travel,1,2023-03-03,30,,Post-IPO,6400.000
+12,Zscaler,SF Bay Area,United States,Security,0,2023-03-02,177,0.030000,Post-IPO,148.000
+13,MasterClass,SF Bay Area,United States,Education,0,2023-03-02,79,,Series E,461.000
+14,Ambev Tech,Blumenau,Brazil,Food,0,2023-03-02,50,,Acquired,
+15,Fittr,Pune,India,Fitness,0,2023-03-02,30,0.110000,Series A,13.000
+16,CNET,SF Bay Area,United States,Media,0,2023-03-02,12,0.100000,Acquired,20.000
+18,Kandela,Los Angeles,United States,Consumer,0,2023-03-02,,1.000000,Acquired,
+20,Thoughtworks,Chicago,United States,Other,0,2023-03-01,500,0.040000,Post-IPO,748.000
+21,iFood,Sao Paulo,Brazil,Food,0,2023-03-01,355,0.060000,Subsidiary,2100.000
+22,Color Health,SF Bay Area,United States,Healthcare,0,2023-03-01,300,,Series E,482.000
+23,Waymo,SF Bay Area,United States,Transportation,0,2023-03-01,209,0.080000,Subsidiary,5500.000
+24,PayFit,Paris,France,HR,0,2023-03-01,200,0.200000,Series E,495.000
+25,Yellow.ai,SF Bay Area,United States,Support,0,2023-03-01,200,,Series C,102.000
+26,Sonder,SF Bay Area,United States,Travel,0,2023-03-01,100,0.140000,Post-IPO,839.000
+27,Protego Trust Bank,Seattle,United States,Crypto,0,2023-03-01,,0.500000,Series A,70.000
+28,Electronic Arts,Baton Rouge,United States,Consumer,0,2023-02-28,200,,Post-IPO,2.000
+29,Eventbrite,SF Bay Area,United States,Consumer,0,2023-02-28,80,0.080000,Post-IPO,557.000
+30,DUX Education,Bengaluru,India,Education,0,2023-02-28,,1.000000,Unknown,
+31,MeridianLink,Los Angeles,United States,Finance,0,2023-02-28,,0.090000,Post-IPO,485.000
+32,Sono Motors,Munich,Germany,Transportation,0,2023-02-27,300,,Post-IPO,126.000
+33,Cerebral,SF Bay Area,United States,Healthcare,0,2023-02-27,285,0.150000,Series C,462.000
+34,Amount,Chicago,United States,Finance,0,2023-02-27,130,0.250000,Unknown,283.000
+35,Palantir,Denver,United States,Data,0,2023-02-27,75,0.020000,Post-IPO,3000.000
+36,Outreach,Seattle,United States,Sales,0,2023-02-27,70,0.070000,Series G,489.000
+37,Stytch,SF Bay Area,United States,Security,0,2023-02-27,19,0.250000,Series B,126.000
+38,BitSight,Tel Aviv,Israel,Security,0,2023-02-26,40,,Unknown,401.000
+39,Twitter,SF Bay Area,United States,Consumer,0,2023-02-25,200,0.100000,Post-IPO,12900.000
+40,Ericsson,Stockholm,Sweden,Other,0,2023-02-24,8500,0.080000,Post-IPO,663.000
+41,SAP Labs,Bengaluru,India,Other,0,2023-02-24,300,,Subsidiary,1300.000
+42,Velodyne Lidar,SF Bay Area,United States,Transportation,0,2023-02-24,220,,Acquired,575.000
+43,Medallia,SF Bay Area,United States,Support,0,2023-02-24,59,,Acquired,325.000
+44,Eat Just,SF Bay Area,United States,Food,0,2023-02-24,40,,Unknown,465.000
+45,Lucira Health,SF Bay Area,United States,Healthcare,0,2023-02-24,26,,Post-IPO,132.000
+46,Stax,Orlando,United States,Finance,0,2023-02-24,24,,Series D,263.000
+47,Poshmark,SF Bay Area,United States,Retail,0,2023-02-24,,0.020000,Acquired,153.000
+48,Merative,Ann Arbor,United States,Healthcare,0,2023-02-23,200,0.100000,Acquired,
+49,OneFootball,Berlin,Germany,Marketing,0,2023-02-23,150,0.320000,Series D,442.000
+50,The Iconic,Sydney,Australia,Retail,0,2023-02-23,69,0.060000,Unknown,
+51,EVgo,Los Angeles,United States,Transportation,0,2023-02-23,40,,Post-IPO,400.000
+52,StrongDM,SF Bay Area,United States,Infrastructure,0,2023-02-23,40,,Series B,76.000
+53,Dapper Labs,Vancouver,United States,Crypto,0,2023-02-23,,0.200000,Series D,607.000
+54,Messari,New York City,United States,Crypto,0,2023-02-23,,0.150000,Series B,61.000
+55,Vibrent Health,Washington D.C.,United States,Healthcare,0,2023-02-23,,0.130000,Unknown,
+56,Synamedia,London,United Kingdom,Media,0,2023-02-22,200,0.120000,Unknown,
+57,TaskUs,San Antonio,United States,Support,0,2023-02-22,186,,Post-IPO,279.000
+59,Immutable,Sydney,Australia,Crypto,0,2023-02-22,,0.110000,Series C,279.000
+60,Jounce Therapeutics,Boston,United States,Healthcare,0,2023-02-22,,0.570000,Acquired,194.000
+61,Locomation,Pittsburgh,United States,Transportation,0,2023-02-22,,1.000000,Seed,57.000
+62,Polygon,Bengaluru,India,Crypto,0,2023-02-21,100,0.200000,Unknown,451.000
+63,Crunchyroll,Tokyo,Japan,Media,0,2023-02-21,85,,Unknown,26.000
+64,Ethos Life,SF Bay Area,United States,Finance,0,2023-02-21,50,,Series D,406.000
+65,Bolt,Lagos,Nigeria,Transportation,0,2023-02-21,17,,Series F,
+70,MyGate,Bengaluru,India,Other,0,2023-02-20,200,0.300000,Series B,79.000
+71,Fireblocks,New York City,United States,Crypto,0,2023-02-20,30,0.050000,Series E,1000.000
+72,Kinde,Sydney,Australia,Other,0,2023-02-20,8,0.280000,Seed,10.000
+73,Fipola,Chennai,United States,Food,0,2023-02-20,,1.000000,Series A,9.000
+74,HP,Tel Aviv,Israel,Hardware,0,2023-02-19,100,,Post-IPO,4200.000
+75,Tencent,Shenzhen,China,Consumer,0,2023-02-17,300,,Post-IPO,12600.000
+76,Evernote,SF Bay Area,United States,Consumer,0,2023-02-17,129,,Acquired,290.000
+77,Chipper Cash,SF Bay Area,United States,Finance,0,2023-02-17,100,0.330000,Series C,302.000
+80,DocuSign,SF Bay Area,United States,Sales,0,2023-02-16,680,0.100000,Post-IPO,536.000
+81,Pico Interactive,SF Bay Area,United States,Other,0,2023-02-16,400,0.200000,Acquired,62.000
+82,The RealReal,SF Bay Area,United States,Retail,0,2023-02-16,230,0.070000,Post-IPO,356.000
+83,Smartsheet,Seattle,United States,Other,0,2023-02-16,85,0.030000,Post-IPO,152.000
+85,Wix,Tel Aviv,Israel,Marketing,0,2023-02-15,370,0.060000,Post-IPO,58.000
+86,ServiceTitan,Los Angeles,United States,Sales,0,2023-02-15,221,0.080000,Series G,1100.000
+87,Neon,Sao Paulo,Brazil,Finance,0,2023-02-15,210,0.090000,Series D,720.000
+88,Jellysmack,Paris,France,Media,0,2023-02-15,208,,Series C,22.000
+89,DigitalOcean,New York City,United States,Infrastructure,0,2023-02-15,200,0.110000,Post-IPO,491.000
+90,Sprinklr,New York City,United States,Support,0,2023-02-15,100,0.040000,Post-IPO,429.000
+91,Betterment,New York City,United States,Finance,0,2023-02-15,28,,Series F,435.000
+93,Milkrun,Sydney,Australia,Food,0,2023-02-15,,0.200000,Series A,86.000
+94,Momentive,SF Bay Area,United States,Marketing,0,2023-02-15,,0.140000,Post-IPO,1100.000
+97,Tackle,Boise,United States,Other,0,2023-02-15,,0.150000,Series C,148.000
+98,Vicarious Surgical,Boston,United States,Healthcare,0,2023-02-15,,0.140000,Post-IPO,185.000
+99,CommerceHub,Albany,United States,Retail,0,2023-02-14,371,0.310000,Acquired,
+100,HackerEarth,SF Bay Area,United States,HR,0,2023-02-14,,0.080000,Series B,11.000
+101,PhableCare,Bengaluru,India,Healthcare,0,2023-02-14,,0.700000,Series B,40.000
+102,Udemy,SF Bay Area,United States,Education,0,2023-02-14,,0.100000,Post-IPO,311.000
+103,Twilio,SF Bay Area,United States,Other,0,2023-02-13,1500,0.170000,Post-IPO,614.000
+104,Electric,New York City,United States,Other,0,2023-02-13,141,0.250000,Series D,212.000
+105,EMX Digital,New York City,United States,Marketing,0,2023-02-13,100,1.000000,Unknown,
+106,PetLove,Sao Paulo,Brazil,Retail,0,2023-02-13,94,,Series C,225.000
+107,iRobot,Boston,United States,Consumer,0,2023-02-13,85,0.070000,Acquired,30.000
+108,Collective Health,SF Bay Area,United States,Healthcare,0,2023-02-13,54,,Series F,719.000
+109,Magic Eden,SF Bay Area,United States,Crypto,0,2023-02-13,22,,Series B,170.000
+110,Casavo,Milan,Italy,Real Estate,0,2023-02-13,,0.300000,Unknown,708.000
+114,Moladin,Jakarta,Indonesia,Transportation,0,2023-02-12,360,0.110000,Series B,138.000
+115,TripleLift,New York City,United States,Marketing,0,2023-02-10,100,0.200000,Acquired,16.000
+116,TikTok India,Mumbai,India,Consumer,0,2023-02-10,40,,Acquired,9400.000
+118,Rigetti Computing,SF Bay Area,United States,Hardware,0,2023-02-10,,0.280000,Post-IPO,298.000
+119,Yahoo,SF Bay Area,United States,Consumer,0,2023-02-09,1600,0.200000,Acquired,6.000
+120,Misfits Market,Philadelphia,United States,Food,0,2023-02-09,649,0.330000,Series C,526.000
+121,Deliveroo,London,United Kingdom,Food,0,2023-02-09,350,0.090000,Post-IPO,1700.000
+122,Olive AI,Columbus,United States,Healthcare,0,2023-02-09,215,0.350000,Series H,856.000
+123,Oportun,SF Bay Area,United States,Finance,0,2023-02-09,155,0.100000,Post-IPO,566.000
+124,GitLab,SF Bay Area,United States,Product,0,2023-02-09,130,0.070000,Post-IPO,413.000
+125,Bark,New York City,United States,Retail,0,2023-02-09,126,0.120000,Post-IPO,
+126,Nomad Health,New York City,United States,Healthcare,0,2023-02-09,119,0.170000,Unknown,218.000
+127,Veriff,Tallinn,Estonia,Security,0,2023-02-09,66,0.120000,Series C,192.000
+128,REE Automotive,Tel Aviv,Israel,Transportation,0,2023-02-09,31,0.110000,Post-IPO,317.000
+129,GitHub,SF Bay Area,United States,Product,0,2023-02-09,,0.100000,Acquired,350.000
+131,WeTrade,Bengaluru,India,Crypto,0,2023-02-09,,1.000000,Unknown,
+132,GoDaddy,Phoenix,United States,Marketing,0,2023-02-08,530,0.080000,Post-IPO,800.000
+133,Affirm,SF Bay Area,United States,Finance,0,2023-02-08,500,0.190000,Post-IPO,1500.000
+134,Gusto,SF Bay Area,United States,HR,0,2023-02-08,126,0.050000,Series E,746.000
+135,Gong,SF Bay Area,United States,Sales,0,2023-02-08,80,0.070000,Series E,583.000
+136,Beam Benefits,Columbus,United States,Healthcare,0,2023-02-08,31,0.080000,Series E,168.000
+137,Equitybee,SF Bay Area,United States,Finance,0,2023-02-08,24,0.250000,Series B,85.000
+138,Baraja,Sydney,Australia,Transportation,0,2023-02-08,,0.750000,Unknown,63.000
+139,Koho,Toronto,Canada,Finance,0,2023-02-08,,0.140000,Series D,278.000
+140,Medly,New York City,United States,Healthcare,0,2023-02-08,,1.000000,Series C,100.000
+141,Nearmap,Sydney,Australia,Construction,0,2023-02-08,,0.200000,Acquired,15.000
+142,Zoom,SF Bay Area,United States,Other,0,2023-02-07,1300,0.150000,Post-IPO,276.000
+143,eBay,SF Bay Area,United States,Retail,0,2023-02-07,500,0.040000,Post-IPO,1200.000
+144,SecureWorks,Atlanta,United States,Security,0,2023-02-07,212,0.090000,Post-IPO,83.000
+145,Salesloft,Atlanta,United States,Sales,0,2023-02-07,100,0.100000,Acquired,245.000
+146,Openpay,Melbourne,Australia,Finance,0,2023-02-07,83,1.000000,Post-IPO,299.000
+147,LearnUpon,Dublin,Ireland,Education,0,2023-02-07,27,0.090000,Private Equity,56.000
+148,Sana Benefits,Austin,United States,HR,0,2023-02-07,,0.190000,Series B,106.000
+149,Dell,Austin,United States,Hardware,0,2023-02-06,6650,0.050000,Post-IPO,
+150,Loggi,Sao Paulo,Brazil,Logistics,0,2023-02-06,300,0.070000,Series F,507.000
+151,Catch.com.au,Melbourne,Australia,Retail,0,2023-02-06,100,,Acquired,80.000
+152,VinFast US,Los Angeles,United States,Transportation,0,2023-02-06,80,,Subsidiary,
+153,Drift,Boston,United States,Marketing,0,2023-02-06,59,,Acquired,107.000
+154,Pocket Aces,Mumbai,India,Media,0,2023-02-06,50,0.250000,Unknown,19.000
+155,Clari,SF Bay Area,United States,Sales,0,2023-02-06,20,,Series F,496.000
+157,Daraz,Singapore,Singapore,Retail,0,2023-02-06,,0.110000,Unknown,
+159,Kyruus,Boston,United States,Healthcare,0,2023-02-05,70,,Unknown,183.000
+160,Lightico,Tel Aviv,Israel,Finance,0,2023-02-05,20,0.250000,Series B,42.000
+161,FarEye,New Delhi,India,Logistics,0,2023-02-03,90,,Series E,150.000
+162,Protocol Labs,SF Bay Area,United States,Crypto,0,2023-02-03,89,0.200000,Unknown,10.000
+163,Finder,Sydney,Australia,Retail,0,2023-02-03,,0.150000,Unknown,30.000
+164,Byju's,Bengaluru,India,Education,0,2023-02-02,1500,,Private Equity,5500.000
+165,Okta,SF Bay Area,United States,Security,0,2023-02-02,300,0.050000,Post-IPO,1200.000
+166,Autodesk,SF Bay Area,United States,Other,0,2023-02-02,250,0.020000,Post-IPO,
+167,Mindstrong,SF Bay Area,United States,Healthcare,0,2023-02-02,127,,Series C,160.000
+168,NCC Group,Manchester,United Kingdom,Security,0,2023-02-02,125,0.070000,Post-IPO,
+169,Miro,SF Bay Area,United States,Other,0,2023-02-02,119,0.070000,Series C,476.000
+170,Getir,New York City,United States,Food,0,2023-02-02,100,,Series E,1800.000
+171,Highspot,Seattle,United States,Sales,0,2023-02-02,100,0.100000,Series F,644.000
+172,Bittrex,Seattle,United States,Crypto,0,2023-02-02,80,,Unknown,
+173,Snowplow,London,United States,Data,0,2023-02-02,40,,Series B,55.000
+174,Articulate,New York City,United States,Education,0,2023-02-02,38,,Series A,1500.000
+176,Getaround,SF Bay Area,United States,Transportation,0,2023-02-02,,0.100000,Post-IPO,948.000
+177,NCSoft,Seoul,South Korea,Consumer,0,2023-02-02,,0.200000,Post-IPO,240.000
+179,Splunk,SF Bay Area,United States,Data,0,2023-02-01,325,0.040000,Post-IPO,2400.000
+180,Pinterest,SF Bay Area,United States,Consumer,0,2023-02-01,150,,Post-IPO,1500.000
+181,DraftKings,Boston,United States,Consumer,0,2023-02-01,140,0.040000,Post-IPO,719.000
+182,Cyren,Washington D.C.,United States,Security,0,2023-02-01,121,,Post-IPO,161.000
+183,Workato,SF Bay Area,United States,Other,0,2023-02-01,90,0.100000,Series E,415.000
+184,VerticalScope,Toronto,Canada,Media,0,2023-02-01,60,0.220000,Post-IPO,
+185,Wheel,Austin,United States,Healthcare,0,2023-02-01,56,0.280000,Series C,215.000
+186,Chainalysis,New York City,United States,Crypto,0,2023-02-01,44,0.050000,Series F,536.000
+187,Appgate,Miami,United States,Security,0,2023-02-01,34,0.080000,Post-IPO,
+188,Exterro,Portland,United States,Legal,0,2023-02-01,24,0.030000,Private Equity,100.000
+189,TheSkimm,New York City,United States,Media,0,2023-02-01,17,0.100000,Series C,28.000
+191,Bustle Digital Group,New York City,United States,Media,0,2023-02-01,,0.080000,Series E,80.000
+192,Frequency Therapeutics,Boston,United States,Healthcare,0,2023-02-01,,0.500000,Post-IPO,76.000
+193,MariaDB,Helsinki,Finland,Data,0,2023-02-01,,0.080000,Post-IPO,245.000
+194,Match Group,New York City,United States,Consumer,0,2023-02-01,,0.080000,Post-IPO,
+197,Rivian,Detroit,United States,Transportation,0,2023-02-01,,0.060000,Post-IPO,10700.000
+198,PayPal,SF Bay Area,United States,Finance,0,2023-01-31,2000,0.070000,Post-IPO,216.000
+199,NetApp,SF Bay Area,United States,Data,0,2023-01-31,960,0.080000,Post-IPO,
+200,Workday,SF Bay Area,United States,HR,0,2023-01-31,525,0.030000,Post-IPO,230.000
+201,HubSpot,Boston,United States,Marketing,0,2023-01-31,500,0.070000,Post-IPO,100.000
+202,Upstart,SF Bay Area,United States,Finance,0,2023-01-31,365,0.200000,Post-IPO,144.000
+203,Software AG,Frankfurt,Germany,Data,0,2023-01-31,200,0.040000,Post-IPO,344.000
+204,Wish,SF Bay Area,United States,Retail,0,2023-01-31,150,0.170000,Post-IPO,1600.000
+205,Wefox,Berlin,Germany,Finance,0,2023-01-31,100,,Series D,1300.000
+206,Tilting Point,New York City,United States,Consumer,0,2023-01-31,60,0.140000,Unknown,235.000
+207,Gokada,Lagos,Nigeria,Transportation,0,2023-01-31,54,,Unknown,12.000
+208,AU10TIX,Tel Aviv,Israel,Security,0,2023-01-31,19,0.090000,Unknown,80.000
+209,National Instruments,Austin,United States,Hardware,0,2023-01-31,,0.040000,Post-IPO,
+210,OpenText,Waterloo,Canada,Data,0,2023-01-31,,0.080000,Post-IPO,1100.000
+211,Philips,Amsterdam,Netherlands,Healthcare,0,2023-01-30,6000,0.130000,Post-IPO,
+212,OLX Group,Amsterdam,Netherlands,Marketing,0,2023-01-30,1500,0.150000,Acquired,
+213,Arrival,London,United Kingdom,Transportation,0,2023-01-30,800,0.500000,Post-IPO,629.000
+214,Groupon,Chicago,United States,Retail,0,2023-01-30,500,,Post-IPO,1400.000
+215,Intel,SF Bay Area,United States,Hardware,0,2023-01-30,343,,Post-IPO,12.000
+216,Glovo,Barcelona,Spain,Food,0,2023-01-30,250,0.060000,Acquired,1200.000
+217,Delivery Hero,Berlin,Germany,Food,0,2023-01-30,156,0.040000,Post-IPO,9900.000
+218,Impossible Foods copy,SF Bay Area,United States,Food,0,2023-01-30,140,0.200000,Series H,1900.000
+219,Chrono24,Karlsruhe,Germany,Retail,0,2023-01-30,65,0.130000,Series C,205.000
+220,BM Technologies,Philadelphia,United States,Finance,0,2023-01-30,,0.250000,Post-IPO,
+223,Prime Trust,Las Vegas,United States,Crypto,0,2023-01-30,,0.330000,Series B,176.000
+224,Quantum SI,New Haven,United States,Healthcare,0,2023-01-30,,0.120000,Post-IPO,425.000
+227,Me Poupe,Sao Paulo,Brazil,Finance,0,2023-01-28,60,0.500000,Unknown,
+228,CoinTracker,SF Bay Area,United States,Crypto,0,2023-01-28,19,,Series A,101.000
+229,SSense,Montreal,Canada,Retail,0,2023-01-27,138,0.070000,Series A,
+230,DealShare,Bengaluru,India,Retail,0,2023-01-27,100,0.060000,Series E,390.000
+231,Ruggable,Los Angeles,United States,Retail,0,2023-01-27,100,,Seed,
+232,Synopsys,SF Bay Area,United States,Other,0,2023-01-27,100,,Post-IPO,
+233,Heycar,Berlin,Germany,Transportation,0,2023-01-27,73,,Unknown,
+234,Matrixport,Singapore,Singapore,Crypto,0,2023-01-27,29,0.100000,Series C,100.000
+235,Shakepay,Montreal,Canada,Crypto,0,2023-01-27,21,0.250000,Series A,45.000
+236,#Paid,Toronto,Canada,Marketing,0,2023-01-27,19,0.170000,Series B,21.000
+240,SAP,Walldorf,Germany,Other,0,2023-01-26,3000,0.030000,Post-IPO,1300.000
+241,Confluent,SF Bay Area,United States,Data,0,2023-01-26,221,0.080000,Post-IPO,455.000
+242,DriveWealth,Jersey City,United States,Finance,0,2023-01-26,,0.200000,Series D,550.000
+243,Mode Global,London,United Kingdom,Finance,0,2023-01-26,,1.000000,Post-IPO,
+244,Plus One Robotics,San Antonio,United States,Other,0,2023-01-26,,0.100000,Series B,43.000
+246,IBM,New York City,United States,Hardware,0,2023-01-25,3900,0.020000,Post-IPO,
+247,Lam Research,SF Bay Area,United States,Hardware,0,2023-01-25,1300,0.070000,Post-IPO,
+248,Shutterfly,SF Bay Area,United States,Retail,0,2023-01-25,360,,Acquired,50.000
+249,Luno,London,United Kingdom,Crypto,0,2023-01-25,330,0.350000,Acquired,13.000
+250,Clear Capital,Reno,United States,Real Estate,0,2023-01-25,250,0.250000,Unknown,
+251,Guardant Health,SF Bay Area,United States,Healthcare,0,2023-01-25,130,0.070000,Post-IPO,550.000
+252,SirionLabs,Seattle,United States,Legal,0,2023-01-25,130,0.150000,Series D,171.000
+253,Tier Mobility,Berlin,Germany,Transportation,0,2023-01-25,80,0.070000,Series D,646.000
+257,PagSeguro,Sao Paulo,Brazil,Finance,0,2023-01-25,,0.070000,Post-IPO,
+258,Prosus,Amsterdam,Netherlands,Other,0,2023-01-25,,0.300000,Unknown,
+259,Vacasa,Portland,United States,Travel,0,2023-01-24,1300,0.170000,Post-IPO,834.000
+260,Innovaccer,SF Bay Area,United States,Healthcare,0,2023-01-24,245,0.150000,Series E,379.000
+261,Bolt,SF Bay Area,United States,Finance,0,2023-01-24,50,0.100000,Series E,1300.000
+262,PartnerStack,Toronto,Canada,Sales,0,2023-01-24,40,0.200000,Series B,36.000
+263,Gitpod,Kiel,Germany,Product,0,2023-01-24,21,0.280000,Series A,41.000
+264,OFFOR Health,Columbus,United States,Healthcare,0,2023-01-24,16,,Series A,14.000
+265,Venngage,Toronto,Canada,Marketing,0,2023-01-24,11,0.200000,Unknown,
+266,CoachHub,Berlin,Germany,HR,0,2023-01-24,,0.100000,Series C,332.000
+267,Corvus Insurance,Boston,United States,Finance,0,2023-01-24,,0.140000,Series C,160.000
+269,PagerDuty,SF Bay Area,United States,Product,0,2023-01-24,,0.070000,Post-IPO,173.000
+270,Scoro,London,United Kingdom,HR,0,2023-01-24,,0.090000,Series B,23.000
+271,Spotify,Stockholm,Sweden,Media,0,2023-01-23,600,0.060000,Post-IPO,2100.000
+272,Uber Freight,SF Bay Area,United States,Logistics,0,2023-01-23,150,0.030000,Subsidiary,2700.000
+273,Inmobi,Bengaluru,India,Marketing,0,2023-01-23,50,,Unknown,320.000
+274,Innovid,New York City,United States,Marketing,0,2023-01-23,40,0.100000,Post-IPO,295.000
+275,Booktopia,Sydney,Australia,Retail,0,2023-01-23,30,,Series A,23.000
+276,Ermetic,SF Bay Area,United States,Security,0,2023-01-23,30,0.170000,Series B,97.000
+277,Namogoo,Tel Aviv,United States,Marketing,0,2023-01-23,20,0.150000,Series C,69.000
+278,Camp K12,Gurugram,India,Education,0,2023-01-23,,0.700000,Series A,16.000
+279,Gemini,New York City,United States,Crypto,0,2023-01-23,,0.100000,Unknown,423.000
+280,Yext,New York City,United States,Marketing,0,2023-01-23,,0.080000,Post-IPO,117.000
+282,Google,SF Bay Area,United States,Consumer,0,2023-01-20,12000,0.060000,Post-IPO,26.000
+283,Wayfair,Boston,United States,Retail,0,2023-01-20,1750,0.100000,Post-IPO,1700.000
+284,Swiggy,Bengaluru,India,Food,0,2023-01-20,380,0.060000,Unknown,3600.000
+285,MediBuddy,Bengaluru,India,Healthcare,0,2023-01-20,200,,Acquired,192.000
+286,Vox Media,Washington D.C.,United States,Media,0,2023-01-20,130,0.070000,Series F,307.000
+287,BitTorrent,SF Bay Area,United States,Infrastructure,0,2023-01-20,92,,Acquired,
+288,Karat,Seattle,United States,HR,0,2023-01-20,47,,Unknown,169.000
+289,Enjoei,Sao Paulo,Brazil,Retail,0,2023-01-20,31,0.100000,Unknown,14.000
+290,Edifecs,Seattle,United States,Healthcare,0,2023-01-20,30,,Unknown,1.000
+291,Citrine Informatics,SF Bay Area,United States,Data,0,2023-01-20,22,0.270000,Series C,64.000
+293,Cyteir Therapeutics,Boston,United States,Healthcare,0,2023-01-20,,0.700000,Series C,156.000
+297,Capital One,Washington D.C.,United States,Finance,0,2023-01-19,1100,,Post-IPO,
+298,Proterra,SF Bay Area,United States,Transportation,0,2023-01-19,300,,Post-IPO,1200.000
+299,WeWork,New York City,United States,Real Estate,0,2023-01-19,300,,Post-IPO,22200.000
+300,Hubilo,SF Bay Area,United States,Other,0,2023-01-19,115,0.350000,Series B,153.000
+301,Saks.com,New York City,United States,Retail,0,2023-01-19,100,0.050000,Unknown,965.000
+302,CS Disco,Austin,United States,Legal,0,2023-01-19,62,0.090000,Post-IPO,233.000
+303,Riot Games,Los Angeles,United States,Consumer,0,2023-01-19,46,,Acquired,21.000
+304,Hydrow,Boston,United States,Fitness,0,2023-01-19,30,,Series D,269.000
+305,Earth Rides,Nashville,United States,Transportation,0,2023-01-19,,1.000000,Unknown,2.000
+309,Magnite,Los Angeles,United States,Marketing,0,2023-01-19,,0.060000,Post-IPO,400.000
+310,Mudafy,Mexico City,United States,Real Estate,0,2023-01-19,,0.700000,Series A,13.000
+311,Personalis,SF Bay Area,United States,Healthcare,0,2023-01-19,,0.300000,Post-IPO,225.000
+312,Prisma,SF Bay Area,United States,Data,0,2023-01-19,,0.280000,Series B,56.000
+314,Wallbox,Barcelona,Spain,Energy,0,2023-01-19,,0.150000,Post-IPO,167.000
+315,Microsoft,Seattle,United States,Other,0,2023-01-18,10000,0.050000,Post-IPO,1.000
+316,Sophos,Oxford,United States,Security,0,2023-01-18,450,0.100000,Acquired,125.000
+317,Teladoc Health,New York City,United States,Healthcare,0,2023-01-18,300,0.060000,Post-IPO,172.000
+318,Vroom,New York City,United States,Transportation,0,2023-01-18,275,0.200000,Post-IPO,1300.000
+319,8x8,SF Bay Area,United States,Support,0,2023-01-18,155,0.070000,Post-IPO,253.000
+320,Pagaya,New York City,United States,Finance,0,2023-01-18,140,0.200000,Post-IPO,571.000
+321,Benevity,Calgary,Canada,Other,0,2023-01-18,137,0.140000,Unknown,69.000
+322,Inspirato,Denver,United States,Travel,0,2023-01-18,109,0.120000,Post-IPO,179.000
+323,Jumpcloud,Boulder,United States,Security,0,2023-01-18,100,0.120000,Series F,416.000
+324,nCino,Wilmington,United States,Finance,0,2023-01-18,100,0.070000,Post-IPO,1100.000
+325,Starry,Boston,United States,Other,0,2023-01-18,100,0.240000,Post-IPO,260.000
+326,Hootsuite,Vancouver,Canada,Marketing,0,2023-01-18,70,0.070000,Series C,300.000
+327,Clue,Berlin,Germany,Healthcare,0,2023-01-18,31,0.310000,Unknown,47.000
+328,Addepar,SF Bay Area,United States,Finance,0,2023-01-18,20,0.030000,Series F,491.000
+329,80 Acres Farms,Cincinnati,United States,Food,0,2023-01-18,,0.100000,Unknown,275.000
+330,Aiven,Helsinki,Finland,Infrastructure,0,2023-01-18,,0.200000,Series D,420.000
+331,Bally's Interactive,Providence,United States,Unclassified,0,2023-01-18,,0.150000,Post-IPO,946.000
+332,Betterfly,Santiago,Chile,Healthcare,0,2023-01-18,,0.300000,Series C,204.000
+336,Lucid Diagnostics,New York City,United States,Healthcare,0,2023-01-18,,0.200000,Post-IPO,
+338,Redbubble,Melbourne,Australia,Retail,0,2023-01-18,,0.140000,Post-IPO,55.000
+339,Lightspeed Commerce,Montreal,Canada,Retail,0,2023-01-17,300,0.100000,Post-IPO,1200.000
+340,Unity,SF Bay Area,United States,Other,0,2023-01-17,284,0.030000,Post-IPO,1300.000
+341,Britishvolt,London,United Kingdom,Transportation,0,2023-01-17,206,1.000000,Unknown,2400.000
+342,Clutch,Toronto,Canada,Transportation,0,2023-01-17,150,,Unknown,253.000
+343,Exotel,Bengaluru,India,Support,0,2023-01-17,142,0.150000,Series D,87.000
+344,Unico,Sao Paulo,Brazil,Other,0,2023-01-17,110,0.100000,Series D,336.000
+345,Tul,Bogota,Colombia,Construction,0,2023-01-17,100,,Series B,218.000
+346,American Robotics,Boston,United States,Other,0,2023-01-17,50,0.650000,Acquired,92.000
+347,Luxury Presence,Los Angeles,United States,Real Estate,0,2023-01-17,44,,Series B,31.000
+348,RingCentral,SF Bay Area,United States,Other,0,2023-01-17,30,,Post-IPO,44.000
+350,GoMechanic,Gurugram,India,Transportation,0,2023-01-17,,0.700000,Series C,54.000
+351,LiveVox,SF Bay Area,United States,Support,0,2023-01-17,,0.160000,Post-IPO,12.000
+356,PagBank,Sao Paulo,Brazil,Finance,0,2023-01-16,500,0.070000,Post-IPO,
+357,ShareChat,Bengaluru,India,Consumer,0,2023-01-16,500,0.200000,Series H,1700.000
+358,Gramophone,Indore,India,Food,0,2023-01-16,75,,Series B,17.000
+359,ClearCo,Toronto,Canada,Finance,0,2023-01-16,50,0.300000,Series C,698.000
+360,Dunzo,Bengaluru,India,Food,0,2023-01-16,,0.030000,Unknown,382.000
+361,Ignition,Sydney,Australia,Finance,0,2023-01-16,,0.100000,Series C,74.000
+362,Rebel Foods,Mumbai,India,Food,0,2023-01-16,,0.020000,Unknown,548.000
+363,Captain Fresh,Bengaluru,India,Food,0,2023-01-15,120,,Series C,126.000
+364,Snappy,New York City,United States,Marketing,0,2023-01-15,100,0.300000,Series C,104.000
+365,BharatAgri,Mumbai,India,Food,0,2023-01-15,40,0.430000,Series A,21.000
+366,DeHaat,Patna,India,Food,0,2023-01-15,,0.050000,Series E,254.000
+367,Black Shark,Shenzhen,China,Hardware,0,2023-01-13,900,,Unknown,
+368,Ola,Bengaluru,India,Transportation,0,2023-01-13,200,,Series J,5000.000
+369,Bonterra,Austin,United States,Other,0,2023-01-13,140,0.100000,Unknown,
+370,Vial,SF Bay Area,United States,Healthcare,0,2023-01-13,40,,Series B,101.000
+371,Arch Oncology,Brisbane,United States,Healthcare,0,2023-01-13,,1.000000,Series C,155.000
+375,Jellyfish,Boston,United States,Product,0,2023-01-13,,0.090000,Series C,114.000
+376,Lending Club,SF Bay Area,United States,Finance,0,2023-01-12,225,0.140000,Post-IPO,392.000
+377,SmartNews,Tokyo,United States,Media,0,2023-01-12,120,0.400000,Series F,410.000
+378,Skit.ai,Bengaluru,India,Support,0,2023-01-12,115,,Series B,28.000
+379,Pier,Sao Paulo,Brazil,Finance,0,2023-01-12,111,0.390000,Series B,42.000
+380,Blockchain.com,London,United Kingdom,Crypto,0,2023-01-12,110,0.280000,Series D,490.000
+381,Greenlight,Atlanta,United States,Finance,0,2023-01-12,104,0.210000,Series D,556.000
+382,Cashfree Payments,Bengaluru,India,Finance,0,2023-01-12,100,,Series B,41.000
+383,Mapbox,Washington D.C.,United States,Data,0,2023-01-12,64,,Unknown,334.000
+384,Definitive Healthcare,Boston,United States,Healthcare,0,2023-01-12,55,0.060000,Post-IPO,
+385,Akili Labs,Baltimore,United States,Healthcare,0,2023-01-12,46,0.300000,Seed,
+386,Career Karma,SF Bay Area,United States,Education,0,2023-01-12,22,,Series B,51.000
+387,Crypto.com,Singapore,United States,Crypto,0,2023-01-12,,0.200000,Unknown,
+388,Lattice,SF Bay Area,United States,HR,0,2023-01-12,,0.150000,Series F,328.000
+389,Life360,SF Bay Area,United States,Consumer,0,2023-01-12,,0.140000,Post-IPO,158.000
+390,Rock Content,Miami,United States,Marketing,0,2023-01-12,,0.150000,Series B,34.000
+391,Flexport,SF Bay Area,United States,Logistics,0,2023-01-11,640,0.200000,Series E,2400.000
+392,Qualtrics,Salt Lake City,United States,Other,0,2023-01-11,270,0.050000,Post-IPO,400.000
+393,Verily,SF Bay Area,United States,Healthcare,0,2023-01-11,250,0.150000,,3500.000
+394,Tipalti,SF Bay Area,United States,Finance,0,2023-01-11,123,0.110000,Series F,565.000
+395,Jumio,SF Bay Area,United States,Security,0,2023-01-11,100,0.060000,Private Equity,205.000
+396,CoinDCX,Mumbai,India,Crypto,0,2023-01-11,80,,Series D,244.000
+397,HashiCorp,SF Bay Area,United States,Security,0,2023-01-11,69,,Post-IPO,349.000
+398,Embark,Boston,United States,Healthcare,0,2023-01-11,41,,Series B,94.000
+399,Intrinsic,SF Bay Area,United States,Other,0,2023-01-11,40,0.200000,Acquired,
+400,Citizen,New York City,United States,Consumer,0,2023-01-11,33,,Series C,133.000
+401,Carta,SF Bay Area,United States,HR,0,2023-01-11,,0.100000,Series G,1100.000
+402,Limeade,Seattle,United States,HR,0,2023-01-11,,0.150000,Series C,33.000
+404,Paddle,London,United Kingdom,Finance,0,2023-01-11,,0.080000,Series D,293.000
+405,Coinbase,SF Bay Area,United States,Crypto,0,2023-01-10,950,0.200000,Post-IPO,549.000
+406,Informatica,SF Bay Area,United States,Data,0,2023-01-10,450,0.070000,Post-IPO,
+407,Blend,SF Bay Area,United States,Finance,0,2023-01-10,340,0.280000,Post-IPO,665.000
+408,Till Payments,Sydney,Australia,Finance,0,2023-01-10,120,,Series C,95.000
+409,ConsenSys,New York City,United States,Crypto,0,2023-01-10,100,0.110000,Series D,726.000
+410,ForeScout,SF Bay Area,United States,Security,0,2023-01-10,100,0.100000,Post-IPO,125.000
+411,Thinkific,Vancouver,Canada,Education,0,2023-01-10,76,0.190000,Post-IPO,22.000
+412,LEAD,Mumbai,India,Education,0,2023-01-10,60,,Series E,190.000
+413,Parler,Nashville,United States,Consumer,0,2023-01-10,60,0.750000,Series B,36.000
+414,GoBolt,Toronto,Canada,Logistics,0,2023-01-10,55,0.050000,Series C,178.000
+415,Relevel,Bengaluru,India,HR,0,2023-01-10,40,0.200000,,
+416,StreamElements,Tel Aviv,Israel,Media,0,2023-01-10,40,0.200000,Series B,111.000
+418,Beamery,London,United States,HR,0,2023-01-10,,0.120000,Series D,223.000
+420,Citrix,Miami,United States,Infrastructure,0,2023-01-10,,0.150000,Acquired,20.000
+421,Esper,Seattle,United States,Other,0,2023-01-10,,0.210000,Series A,10.000
+422,WHOOP,Boston,United States,Fitness,0,2023-01-10,,0.040000,Series F,404.000
+423,Fate Therapeutics,San Diego,United States,Healthcare,0,2023-01-09,315,0.570000,Post-IPO,1200.000
+425,Editas Medicine,Boston,United States,Healthcare,0,2023-01-09,,0.200000,Post-IPO,656.000
+426,Scale AI,SF Bay Area,United States,Data,0,2023-01-09,,0.200000,Series E,602.000
+427,Minute Media,London,United Kingdom,Media,0,2023-01-08,50,0.100000,Series I,160.000
+428,WalkMe,SF Bay Area,United States,Other,0,2023-01-08,43,0.030000,Post-IPO,307.000
+429,Huobi,Beijing,China,Crypto,0,2023-01-06,275,0.200000,Unknown,2.000
+430,Carbon Health,SF Bay Area,United States,Healthcare,0,2023-01-06,200,,Series D,522.000
+431,Bounce,Bengaluru,India,Transportation,0,2023-01-06,40,0.050000,Series D,214.000
+435,Lantern,Grand Rapids,United States,Retail,0,2023-01-06,,1.000000,Seed,40.000
+436,Mojo Vision,SF Bay Area,United States,Hardware,0,2023-01-06,,0.750000,Series B,204.000
+437,SuperRare,Wilmington,United States,Crypto,0,2023-01-06,,0.300000,Series A,9.000
+438,Cue,San Diego,United States,Healthcare,0,2023-01-05,388,,Post-IPO,999.000
+439,SoundHound,SF Bay Area,United States,Other,0,2023-01-05,200,0.500000,Post-IPO,326.000
+440,Socure,Reno,United States,Finance,0,2023-01-05,104,0.190000,Series E,646.000
+441,Genesis,New York City,United States,Crypto,0,2023-01-05,60,0.300000,Series A,
+442,Moglix,Singapore,Singapore,Retail,0,2023-01-05,40,0.020000,Series F,472.000
+443,Twitter,SF Bay Area,United States,Consumer,0,2023-01-05,40,,Post-IPO,12900.000
+444,Everlane,SF Bay Area,United States,Retail,0,2023-01-05,30,0.170000,Unknown,176.000
+445,Pecan AI,Tel Aviv,Israel,Data,0,2023-01-05,30,0.250000,Series C,116.000
+446,Personetics,New York City,United States,Support,0,2023-01-05,30,0.080000,Private Equity,178.000
+447,Twine Solutions,Tel Aviv,Israel,Hardware,0,2023-01-05,30,0.330000,Unknown,50.000
+448,UpScalio,Gurugram,India,Retail,0,2023-01-05,25,0.150000,Series B,62.000
+449,Attentive,New York City,United States,Marketing,0,2023-01-05,,0.150000,Series E,863.000
+452,Stitch Fix,SF Bay Area,United States,Retail,0,2023-01-05,,0.200000,Post-IPO,79.000
+453,TCR2,Boston,United States,Healthcare,0,2023-01-05,,0.400000,Post-IPO,173.000
+454,Amazon,Seattle,United States,Retail,0,2023-01-04,8000,0.020000,Post-IPO,108.000
+455,Salesforce,SF Bay Area,United States,Sales,0,2023-01-04,8000,0.100000,Post-IPO,65.000
+456,Astronomer,Cincinnati,United States,Data,0,2023-01-04,76,0.200000,Series C,282.000
+457,Kaltura,New York City,United States,Media,0,2023-01-04,75,0.110000,Post-IPO,166.000
+458,Augury,New York City,United States,Manufacturing,0,2023-01-04,20,0.050000,Series E,274.000
+459,Butterfly Network,Boston,United States,Healthcare,0,2023-01-04,,0.250000,Post-IPO,530.000
+460,Vimeo,New York City,United States,Consumer,0,2023-01-04,,0.110000,Post-IPO,450.000
+461,Wyre,SF Bay Area,United States,Crypto,0,2023-01-04,,1.000000,Unknown,29.000
+462,Pegasystems,Boston,United States,HR,0,2023-01-03,245,0.040000,Post-IPO,
+463,Uniphore,SF Bay Area,United States,Support,0,2023-01-03,76,0.100000,Series E,620.000
+464,Harappa,New Delhi,India,Education,0,2023-01-03,60,0.300000,Acquired,
+465,ByteDance,Shanghai,China,Consumer,0,2023-01-03,,0.100000,Unknown,9400.000
+466,Amdocs,St. Louis,United States,Support,0,2023-01-02,700,0.030000,Post-IPO,
+467,Bilibili,Shanghai,China,Media,0,2022-12-27,,0.300000,Post-IPO,3700.000
+468,Octopus Network,Beau Vallon,Seychelles,Crypto,0,2022-12-27,,0.400000,Series A,8.000
+469,PayU,Amsterdam,Netherlands,Finance,0,2022-12-26,150,0.060000,Acquired,
+470,Element,London,United Kingdom,Other,0,2022-12-25,,0.150000,Series B,96.000
+471,Willow,Sydney,Australia,Real Estate,0,2022-12-23,99,0.220000,Unknown,
+472,Back Market,Paris,France,Retail,0,2022-12-23,93,0.130000,Series E,1000.000
+473,Zoopla,London,United Kingdom,Real Estate,0,2022-12-23,50,,Series C,25.000
+474,Qualcomm,San Diego,United States,Hardware,0,2022-12-22,153,,Post-IPO,
+475,TuSimple,San Diego,United States,Transportation,0,2022-12-21,350,0.250000,Post-IPO,648.000
+476,Lendis,Berlin,Germany,Other,0,2022-12-21,,0.500000,Series A,90.000
+477,Chope,Singapore,Singapore,Food,0,2022-12-20,65,0.240000,Series E,50.000
+478,Briza,Toronto,Canada,Finance,0,2022-12-20,26,0.400000,Series A,10.000
+480,Zhihu,Beijing,China,Consumer,0,2022-12-20,,0.100000,Series F,892.000
+481,Homebot,Denver,United States,Real Estate,0,2022-12-19,18,0.130000,Acquired,4.000
+484,YourGrocer,Melbourne,Australia,Food,0,2022-12-19,,1.000000,Unknown,2.000
+485,Tomorrow,Hamburg,Germany,Finance,0,2022-12-16,30,0.250000,Unknown,29.000
+486,Revelate,Montreal,Canada,Data,0,2022-12-16,24,0.300000,Series A,26.000
+489,Improbable,London,United Kingdom,Other,0,2022-12-16,,0.100000,Unknown,704.000
+490,Modern Treasury,SF Bay Area,United States,Finance,0,2022-12-16,,0.180000,Series C,183.000
+491,Reach,Calgary,Canada,Retail,0,2022-12-16,,0.120000,Series A,30.000
+492,SonderMind,Denver,United States,Healthcare,0,2022-12-16,,0.150000,Series C,183.000
+493,BigCommerce,Austin,United States,Retail,0,2022-12-15,180,0.130000,Post-IPO,224.000
+494,Freshworks,SF Bay Area,United States,Support,0,2022-12-15,90,0.020000,Post-IPO,484.000
+495,LeafLink,New York City,United States,Other,0,2022-12-15,80,0.310000,Series C,379.000
+496,Workmotion,Berlin,United States,HR,0,2022-12-15,60,0.200000,Series B,76.000
+497,Apollo,SF Bay Area,United States,Product,0,2022-12-15,,0.150000,Series D,183.000
+498,JD.ID,Jakarta,Indonesia,Retail,0,2022-12-14,200,0.300000,Post-IPO,5100.000
+499,GoStudent,Vienna,Austria,Education,0,2022-12-14,100,,Series D,686.000
+500,Quanergy Systems,SF Bay Area,United States,Transportation,0,2022-12-14,72,,Post-IPO,175.000
+501,Headspace,Los Angeles,United States,Healthcare,0,2022-12-14,50,0.040000,Unknown,215.000
+502,ChowNow,Los Angeles,United States,Food,0,2022-12-14,40,0.100000,Series C,64.000
+504,Thumbtack,SF Bay Area,United States,Consumer,0,2022-12-13,160,0.140000,Series I,698.000
+505,Edgio,Phoenix,United States,Infrastructure,0,2022-12-13,95,0.100000,Post-IPO,462.000
+506,Komodo Health,SF Bay Area,United States,Healthcare,0,2022-12-13,78,0.090000,Series E,514.000
+507,Viant,Los Angeles,United States,Marketing,0,2022-12-13,46,0.130000,Post-IPO,
+509,Pluralsight,Salt Lake City,United States,Education,0,2022-12-12,400,0.200000,Acquired,192.000
+510,Freshly,Phoenix,United States,Food,0,2022-12-12,329,,Acquired,107.000
+511,Balto,St. Louis,United States,Sales,0,2022-12-12,35,,Series B,51.000
+513,Outschool,SF Bay Area,United States,Education,0,2022-12-10,43,0.250000,Series D,240.000
+514,Xentral,Munich,Germany,Product,0,2022-12-10,20,0.100000,Series B,94.000
+518,Playtika,Tel Aviv,Israel,Consumer,0,2022-12-09,600,0.150000,Post-IPO,
+519,Share Now,Berlin,Germany,Transportation,0,2022-12-09,150,0.360000,Acquired,
+520,Alice,Sao Paulo,Brazil,Healthcare,0,2022-12-09,113,0.160000,Series C,174.000
+521,Primer,London,United Kingdom,Finance,0,2022-12-09,85,0.330000,Series B,73.000
+522,OneFootball,Berlin,Germany,Marketing,0,2022-12-09,62,0.115000,Series D,442.000
+523,C2FO,Kansas City,United States,Finance,0,2022-12-09,20,0.020000,Series H,537.000
+524,Brodmann17,Tel Aviv,Israel,Other,0,2022-12-09,,1.000000,Series A,25.000
+525,Digital Surge,Brisbane,Australia,Crypto,0,2022-12-09,,1.000000,Unknown,
+527,ZenLedger,Seattle,United States,Crypto,0,2022-12-09,,0.100000,Series B,25.000
+528,Airtable,SF Bay Area,United States,Product,0,2022-12-08,254,0.200000,Series F,1400.000
+529,Swiggy,Bengaluru,India,Food,0,2022-12-08,250,0.030000,Unknown,3600.000
+530,Glints,Singapore,Singapore,HR,0,2022-12-08,198,0.180000,Series D,82.000
+531,Buser,Sao Paulo,Brazil,Transportation,0,2022-12-08,160,0.300000,Series C,138.000
+532,BlackLine,Los Angeles,United States,Finance,0,2022-12-08,95,0.050000,Private Equity,220.000
+533,Chrono24,Karlsruhe,Germany,Retail,0,2022-12-08,80,,Series C,205.000
+534,Otonomo,Tel Aviv,Israel,Transportation,0,2022-12-08,80,0.500000,Post-IPO,231.000
+535,TechTarget,Boston,United States,Marketing,0,2022-12-08,60,0.050000,Post-IPO,115.000
+536,Inscripta,Boulder,United States,Healthcare,0,2022-12-08,43,,Series E,459.000
+537,CyCognito,SF Bay Area,United States,Security,0,2022-12-08,30,0.150000,Series C,153.000
+538,Armis,SF Bay Area,United States,Security,0,2022-12-08,25,0.040000,Private Equity,537.000
+539,Bakkt,Atlanta,United States,Crypto,0,2022-12-08,,0.150000,Post-IPO,932.000
+540,Blue Apron,New York City,United States,Food,0,2022-12-08,,0.100000,Post-IPO,352.000
+543,Nerdy,St. Louis,United States,Education,0,2022-12-08,,0.170000,Post-IPO,150.000
+544,Vanta,SF Bay Area,United States,Security,0,2022-12-08,,0.140000,Series B,203.000
+545,Vedantu,Bengaluru,India,Education,0,2022-12-07,385,,Series E,292.000
+546,Loft,Sao Paulo,Brazil,Real Estate,0,2022-12-07,312,0.120000,Unknown,788.000
+547,Plaid,SF Bay Area,United States,Finance,0,2022-12-07,260,0.200000,Series D,734.000
+548,Motive,SF Bay Area,United States,Transportation,0,2022-12-07,237,0.060000,Series F,567.000
+549,Recur Forever,Miami,United States,Crypto,0,2022-12-07,235,,Series A,55.000
+550,Relativity,Chicago,United States,Legal,0,2022-12-07,150,0.100000,Private Equity,125.000
+551,Voi,Stockholm,United States,Transportation,0,2022-12-07,130,0.130000,Series D,515.000
+552,Integral Ad Science,New York City,United States,Marketing,0,2022-12-07,120,0.130000,Acquired,116.000
+553,Houzz,SF Bay Area,United States,Consumer,0,2022-12-07,95,0.080000,Series E,613.000
+554,Grover,Berlin,United States,Retail,0,2022-12-07,40,0.100000,Unknown,2300.000
+555,Lev,New York City,United States,Real Estate,0,2022-12-07,30,0.300000,Series B,114.000
+556,Lithic,New York City,United States,Finance,0,2022-12-07,27,0.180000,Series C,115.000
+557,CircleCI,SF Bay Area,United States,Product,0,2022-12-07,,0.170000,Series F,315.000
+558,Sayurbox,Jakarta,Indonesia,Food,0,2022-12-07,,0.050000,Series C,139.000
+560,Doma,SF Bay Area,United States,Finance,0,2022-12-06,515,0.400000,Post-IPO,679.000
+561,Intel,SF Bay Area,United States,Hardware,0,2022-12-06,201,,Post-IPO,12.000
+562,BuzzFeed,New York City,United States,Media,0,2022-12-06,180,0.120000,Post-IPO,696.000
+563,Weedmaps,Los Angeles,United States,Other,0,2022-12-06,175,0.250000,Acquired,
+564,Adobe,SF Bay Area,United States,Marketing,0,2022-12-06,100,,Post-IPO,2.000
+565,Chipper Cash,SF Bay Area,United States,Finance,0,2022-12-06,50,0.125000,Series C,302.000
+566,Stash,New York City,United States,Finance,0,2022-12-06,32,0.080000,Unknown,480.000
+567,Perimeter 81,Tel Aviv,Israel,Security,0,2022-12-06,20,0.080000,Series C,165.000
+568,Koinly,London,United Kingdom,Crypto,0,2022-12-06,16,0.140000,Unknown,
+569,Bridgit,Waterloo,Canada,Construction,0,2022-12-06,13,0.130000,Series B,36.000
+572,Nextiva,Phoenix,United States,Other,0,2022-12-06,,0.170000,Private Equity,200.000
+573,OneStudyTeam,Boston,United States,Healthcare,0,2022-12-06,,0.250000,Series D,479.000
+574,Zuora,SF Bay Area,United States,Finance,0,2022-12-06,,0.110000,Post-IPO,647.000
+575,Swyftx,Brisbane,Australia,Crypto,0,2022-12-05,90,0.400000,Unknown,
+576,Aqua Security,Boston,United States,Security,0,2022-12-05,65,0.100000,Series E,265.000
+577,DataRails,Tel Aviv,Israel,Finance,0,2022-12-05,30,0.180000,Series B,103.000
+581,OYO,Gurugram,India,Travel,0,2022-12-03,600,,Series F,4000.000
+582,HealthifyMe,Bengaluru,India,Fitness,0,2022-12-03,150,,Series C,100.000
+583,Bybit,Singapore,Singapore,Crypto,0,2022-12-03,,0.300000,Unknown,
+584,Cognyte,Tel Aviv,Israel,Security,0,2022-12-02,100,0.050000,Unknown,
+585,ShareChat,Bengaluru,India,Consumer,0,2022-12-02,100,,Unknown,1700.000
+586,Polly,Burlington,United States,Finance,0,2022-12-02,47,0.150000,Series C,184.000
+588,Lora DiCarlo,Bend,United States,Consumer,0,2022-12-02,,1.000000,Unknown,9.000
+589,Carousell,Singapore,Singapore,Retail,0,2022-12-01,110,0.100000,Private Equity,372.000
+590,Bizzabo,New York City,United States,Marketing,0,2022-12-01,100,0.370000,Series E,194.000
+591,BloomTech,SF Bay Area,United States,Education,0,2022-12-01,88,0.500000,Unknown,
+592,Netlify,SF Bay Area,United States,Product,0,2022-12-01,48,0.160000,Series D,212.000
+593,Springbig,Miami,United States,Sales,0,2022-12-01,37,0.230000,Post-IPO,32.000
+594,Podium,Lehi,United States,Support,0,2022-12-01,,0.120000,Series D,419.000
+595,SQZ Biotech,Boston,United States,Healthcare,0,2022-12-01,,0.600000,Post-IPO,229.000
+596,Strava,SF Bay Area,United States,Fitness,0,2022-12-01,,0.140000,Series F,151.000
+597,Synlogic,Boston,United States,Healthcare,0,2022-12-01,,0.250000,Post-IPO,321.000
+599,DoorDash,SF Bay Area,United States,Food,0,2022-11-30,1250,0.060000,Post-IPO,2500.000
+600,Kraken,SF Bay Area,United States,Crypto,0,2022-11-30,1100,0.300000,Unknown,134.000
+601,Happy Money,Los Angeles,United States,Finance,0,2022-11-30,158,0.340000,Series D,191.000
+602,Ula,Jakarta,Indonesia,Retail,0,2022-11-30,134,0.230000,Series B,140.000
+603,Wonder,New York City,United States,Food,0,2022-11-30,130,0.070000,Series B,850.000
+604,StudySmarter,Berlin,Germany,Education,0,2022-11-30,70,,Series A,64.000
+605,Grin,Sacramento,United States,Marketing,0,2022-11-30,60,0.130000,Series B,145.000
+606,Ualá,Buenos Aires,Argentina,Finance,0,2022-11-30,53,0.030000,Series D,544.000
+607,Teachmint,Bengaluru,India,Education,0,2022-11-30,45,0.050000,Series B,118.000
+608,Etermax,Buenos Aires,Argentina,Other,0,2022-11-30,40,,Unknown,
+609,Thread,London,United Kingdom,Retail,0,2022-11-30,30,0.500000,Acquired,40.000
+610,Elastic,SF Bay Area,United States,Data,0,2022-11-30,,0.130000,Post-IPO,162.000
+613,Sana,Seattle,United States,Healthcare,0,2022-11-30,,0.150000,Series A,700.000
+615,Bitso,Mexico City,Mexico,Crypto,0,2022-11-29,100,,Series C,378.000
+616,Lyst,London,United Kingdom,Retail,0,2022-11-29,50,0.250000,Unknown,144.000
+617,CoinJar,Melbourne,Australia,Crypto,0,2022-11-29,10,0.200000,Unknown,1.000
+618,Bitfront,SF Bay Area,United States,Crypto,0,2022-11-29,,1.000000,Unknown,
+619,Codexis,SF Bay Area,United States,Healthcare,0,2022-11-29,,0.180000,Post-IPO,162.000
+620,Firework,SF Bay Area,United States,Retail,0,2022-11-29,,0.100000,Series B,269.000
+622,MessageBird,Amsterdam,Netherlands,Other,0,2022-11-29,,0.310000,Series C,1100.000
+623,Plerk,Guadalajara,Mexico,Finance,0,2022-11-29,,0.400000,Series A,13.000
+625,Infarm,Berlin,Germany,Other,0,2022-11-28,500,0.500000,Series D,604.000
+626,Wildlife Studios,Sao Paulo,Brazil,Consumer,0,2022-11-28,300,0.200000,Unknown,260.000
+627,Hirect,Bengaluru,India,Recruiting,0,2022-11-28,200,0.400000,Series A,
+628,ApplyBoard,Waterloo,Canada,Education,0,2022-11-28,90,0.060000,Series D,483.000
+629,Ajaib,Jakarta,Indonesia,Finance,0,2022-11-28,67,0.080000,Unknown,245.000
+630,Candy Digital,New York City,United States,Crypto,0,2022-11-28,33,0.330000,Series A,100.000
+631,ResearchGate,Berlin,Germany,Other,0,2022-11-28,25,0.100000,Series D,87.000
+632,BlockFi,New York City,United States,Crypto,0,2022-11-28,,1.000000,Series E,1000.000
+636,NCX,SF Bay Area,United States,Energy,0,2022-11-28,,0.400000,Series B,78.000
+637,Change Invest,Amsterdam,Netherlands,Finance,0,2022-11-27,,0.240000,Unknown,22.000
+639,VerSe Innovation,Bengaluru,India,Media,0,2022-11-25,150,0.050000,Series J,1700.000
+640,Carwow,London,United Kingdom,Transportation,0,2022-11-25,70,0.200000,Unknown,157.000
+641,Vendease,Lagos,Nigeria,Food,0,2022-11-25,27,0.090000,Series A,43.000
+642,Lemon,Buenos Aires,Argentina,Crypto,0,2022-11-24,100,0.380000,Series A,17.000
+643,Quidax,Lagos,Nigeria,Crypto,0,2022-11-24,20,0.200000,Unknown,3.000
+646,Assure,Salt Lake City,United States,Finance,0,2022-11-23,,1.000000,Seed,2.000
+647,GoodGood,Toronto,Canada,Retail,0,2022-11-23,,1.000000,Seed,6.000
+648,SWVL,Cairo,Egypt,Transportation,0,2022-11-23,,0.500000,Post-IPO,264.000
+649,Western Digital,SF Bay Area,United States,Hardware,0,2022-11-22,251,,Post-IPO,900.000
+650,SIRCLO,Jakarta,Indonesia,Retail,0,2022-11-22,160,0.080000,Series B,92.000
+651,Trax,Singapore,Singapore,Retail,0,2022-11-22,80,0.080000,Series E,1000.000
+655,Jumia,Lagos,Nigeria,Retail,0,2022-11-21,900,0.200000,Post-IPO,1200.000
+656,Kitopi,Dubai,United States,Food,0,2022-11-21,93,0.100000,Series C,804.000
+657,Devo,Boston,United States,Security,0,2022-11-21,,0.150000,Series F,481.000
+658,GloriFi,Dallas,United States,Finance,0,2022-11-21,,1.000000,Unknown,
+659,Zomato,Gurugram,India,Food,0,2022-11-19,100,0.040000,Series J,914.000
+660,Carvana,Phoenix,United States,Transportation,0,2022-11-18,1500,0.080000,Post-IPO,1600.000
+661,Nuro,SF Bay Area,United States,Transportation,0,2022-11-18,300,0.200000,Series D,2100.000
+662,Synthego,SF Bay Area,United States,Healthcare,0,2022-11-18,105,0.200000,Series E,459.000
+663,Splyt,London,United Kingdom,Transportation,0,2022-11-18,57,,Series B,34.000
+664,Capitolis,New York City,United States,Finance,0,2022-11-18,,0.250000,Series D,281.000
+668,StoryBlocks,Washington D.C.,United States,Media,0,2022-11-18,,0.250000,Acquired,18.000
+669,Unchained Capital,Austin,United States,Crypto,0,2022-11-18,,0.150000,Series A,33.000
+670,Roku,SF Bay Area,United States,Media,0,2022-11-17,200,0.070000,Post-IPO,208.000
+671,Orchard,New York City,United States,Real Estate,0,2022-11-17,180,,Series D,472.000
+672,Homepoint,Phoenix,United States,Real Estate,0,2022-11-17,113,,Post-IPO,
+673,Juni,Gothenburg,Sweden,Finance,0,2022-11-17,72,0.330000,Unknown,281.000
+674,Chili Piper,New York City,United States,Sales,0,2022-11-17,58,,Series B,54.000
+675,Capitolis,New York City,United States,Finance,0,2022-11-17,37,0.250000,Series D,281.000
+676,TealBook,Toronto,Canada,Other,0,2022-11-17,34,0.190000,Series B,73.000
+677,Koho,Toronto,Canada,Finance,0,2022-11-17,15,0.040000,Series D,278.000
+678,&Open,Dublin,Ireland,Marketing,0,2022-11-17,9,0.090000,Series A,35.000
+679,Kandji,San Diego,United States,Other,0,2022-11-17,,0.170000,Series C,188.000
+680,Morning Brew,New York City,United States,Media,0,2022-11-17,,0.140000,Acquired,
+681,Symend,Calgary,Canada,Other,0,2022-11-17,,0.130000,Series C,148.000
+682,Amazon,Seattle,United States,Retail,0,2022-11-16,10000,0.030000,Post-IPO,108.000
+683,Cisco,SF Bay Area,United States,Infrastructure,0,2022-11-16,4100,0.050000,Post-IPO,2.000
+684,Twiga,Nairobi,Kenya,Food,0,2022-11-16,211,0.210000,Series C,157.000
+685,Wayflyer,Dublin,Ireland,Marketing,0,2022-11-16,200,0.400000,Unknown,889.000
+686,SimilarWeb,New York City,United States,Other,0,2022-11-16,120,0.100000,Post-IPO,235.000
+687,Salsify,Boston,United States,Retail,0,2022-11-16,90,0.110000,Series F,452.000
+688,Lokalise,Dover,United States,Other,0,2022-11-16,76,0.230000,Series B,56.000
+689,Yotpo,New York City,United States,Marketing,0,2022-11-16,70,0.090000,Unknown,436.000
+690,Pear Therapeutics,Boston,United States,Healthcare,0,2022-11-16,59,0.220000,Post-IPO,409.000
+691,D2L,Waterloo,Canada,Education,0,2022-11-16,,0.050000,Post-IPO,168.000
+692,Dance,Berlin,Germany,Transportation,0,2022-11-16,,0.160000,Unknown,63.000
+693,Homeward,Austin,United States,Real Estate,0,2022-11-16,,0.250000,Unknown,501.000
+694,Hopin,London,United Kingdom,Other,0,2022-11-16,,0.170000,Series D,1000.000
+696,Kite,SF Bay Area,United States,Product,0,2022-11-16,,1.000000,Series A,21.000
+697,UiPath,New York City,United States,Data,0,2022-11-15,241,0.060000,Post-IPO,2000.000
+698,Asana,SF Bay Area,United States,Other,0,2022-11-15,180,0.090000,Post-IPO,453.000
+699,OwnBackup,New York City,United States,Security,0,2022-11-15,170,0.170000,Series E,507.000
+700,Deliveroo Australia,Melbourne,Australia,Food,0,2022-11-15,120,1.000000,Post-IPO,1700.000
+701,Productboard,SF Bay Area,United States,Product,0,2022-11-15,100,0.200000,Series D,
+702,Properly,Toronto,Canada,Real Estate,0,2022-11-15,71,,Series B,154.000
+703,Protocol,SF Bay Area,United States,Media,0,2022-11-15,60,1.000000,Acquired,
+704,Jimdo,Hamburg,Germany,Other,0,2022-11-15,50,0.160000,Unknown,28.000
+705,The Zebra,Austin,United States,Finance,0,2022-11-15,50,,Series D,256.000
+706,Viber,Luxembourg,Luxembourg,Consumer,0,2022-11-15,45,0.080000,Acquired,
+707,CaptivateIQ,SF Bay Area,United States,Sales,0,2022-11-15,31,0.100000,Series C,164.000
+708,Apollo Insurance,Vancouver,Canada,Finance,0,2022-11-15,,0.250000,Series B,11.000
+709,Nirvana Money,Miami,United States,Finance,0,2022-11-15,,1.000000,Unknown,
+711,OfferUp,Seattle,United States,Retail,0,2022-11-15,,0.190000,Unknown,381.000
+712,Outside,Boulder,United States,Media,0,2022-11-15,,0.120000,Series B,174.000
+713,Rubicon Technologies,Lexington,United States,Other,0,2022-11-15,,0.110000,Post-IPO,382.000
+716,Whispir,Melbourne,Australia,Other,0,2022-11-15,,0.300000,Post-IPO,68.000
+717,Illumina,San Diego,United States,Healthcare,0,2022-11-14,500,0.050000,Post-IPO,28.000
+718,Sema4,Stamford,United States,Healthcare,0,2022-11-14,500,,Post-IPO,791.000
+719,iFit,Logan,United States,Fitness,0,2022-11-14,300,0.200000,Private Equity,200.000
+720,Ribbon,New York City,United States,Real Estate,0,2022-11-14,170,0.850000,Series C,405.000
+721,Pipedrive,Tallinn,Estonia,Sales,0,2022-11-14,143,0.150000,Private Equity,90.000
+722,Intercom,SF Bay Area,United States,Support,0,2022-11-14,124,0.130000,Series D,240.000
+723,Science 37,Los Angeles,United States,Healthcare,0,2022-11-14,90,,Post-IPO,347.000
+724,Pear Therapeutics,Boston,United States,Healthcare,0,2022-11-14,59,0.220000,Post-IPO,409.000
+725,Cardlytics,Atlanta,United States,Marketing,0,2022-11-14,51,,Post-IPO,212.000
+726,Cloudinary,SF Bay Area,United States,Media,0,2022-11-14,40,0.080000,Unknown,100.000
+727,Nestcoin,Lagos,Nigeria,Crypto,0,2022-11-14,30,,Seed,6.000
+728,Gokada,Lagos,Nigeria,Transportation,0,2022-11-14,20,,Unknown,12.000
+730,Tricida,SF Bay Area,United States,Healthcare,0,2022-11-14,,0.570000,Post-IPO,624.000
+731,Veev,SF Bay Area,United States,Real Estate,0,2022-11-11,100,0.300000,Series D,597.000
+732,Forto,Berlin,United States,Logistics,0,2022-11-11,60,0.080000,Series D,593.000
+735,Offerpad,Phoenix,United States,Real Estate,0,2022-11-11,,0.070000,Post-IPO,355.000
+736,GoTo Group,Jakarta,Indonesia,Transportation,0,2022-11-10,1300,0.120000,Post-IPO,1300.000
+737,Juul,SF Bay Area,United States,Consumer,1,2022-11-10,400,0.300000,Unknown,1500.000
+738,Blend,SF Bay Area,United States,Finance,0,2022-11-10,100,0.060000,Post-IPO,665.000
+739,InfluxData,SF Bay Area,United States,Data,0,2022-11-10,65,0.270000,Series D,119.000
+740,Coinbase,SF Bay Area,United States,Crypto,0,2022-11-10,60,,Post-IPO,549.000
+741,SoundHound,SF Bay Area,United States,Other,0,2022-11-10,45,0.100000,Post-IPO,326.000
+742,Wistia,Boston,United States,Marketing,0,2022-11-10,40,,Unknown,18.000
+743,Ocavu,Lehi,United States,Crypto,0,2022-11-10,20,0.480000,Series A,11.000
+744,Avast,Phoenix,United States,Security,0,2022-11-10,,0.250000,Unknown,
+746,SendCloud,Eindhoven,United States,Logistics,0,2022-11-10,,0.100000,Series C,200.000
+748,Wavely,SF Bay Area,United States,HR,0,2022-11-10,,1.000000,Unknown,
+750,Meta,SF Bay Area,United States,Consumer,0,2022-11-09,11000,0.130000,Post-IPO,26000.000
+751,Redfin,Seattle,United States,Real Estate,0,2022-11-09,862,0.130000,Post-IPO,320.000
+752,Flyhomes,Seattle,United States,Real Estate,0,2022-11-09,300,0.400000,Series C,310.000
+753,AvantStay,Los Angeles,United States,Travel,0,2022-11-09,144,0.220000,Private Equity,686.000
+754,Root Insurance,Columbus,United States,Finance,0,2022-11-09,137,0.200000,Post-IPO,527.000
+755,Liftoff,SF Bay Area,United States,Marketing,0,2022-11-09,130,0.150000,Acquired,6.000
+756,Cameo,Chicago,United States,Consumer,0,2022-11-09,80,,Unknown,165.000
+757,Plum,Bengaluru,India,Healthcare,0,2022-11-09,36,0.100000,Series A,20.000
+758,Kabam,SF Bay Area,United States,Consumer,0,2022-11-09,35,0.070000,Acquired,244.000
+759,HighRadius,Bengaluru,India,Finance,0,2022-11-09,25,,Series C,475.000
+760,Namogoo,Tel Aviv,United States,Marketing,0,2022-11-09,25,0.150000,Series C,69.000
+762,CloudFactory,Nairobi,Kenya,Data,0,2022-11-09,,0.120000,Private Equity,78.000
+764,Faze Medicines,Boston,United States,Healthcare,0,2022-11-09,,1.000000,Series B,81.000
+765,RingCentral,SF Bay Area,United States,Other,0,2022-11-09,,0.100000,Post-IPO,44.000
+767,EverBridge,Boston,United States,Other,0,2022-11-08,200,,Post-IPO,476.000
+768,Repertoire Immune Medicines,Boston,United States,Healthcare,0,2022-11-08,65,0.500000,Series B,257.000
+769,Astra,SF Bay Area,United States,Aerospace,0,2022-11-08,,0.160000,Post-IPO,300.000
+771,NanoString,Seattle,United States,Healthcare,0,2022-11-08,,0.100000,Post-IPO,731.000
+772,SADA,Los Angeles,United States,Other,0,2022-11-08,,0.110000,Acquired,
+773,Salesforce,SF Bay Area,United States,Sales,0,2022-11-07,1000,0.010000,Post-IPO,65.000
+774,Unacademy,Bengaluru,India,Education,0,2022-11-07,350,0.100000,Series H,838.000
+775,Zendesk,SF Bay Area,United States,Support,0,2022-11-07,350,0.050000,Acquired,85.000
+776,Dock,Sao Paulo,Brazil,Finance,0,2022-11-07,190,0.120000,Private Equity,280.000
+777,Code42,Minneapolis,United States,Security,0,2022-11-07,,0.150000,Unknown,137.000
+778,Domino Data Lab,SF Bay Area,United States,Data,0,2022-11-07,,0.250000,Series F,223.000
+779,Varonis,New York City,United States,Security,0,2022-11-06,110,0.050000,Post-IPO,30.000
+780,Brainly,Krakow,Poland,Education,0,2022-11-06,25,,Series D,148.000
+782,Twitter,SF Bay Area,United States,Consumer,0,2022-11-04,3700,0.500000,Post-IPO,12900.000
+783,Udaan,Bengaluru,India,Retail,0,2022-11-04,350,,Unknown,1500.000
+784,Planetly,Berlin,Germany,Other,0,2022-11-04,200,1.000000,Acquired,5.000
+785,KoinWorks,Jakarta,Indonesia,Finance,0,2022-11-04,70,0.080000,Unknown,180.000
+786,Exodus,Nebraska City,United States,Crypto,0,2022-11-04,59,0.220000,Unknown,60.000
+787,Benitago Group,New York City,United States,Retail,0,2022-11-04,,0.140000,Series A,380.000
+788,Mythical Games,Los Angeles,United States,Crypto,0,2022-11-04,,0.100000,Series C,260.000
+789,Stripe,SF Bay Area,United States,Finance,0,2022-11-03,1000,0.140000,Series H,2300.000
+790,Lyft,SF Bay Area,United States,Transportation,0,2022-11-03,700,0.130000,Post-IPO,4900.000
+791,LendingTree,Charlotte,United States,Finance,0,2022-11-03,200,,Post-IPO,
+792,Pleo,Copenhagen,United States,Finance,0,2022-11-03,150,0.150000,Series C,428.000
+793,Delivery Hero,Berlin,Germany,Food,0,2022-11-03,100,,Post-IPO,8300.000
+794,Shippo,SF Bay Area,United States,Logistics,0,2022-11-03,60,0.200000,Series E,154.000
+795,Affirm,SF Bay Area,United States,Finance,0,2022-11-03,,0.010000,Post-IPO,1500.000
+797,LiveRamp,SF Bay Area,United States,Marketing,0,2022-11-03,,0.100000,Post-IPO,16.000
+799,Rubius,Boston,United States,Healthcare,0,2022-11-03,,0.820000,Post-IPO,445.000
+800,Snapdocs,SF Bay Area,United States,Real Estate,0,2022-11-03,,0.150000,Series D,253.000
+802,Opendoor,SF Bay Area,United States,Real Estate,0,2022-11-02,550,0.180000,Post-IPO,1900.000
+803,Chime,SF Bay Area,United States,Finance,0,2022-11-02,156,0.120000,Series G,2300.000
+804,Chargebee,SF Bay Area,United States,Finance,0,2022-11-02,142,0.100000,Series H,468.000
+805,Dapper Labs,Vancouver,United States,Crypto,0,2022-11-02,134,0.220000,Series D,607.000
+806,Checkmarx,Tel Aviv,Israel,Security,0,2022-11-02,100,0.100000,Series C,92.000
+807,Smava,Berlin,Germany,Finance,0,2022-11-02,100,0.150000,Unknown,188.000
+808,Iron Ox,SF Bay Area,United States,Food,0,2022-11-02,50,0.500000,Series C,103.000
+809,Digital Currency Gruop,Stamford,United States,Crypto,0,2022-11-02,10,0.130000,Unknown,
+810,BitMEX,Non-U.S.,Seychelles,Crypto,0,2022-11-02,,0.300000,Seed,0.000
+812,Argo AI,SF Bay Area,United States,Transportation,0,2022-11-01,259,,Unknown,3600.000
+813,Booking.com,Grand Rapids,United States,Travel,0,2022-11-01,226,,Acquired,
+814,Oracle,SF Bay Area,United States,Other,0,2022-11-01,200,,Post-IPO,
+815,Upstart,SF Bay Area,United States,Finance,0,2022-11-01,140,0.070000,Post-IPO,144.000
+816,Gem,SF Bay Area,United States,Recruiting,0,2022-11-01,100,0.330000,Series C,148.000
+817,Oda,Oslo,Sweden,Food,0,2022-11-01,70,0.180000,Unknown,377.000
+818,Oda,Oslo,Norway,Food,0,2022-11-01,70,0.180000,Unknown,477.000
+819,Oda,Oslo,Norway,Food,0,2022-11-01,70,0.060000,Unknown,479.000
+820,Hootsuite,Vancouver,Canada,Marketing,0,2022-11-01,50,0.050000,Series C,300.000
+821,Drop,Toronto,Canada,Marketing,0,2022-11-01,24,,Series B,56.000
+822,Tapps Games,Sao Paulo,Brazil,Consumer,0,2022-11-01,10,,Unknown,
+823,Brightline,SF Bay Area,United States,Healthcare,0,2022-11-01,,0.200000,Series C,212.000
+825,Kry,Stockholm,Sweden,Healthcare,0,2022-10-31,300,0.100000,Series D,568.000
+826,Notarize,Boston,United States,Legal,0,2022-10-31,60,,Series D,213.000
+827,EquityZen,New York City,United States,Finance,0,2022-10-31,30,0.270000,Series B,11.000
+828,Equitybee,SF Bay Area,United States,Finance,0,2022-10-31,25,0.200000,Series B,85.000
+829,Dukaan,Bengaluru,India,Retail,0,2022-10-31,23,,Series A,17.000
+830,Amazon,Seattle,United States,Retail,0,2022-10-28,150,,Post-IPO,108.000
+831,Fifth Season,Pittsburgh,United States,Food,0,2022-10-28,100,1.000000,Series B,35.000
+832,Advata,Seattle,United States,Healthcare,0,2022-10-28,32,0.210000,,
+833,Springlane,Düsseldorf,Germany,Food,0,2022-10-28,,0.350000,Series C,11.000
+834,RenoRun,Montreal,Canada,Construction,0,2022-10-27,210,0.430000,Series B,163.000
+835,Recharge,Los Angeles,United States,Finance,0,2022-10-27,84,0.170000,Series B,277.000
+836,Lattice,SF Bay Area,United States,HR,0,2022-10-27,13,,Series F,328.000
+837,GoNuts,Mumbai,India,Media,0,2022-10-27,,1.000000,Seed,
+839,MindBody,San Luis Obispo,United States,Fitness,0,2022-10-26,400,0.150000,Post-IPO,114.000
+840,Zillow,Seattle,United States,Real Estate,0,2022-10-26,300,0.050000,Post-IPO,97.000
+841,Cybereason,Boston,United States,Security,0,2022-10-26,200,0.170000,Series F,750.000
+842,Argo AI,Pittsburgh,United States,Transportation,0,2022-10-26,173,,Unknown,3600.000
+843,GoFundMe,SF Bay Area,United States,Finance,0,2022-10-26,94,0.120000,Series A,
+845,Fundbox,SF Bay Area,United States,Finance,0,2022-10-25,150,0.420000,Series D,553.000
+846,Embroker,SF Bay Area,United States,Finance,0,2022-10-25,30,0.120000,Series C,142.000
+847,Vee,Tel Aviv,Israel,HR,0,2022-10-25,17,0.500000,Seed,15.000
+848,Callisto Media,SF Bay Area,United States,Media,0,2022-10-25,,0.350000,Series D,
+850,Philips,Amsterdam,Netherlands,Healthcare,0,2022-10-24,4000,0.050000,Post-IPO,
+851,Cerebral,SF Bay Area,United States,Healthcare,0,2022-10-24,400,0.200000,Series C,462.000
+852,Snyk,Boston,United States,Security,0,2022-10-24,198,0.140000,Series F,849.000
+853,McMakler,Berlin,Germany,Real Estate,0,2022-10-24,100,,Unknown,214.000
+854,Unico,Sao Paulo,Brazil,Other,0,2022-10-24,50,0.040000,Series D,336.000
+855,OrCam,Jerusalem,Israel,Healthcare,0,2022-10-23,62,0.160000,Unknown,86.000
+856,Antidote Health,Tel Aviv,Israel,Healthcare,0,2022-10-23,23,0.380000,Unknown,36.000
+857,Khoros,Austin,United States,Sales,0,2022-10-21,120,0.100000,Private Equity,138.000
+858,F5,Seattle,United States,Security,0,2022-10-21,100,0.010000,Post-IPO,
+859,Elinvar,Berlin,Germany,Finance,0,2022-10-21,43,0.330000,Unknown,30.000
+860,Synapsica,New Delhi,India,Healthcare,0,2022-10-21,30,0.300000,Series A,4.000
+861,Volta,SF Bay Area,United States,Transportation,0,2022-10-21,,0.540000,Post-IPO,575.000
+862,Hotmart,Belo Horizonte,Brazil,Marketing,0,2022-10-20,227,0.120000,Series C,127.000
+863,Zeus Living,SF Bay Area,United States,Real Estate,0,2022-10-20,64,0.460000,Series C,151.000
+864,Loom,SF Bay Area,United States,Product,0,2022-10-20,23,0.110000,Series C,203.000
+865,Sales Boomerang,Baltimore,United States,Sales,0,2022-10-20,20,,Private Equity,5.000
+867,Roofstock,SF Bay Area,United States,Real Estate,0,2022-10-20,,0.200000,Series E,365.000
+868,Starry,Boston,United States,Other,0,2022-10-20,,0.500000,Post-IPO,260.000
+869,Gopuff,Philadelphia,United States,Food,0,2022-10-19,250,,Series H,3400.000
+870,AtoB,SF Bay Area,United States,Finance,0,2022-10-19,32,0.300000,Series B,177.000
+871,InfoSum,London,United Kingdom,Security,0,2022-10-19,20,0.120000,Series B,88.000
+875,Faire,SF Bay Area,United States,Retail,0,2022-10-18,84,0.070000,Series G,1700.000
+876,Leafly,Seattle,United States,Retail,0,2022-10-18,56,0.210000,Post-IPO,71.000
+877,Ada Health,Berlin,Germany,Healthcare,0,2022-10-17,50,,Series B,189.000
+878,Tiendanube,Buenos Aires,Argentina,Marketing,0,2022-10-17,50,0.050000,Unknown,
+880,Nuri,Berlin,Germany,Crypto,0,2022-10-17,,1.000000,Series B,42.000
+881,Flipboard,SF Bay Area,United States,Media,0,2022-10-16,24,0.210000,Unknown,235.000
+883,Clear Capital,Reno,United States,Real Estate,0,2022-10-14,378,0.270000,Unknown,
+884,Beyond Meat,Los Angeles,United States,Food,0,2022-10-14,200,0.190000,Post-IPO,122.000
+885,Flux Systems,London,United Kingdom,Finance,0,2022-10-14,,1.000000,Unknown,9.000
+886,Qin1,Noida,India,Education,0,2022-10-14,,1.000000,Seed,
+887,Salesforce,SF Bay Area,United States,Sales,0,2022-10-13,90,,Post-IPO,65.000
+888,Playdots,New York City,United States,Consumer,0,2022-10-13,65,1.000000,Acquired,10.000
+890,Byju's,Bengaluru,India,Education,0,2022-10-12,2500,0.050000,Private Equity,5500.000
+891,6sense,SF Bay Area,United States,Sales,0,2022-10-12,150,0.100000,Series E,426.000
+892,Sinch,Stockholm,Sweden,Other,0,2022-10-12,150,,Post-IPO,1500.000
+893,FrontRow,Bengaluru,India,Education,0,2022-10-12,130,0.750000,Series A,17.000
+894,Noom,New York City,United States,Healthcare,0,2022-10-11,500,0.100000,Series F,657.000
+895,MX,Lehi,United States,Finance,0,2022-10-11,200,,Series C,450.000
+896,Brex,SF Bay Area,United States,Finance,0,2022-10-11,136,0.110000,Series D,1500.000
+897,Pacaso,SF Bay Area,United States,Real Estate,0,2022-10-11,100,0.300000,Series C,217.000
+898,Sketch,The Hague,Netherlands,Other,0,2022-10-11,80,,Series A,20.000
+899,Udacity,SF Bay Area,United States,Education,0,2022-10-11,55,0.130000,Unknown,235.000
+900,Linkfire,Copenhagen,Denmark,Marketing,0,2022-10-11,35,0.350000,Seed,2.000
+904,HelloFresh,SF Bay Area,United States,Food,0,2022-10-10,611,,Post-IPO,367.000
+905,Momentive,SF Bay Area,United States,Marketing,0,2022-10-10,180,0.110000,Post-IPO,1100.000
+906,Pavilion Data,SF Bay Area,United States,Infrastructure,0,2022-10-10,96,0.960000,Series D,103.000
+907,Redesign Health,New York City,United States,Healthcare,0,2022-10-10,67,0.200000,Series C,315.000
+908,Nyriad,Austin,United States,Infrastructure,0,2022-10-10,,0.330000,Unknown,58.000
+909,BioMarin,SF Bay Area,United States,Healthcare,0,2022-10-07,120,0.040000,Post-IPO,585.000
+910,Rev.com,Austin,United States,Data,0,2022-10-07,85,,Series D,30.000
+911,Crypto.com,Singapore,Singapore,Crypto,0,2022-10-06,2000,0.300000,Unknown,156.000
+912,Peloton,New York City,United States,Fitness,0,2022-10-06,500,0.120000,Post-IPO,1900.000
+913,Landing,Birmingham,United States,Real Estate,0,2022-10-06,110,,Series C,347.000
+914,Turnitin,SF Bay Area,United States,Education,0,2022-10-06,51,0.050000,Acquired,
+915,Impossible Foods,SF Bay Area,United States,Food,0,2022-10-06,50,0.060000,Series H,1900.000
+918,Foresight Insurance,SF Bay Area,United States,Finance,0,2022-10-06,,0.400000,Series B,58.000
+920,Built In,Chicago,United States,Recruiting,0,2022-10-05,50,0.250000,Series C,29.000
+921,TwinStrand,Seattle,United States,Healthcare,0,2022-10-05,,0.500000,Series B,73.000
+922,8x8,SF Bay Area,United States,Support,0,2022-10-04,200,0.090000,Post-IPO,253.000
+923,Homie,Salt Lake City,United States,Real Estate,0,2022-10-04,40,0.130000,Series B,35.000
+924,Fivetran,SF Bay Area,United States,Data,0,2022-10-04,,0.050000,Series D,
+925,Xendit,Jakarta,Indonesia,Finance,0,2022-10-04,,0.050000,Series D,534.000
+926,Zoomo,Sydney,Australia,Transportation,0,2022-10-04,,0.160000,Series B,105.000
+927,ActiveCampaign,Chicago,United States,Marketing,0,2022-10-03,,0.150000,Series C,360.000
+929,WazirX,Mumbai,India,Crypto,0,2022-10-02,60,0.400000,Acquired,
+930,Spin,SF Bay Area,United States,Transportation,0,2022-09-30,78,0.100000,Acquired,8.000
+931,Carsome,Kuala Lumpur,Malaysia,Transportation,0,2022-09-30,,0.100000,Series E,607.000
+932,Pastel,SF Bay Area,United States,Food,0,2022-09-30,,1.000000,Unknown,
+934,Westwing,Munich,Germany,Retail,0,2022-09-29,125,,Post-IPO,237.000
+935,Mux,SF Bay Area,United States,Infrastructure,0,2022-09-29,40,0.200000,Series D,173.000
+936,Solarisbank,Berlin,Germany,Finance,0,2022-09-29,,0.100000,Unknown,385.000
+938,DocuSign,SF Bay Area,United States,Sales,0,2022-09-28,671,0.090000,Post-IPO,536.000
+940,Volta,SF Bay Area,United States,Transportation,0,2022-09-28,,0.100000,Post-IPO,575.000
+941,Divvy Homes,SF Bay Area,United States,Real Estate,0,2022-09-27,40,0.120000,Series B,180.000
+944,Konfio,Mexico City,United States,Finance,0,2022-09-23,180,,Series E,706.000
+945,Moss,Berlin,Germany,Fin-Tech,0,2022-09-23,70,0.150000,Series B,150.000
+946,Foxtrot,Chicago,United States,Food,0,2022-09-23,26,0.035000,Series C,166.000
+947,Truiloo,Vancouver,Canada,Security,0,2022-09-23,24,0.050000,Series D,474.000
+948,Pesto,SF Bay Area,United States,Other,0,2022-09-23,,1.000000,Seed,6.000
+949,NYDIG,New York City,United States,Crypto,0,2022-09-22,110,0.330000,Private Equity,1400.000
+950,Klarna,Stockholm,Sweden,Finance,0,2022-09-22,100,,Unknown,3700.000
+951,Made.com,London,United Kingdom,Retail,0,2022-09-22,,0.350000,Series D,136.000
+952,Kitty Hawk,SF Bay Area,United States,Aerospace,0,2022-09-21,100,1.000000,Unknown,1.000
+954,Compass,New York City,United States,Real Estate,0,2022-09-20,271,,Post-IPO,1600.000
+955,Curative,Los Angeles,United States,Healthcare,0,2022-09-20,109,,Seed,8.000
+956,Ada,Toronto,Canada,Support,0,2022-09-20,78,0.160000,Series C,190.000
+957,99,Sao Paulo,Brazil,Transportation,0,2022-09-20,75,0.020000,Acquired,244.000
+958,Ouster,SF Bay Area,United States,Transportation,0,2022-09-20,,0.100000,Post-IPO,282.000
+959,Zappos,Las Vegas,United States,Retail,0,2022-09-20,,0.040000,Acquired,62.000
+960,Ola,Bengaluru,India,Transportation,0,2022-09-19,200,,Series J,5000.000
+961,Vesalius Therapeutics,Boston,United States,Healthcare,0,2022-09-19,29,0.430000,Series B,75.000
+962,VideoAmp,Los Angeles,United States,Marketing,0,2022-09-19,,0.020000,Series F,456.000
+964,Clear,Bengaluru,India,Finance,0,2022-09-16,190,0.200000,Series C,140.000
+965,TrueLayer,London,United States,Finance,0,2022-09-16,40,0.100000,Series E,271.000
+966,LivePerson,New York City,United States,Support,0,2022-09-15,193,0.110000,Post-IPO,42.000
+967,Acast,Stockholm,Sweden,Media,0,2022-09-15,70,0.150000,Post-IPO,126.000
+968,WorkRamp,SF Bay Area,United States,HR,0,2022-09-15,35,0.200000,Series C,67.000
+970,NextRoll,SF Bay Area,United States,Marketing,0,2022-09-15,,0.070000,Unknown,108.000
+971,Twilio,SF Bay Area,United States,Other,0,2022-09-14,800,0.110000,Post-IPO,614.000
+972,Pitch,Berlin,Germany,Marketing,0,2022-09-14,59,0.300000,Series B,137.000
+973,Infarm,Berlin,Germany,Other,0,2022-09-14,50,0.050000,Series D,604.000
+974,Netflix,SF Bay Area,United States,Media,0,2022-09-14,30,,Post-IPO,121900.000
+975,Bitrise,Budapest,Hungary,Infrastructure,0,2022-09-14,,0.140000,Series C,83.000
+976,Rubius,Boston,United States,Healthcare,0,2022-09-13,160,0.750000,Post-IPO,445.000
+977,Checkout.com,London,United Kingdom,Finance,0,2022-09-13,100,0.050000,Series D,1800.000
+978,Taboola,New York City,United States,Marketing,0,2022-09-13,100,0.060000,Post-IPO,445.000
+979,Patreon,SF Bay Area,United States,Media,0,2022-09-13,80,0.170000,Series F,413.000
+980,FullStory,Atlanta,United States,Marketing,0,2022-09-13,,0.120000,Unknown,197.000
+981,Propzy,Ho Chi Minh City,Vietnam,Real Estate,0,2022-09-13,,1.000000,Series A,33.000
+982,Quicko,Sao Paulo,Brazil,Transportation,0,2022-09-12,60,,Acquired,28.000
+983,Mode Analytics,SF Bay Area,United States,Data,0,2022-09-12,25,,Series D,81.000
+984,Compete,Tel Aviv,Israel,HR,0,2022-09-12,11,0.280000,Series A,17.000
+985,Karbon,SF Bay Area,United States,Other,0,2022-09-12,,0.230000,Series B,91.000
+986,Rent the Runway,New York City,United States,Retail,0,2022-09-12,,0.240000,Post-IPO,526.000
+988,SkipTheDishes,Winnipeg,Canada,Food,0,2022-09-09,350,,Acquired,6.000
+989,Brighte,Sydney,Australia,Energy,0,2022-09-09,58,,Series C,145.000
+990,Patreon,SF Bay Area,United States,Media,0,2022-09-09,5,,Series F,413.000
+991,Amber Group,Hong Kong,Hong Kong,Crypto,0,2022-09-09,,0.100000,Series B,328.000
+993,CommonBond,New York City,United States,Finance,0,2022-09-09,,1.000000,Series D,125.000
+995,Flowhub,Denver,United States,Retail,0,2022-09-09,,0.150000,Unknown,45.000
+996,Lido Learning,Mumbai,India,Education,0,2022-09-09,,1.000000,Series C,20.000
+997,GoStudent,Vienna,Austria,Education,0,2022-09-08,200,,Series D,686.000
+998,Pomelo Fashion,Bangkok,Thailand,Retail,0,2022-09-08,55,0.080000,Unknown,120.000
+999,Genome Medical,SF Bay Area,United States,Healthcare,0,2022-09-08,23,,Series C,120.000
+1000,BigBear.ai,Baltimore,United States,Data,0,2022-09-08,,0.070000,Post-IPO,200.000
+1002,Simple Feast,Copenhagen,Denmark,Food,0,2022-09-07,150,1.000000,Unknown,173.000
+1003,Foodpanda,Singapore,Singapore,Food,0,2022-09-07,60,,Acquired,749.000
+1004,Uber,Vilnius,Lithuania,Transportation,0,2022-09-07,60,,Post-IPO,24700.000
+1005,Rupeek,Bengaluru,India,Finance,0,2022-09-07,50,,Unknown,172.000
+1006,Intercom,SF Bay Area,United States,Support,0,2022-09-07,49,0.050000,Series D,240.000
+1007,Pendo,Raleigh,United States,Product,0,2022-09-07,45,0.050000,Series F,469.000
+1008,Demandbase,SF Bay Area,United States,Sales,0,2022-09-07,27,0.030000,Series H,143.000
+1010,Medly,New York City,United States,Healthcare,0,2022-09-07,,0.500000,Series C,100.000
+1012,Brave Care,Portland,United States,Healthcare,0,2022-09-06,40,0.330000,Series B,42.000
+1013,Lawgeex,Tel Aviv,Israel,Legal,0,2022-09-06,30,0.330000,Series C,41.000
+1014,Juniper Square,SF Bay Area,United States,Real Estate,0,2022-09-06,,0.140000,Series C,108.000
+1015,Medium,SF Bay Area,United States,Media,0,2022-09-06,,0.250000,Unknown,163.000
+1016,Kuda,Lagos,Nigeria,Finance,0,2022-09-02,23,0.050000,Series B,91.000
+1019,2TM,Sao Paulo,Brazil,Crypto,0,2022-09-01,100,0.150000,Unknown,250.000
+1020,Innovaccer,SF Bay Area,United States,Healthcare,0,2022-09-01,90,0.080000,Series E,379.000
+1021,Shopify,Ottawa,Canada,Retail,0,2022-09-01,70,,Post-IPO,122.000
+1022,Urban Sports Club,Berlin,Germany,Fitness,0,2022-09-01,55,0.150000,Unknown,95.000
+1023,Hedvig,Stockholm,Sweden,Finance,0,2022-09-01,12,,Series B,67.000
+1024,Snap,Los Angeles,United States,Consumer,0,2022-08-31,1280,0.200000,Post-IPO,4900.000
+1025,GoodRx,Los Angeles,United States,Healthcare,0,2022-08-31,140,0.160000,Post-IPO,910.000
+1026,Smava,Berlin,Germany,Finance,0,2022-08-31,100,0.100000,Unknown,188.000
+1027,Hippo Insurance,SF Bay Area,United States,Finance,0,2022-08-31,70,0.100000,Post-IPO,1300.000
+1028,Clari,SF Bay Area,United States,Sales,0,2022-08-31,45,,Series F,496.000
+1029,Koo,Bengaluru,India,Consumer,0,2022-08-31,40,,Series B,44.000
+1030,TCR2,Boston,United States,Healthcare,0,2022-08-31,30,0.200000,Post-IPO,173.000
+1031,Apartment List,SF Bay Area,United States,Real Estate,0,2022-08-31,29,0.100000,Series D,169.000
+1032,Artnight,Berlin,Germany,Retail,0,2022-08-31,26,0.360000,Unknown,
+1034,The Wing,New York City,United States,Real Estate,0,2022-08-31,,1.000000,Series C,117.000
+1036,Electric,New York City,United States,Other,0,2022-08-30,81,,Series D,212.000
+1037,Immersive Labs,Bristol,United Kingdom,Security,0,2022-08-30,38,0.100000,Series C,123.000
+1038,Nate,New York City,United States,Retail,0,2022-08-30,30,,Series A,47.000
+1039,Meesho,Bengaluru,India,Retail,0,2022-08-29,300,,Series F,1100.000
+1040,54gene,Washington D.C.,United States,Healthcare,0,2022-08-29,95,0.300000,Series B,44.000
+1044,Zymergen,SF Bay Area,United States,Other,0,2022-08-26,80,,Acquired,974.000
+1045,Okta,SF Bay Area,United States,Security,0,2022-08-26,24,,Post-IPO,1200.000
+1046,Argyle,New York City,United States,Finance,0,2022-08-26,20,0.070000,Series B,78.000
+1048,FreshDirect,Philadelphia,United States,Food,0,2022-08-25,40,,Acquired,280.000
+1049,Loja Integrada,Sao Paulo,Brazil,Retail,0,2022-08-25,25,0.100000,Acquired,
+1050,Impact.com,Los Angeles,United States,Marketing,0,2022-08-25,,0.100000,Private Equity,361.000
+1051,ShipBob,Chicago,United States,Logistics,0,2022-08-25,,0.070000,Series E,330.000
+1052,Reali,SF Bay Area,United States,Real Estate,0,2022-08-24,140,1.000000,Series B,117.000
+1053,Loop,Washington D.C.,United States,Finance,0,2022-08-24,15,0.200000,Series A,24.000
+1055,Tier Mobility,Berlin,Germany,Transportation,0,2022-08-23,180,0.160000,Series D,646.000
+1056,Packable,New York City,United States,Retail,0,2022-08-23,138,0.200000,Unknown,472.000
+1057,Q4,Toronto,Canada,Other,0,2022-08-23,50,0.080000,Series C,91.000
+1058,Skedulo,SF Bay Area,United States,HR,0,2022-08-23,31,0.080000,Series C,114.000
+1059,Plato,SF Bay Area,United States,HR,0,2022-08-23,29,0.500000,Seed,3.000
+1060,DataRobot,Boston,United States,Data,0,2022-08-23,,0.260000,Series G,1000.000
+1063,Mr. Yum,Melbourne,United States,Food,0,2022-08-22,,0.170000,Series A,73.000
+1064,ShopX,Bengaluru,India,Retail,0,2022-08-22,,1.000000,Unknown,56.000
+1065,NSO,Tel Aviv,Israel,Security,0,2022-08-21,100,0.140000,Seed,1.000
+1066,Tufin,Boston,United States,Security,0,2022-08-21,55,0.100000,Acquired,21.000
+1067,Amperity,Seattle,United States,Marketing,0,2022-08-20,13,0.030000,Series D,187.000
+1068,Wayfair,Boston,United States,Retail,0,2022-08-19,870,0.050000,Post-IPO,1700.000
+1069,Stripe,SF Bay Area,United States,Finance,0,2022-08-19,50,,Series H,2300.000
+1070,Hodlnaut,Singapore,Singapore,Crypto,0,2022-08-19,40,0.800000,Unknown,
+1071,New Relic,SF Bay Area,United States,Infrastructure,0,2022-08-18,110,0.050000,Post-IPO,214.000
+1072,Wheel,Austin,United States,Healthcare,0,2022-08-18,35,0.170000,Series C,215.000
+1074,Thirty Madison,New York City,United States,Healthcare,0,2022-08-18,,0.100000,Series C,209.000
+1075,Vendasta,Saskatoon,Canada,Marketing,0,2022-08-18,,0.050000,Series D,178.000
+1076,Malwarebytes,SF Bay Area,United States,Security,0,2022-08-17,125,0.140000,Series B,80.000
+1077,Fluke,Sao Paulo,Brazil,Other,0,2022-08-17,83,0.820000,Seed,
+1078,Swyftx,Brisbane,Australia,Crypto,0,2022-08-17,74,0.210000,Unknown,
+1079,Tempo Automation,SF Bay Area,United States,Other,0,2022-08-17,54,,Series C,74.000
+1080,Genesis,New York City,United States,Crypto,0,2022-08-17,52,0.200000,Series A,
+1081,Warren,Porto Alegre,Brazil,Finance,0,2022-08-17,50,,Series C,104.000
+1082,AlayaCare,Montreal,Canada,Healthcare,0,2022-08-16,80,0.140000,Series D,293.000
+1083,Pliops,Tel Aviv,Israel,Data,0,2022-08-16,12,0.090000,Series D,205.000
+1084,Woven,Indianapolis,United States,HR,0,2022-08-16,5,0.150000,Series A,11.000
+1086,Edmodo,SF Bay Area,United States,Education,0,2022-08-16,,1.000000,Acquired,77.000
+1087,Snapdocs,SF Bay Area,United States,Real Estate,0,2022-08-16,,0.100000,Series D,253.000
+1089,Sema4,Stamford,United States,Healthcare,0,2022-08-15,250,0.130000,Post-IPO,791.000
+1090,Blend,SF Bay Area,United States,Finance,0,2022-08-15,220,0.120000,Post-IPO,665.000
+1091,ContraFect,New York City,United States,Healthcare,0,2022-08-15,16,0.370000,Post-IPO,380.000
+1092,ThredUp,Chicago,United States,Retail,0,2022-08-15,,0.150000,Post-IPO,305.000
+1093,Anywell,Tel Aviv,Israel,Real Estate,0,2022-08-14,11,,Series A,15.000
+1095,Peloton,New York City,United States,Fitness,0,2022-08-12,784,0.130000,Post-IPO,1900.000
+1096,Core Scientific,Austin,United States,Crypto,0,2022-08-12,,0.100000,Post-IPO,169.000
+1098,Truepill,SF Bay Area,United States,Healthcare,0,2022-08-11,175,0.330000,Series D,255.000
+1099,Calm,SF Bay Area,United States,Healthcare,0,2022-08-11,90,0.200000,Series C,218.000
+1100,FourKites,Chicago,United States,Logistics,0,2022-08-11,60,0.080000,Series D,201.000
+1101,Marketforce,Nairobi,Kenya,Retail,0,2022-08-11,54,0.090000,Series A,42.000
+1102,Betterfly,Santiago,Chile,Healthcare,0,2022-08-11,30,,Series C,204.000
+1103,Expert360,Sydney,Australia,Recruiting,0,2022-08-11,7,,Series C,26.000
+1104,Guidewire,SF Bay Area,United States,Finance,0,2022-08-11,,0.020000,Post-IPO,24.000
+1105,Trybe,Sao Paulo,Brazil,Education,0,2022-08-10,47,0.100000,Series B,40.000
+1106,Permutive,London,United Kingdom,Marketing,0,2022-08-10,30,0.120000,Series C,105.000
+1107,Homeward,Austin,United States,Real Estate,0,2022-08-10,,0.200000,Series B,160.000
+1108,Pollen,London,United Kingdom,Marketing,0,2022-08-10,,1.000000,Series C,238.000
+1109,Vedanta Biosciences,Boston,United States,Healthcare,0,2022-08-10,,0.200000,Series D,301.000
+1110,GoHealth,Chicago,United States,Healthcare,0,2022-08-09,800,0.200000,Post-IPO,75.000
+1111,Hootsuite,Vancouver,Canada,Marketing,0,2022-08-09,400,0.300000,Series C,300.000
+1112,Nutanix,SF Bay Area,United States,Infrastructure,0,2022-08-09,270,0.040000,Post-IPO,1100.000
+1113,Quanterix,Boston,United States,Healthcare,0,2022-08-09,130,0.250000,Post-IPO,533.000
+1114,Wix,Tel Aviv,Israel,Marketing,0,2022-08-09,100,,Post-IPO,58.000
+1115,MadeiraMadeira,Curitiba,Brazil,Retail,0,2022-08-09,60,0.030000,Series E,338.000
+1116,Melio,New York City,United States,Finance,0,2022-08-09,60,,Series D,504.000
+1117,Linktree,Melbourne,Australia,Consumer,0,2022-08-09,50,0.170000,Unknown,165.000
+1118,Shogun,SF Bay Area,United States,Retail,0,2022-08-09,48,0.300000,Series C,114.000
+1119,Absci,Vancouver,United States,Healthcare,0,2022-08-09,40,,Post-IPO,237.000
+1120,Dooly,Vancouver,Canada,Sales,0,2022-08-09,12,,Series B,102.000
+1121,Berkeley Lights,SF Bay Area,United States,Healthcare,0,2022-08-09,,0.120000,Post-IPO,272.000
+1122,DailyPay,New York City,United States,Finance,0,2022-08-09,,0.150000,Unknown,814.000
+1123,Haus,SF Bay Area,United States,Food,0,2022-08-09,,1.000000,Seed,7.000
+1124,Kaltura,New York City,United States,Media,0,2022-08-09,,0.100000,Post-IPO,166.000
+1127,Groupon,Chicago,United States,Retail,0,2022-08-08,500,0.150000,Post-IPO,1400.000
+1128,Loggi,Sao Paulo,Brazil,Logistics,0,2022-08-08,500,0.150000,Series F,507.000
+1129,Vroom,New York City,United States,Transportation,0,2022-08-08,337,,Post-IPO,1300.000
+1130,Warby Parker,New York City,United States,Consumer,0,2022-08-08,63,,Post-IPO,535.000
+1131,Labelbox,SF Bay Area,United States,Data,0,2022-08-08,36,,Series D,188.000
+1132,Perion,Tel Aviv,Israel,Marketing,0,2022-08-08,20,0.050000,Post-IPO,76.000
+1133,Daily Harvest,New York City,United States,Food,0,2022-08-08,,0.150000,Series D,120.000
+1135,iRobot,Boston,United States,Consumer,0,2022-08-05,140,0.100000,Acquired,30.000
+1136,Mejuri,Toronto,Canada,Retail,0,2022-08-05,50,0.100000,Series B,28.000
+1137,Uberflip,Toronto,Canada,Marketing,0,2022-08-05,31,0.170000,Series A,42.000
+1140,Doma,SF Bay Area,United States,Finance,0,2022-08-04,250,0.130000,Post-IPO,679.000
+1141,Article,Vancouver,Canada,Retail,0,2022-08-04,216,0.170000,Series B,
+1142,Jam City,Los Angeles,United States,Consumer,0,2022-08-04,200,0.170000,Unknown,652.000
+1143,10X Genomics,SF Bay Area,United States,Healthcare,0,2022-08-04,100,0.080000,Post-IPO,242.000
+1144,LEAD,Mumbai,India,Education,0,2022-08-04,80,0.040000,Series E,166.000
+1145,Zendesk,SF Bay Area,United States,Support,0,2022-08-04,80,,Acquired,85.000
+1146,On Deck,SF Bay Area,United States,Education,0,2022-08-04,73,0.330000,Series A,20.000
+1147,RenoRun,Montreal,Canada,Construction,0,2022-08-04,70,0.120000,Series B,163.000
+1148,RingCentral,SF Bay Area,United States,Support,0,2022-08-04,50,,Post-IPO,44.000
+1149,Medly,New York City,United States,Healthcare,0,2022-08-04,,0.160000,Series C,100.000
+1150,Nomad,Sao Paulo,Brazil,Finance,0,2022-08-04,,0.200000,Series B,290.000
+1152,Weedmaps,Los Angeles,United States,Other,0,2022-08-04,,0.100000,Acquired,
+1153,Zenius,Jakarta,Indonesia,Education,0,2022-08-04,,0.300000,Series B,20.000
+1154,Healthcare.com,Miami,United States,Healthcare,0,2022-08-03,149,,Series C,244.000
+1155,Unbounce,Vancouver,Canada,Marketing,0,2022-08-03,47,0.200000,Series A,39.000
+1156,Beyond Meat,Los Angeles,United States,Food,0,2022-08-03,40,,Post-IPO,122.000
+1157,The Org,New Delhi,United States,HR,0,2022-08-03,13,,Series B,39.000
+1159,Puppet,Portland,United States,Infrastructure,0,2022-08-03,,0.150000,Acquired,189.000
+1160,SoundCloud,Berlin,Germany,Consumer,0,2022-08-03,,0.200000,Unknown,542.000
+1161,Talkwalker,Luxembourg,Luxembourg,Marketing,0,2022-08-03,,0.150000,Private Equity,9.000
+1162,Robinhood,SF Bay Area,United States,Finance,0,2022-08-02,713,0.230000,Post-IPO,5600.000
+1163,Latch,New York City,United States,Security,0,2022-08-02,115,0.370000,Post-IPO,342.000
+1164,Vedantu,Bengaluru,India,Education,0,2022-08-02,100,,Series E,292.000
+1165,Seegrid,Pittsburgh,United States,Logistics,0,2022-08-02,90,,Unknown,107.000
+1166,Nylas,SF Bay Area,United States,Product,0,2022-08-02,80,0.250000,Series C,175.000
+1167,Outreach,Seattle,United States,Sales,0,2022-08-02,60,0.050000,Series G,489.000
+1168,Sendy,Nairobi,Kenya,Logistics,0,2022-08-02,54,0.200000,Series B,26.000
+1169,The Predictive Index,Boston,United States,HR,0,2022-08-02,40,,Acquired,71.000
+1170,Sendy,Nairobi,Kenya,Logistics,0,2022-08-02,30,0.100000,Series B,26.000
+1171,Stedi,Boulder,United States,Product,0,2022-08-02,23,0.300000,Series B,75.000
+1172,Glossier,New York City,United States,Retail,0,2022-08-02,19,0.080000,Series E,266.000
+1173,Butterfly Network,New Haven,United States,Healthcare,0,2022-08-02,,0.100000,Post-IPO,530.000
+1175,Hash,Sao Paulo,Brazil,Finance,0,2022-08-01,58,0.500000,Series C,58.000
+1180,Perceptive Automata,Boston,United States,Transportation,0,2022-08-01,,1.000000,Series A,20.000
+1182,Metigy,Sydney,Australia,Marketing,0,2022-07-31,75,1.000000,Series B,18.000
+1183,Vee,Tel Aviv,Israel,HR,0,2022-07-31,16,0.320000,Seed,15.000
+1184,Gatherly,Atlanta,United States,Marketing,0,2022-07-31,,0.500000,,
+1185,Ola,Bengaluru,India,Transportation,0,2022-07-29,1000,,Series J,5000.000
+1186,Clearco,Toronto,Canada,Fin-Tech,0,2022-07-29,125,0.250000,Series C,681.000
+1187,Imperfect Foods,SF Bay Area,United States,Food,0,2022-07-29,50,,Series D,229.000
+1188,Shelf Engine,Seattle,United States,Food,0,2022-07-29,43,,Series B,58.000
+1189,Quantcast,SF Bay Area,United States,Marketing,0,2022-07-29,40,0.060000,Series C,65.000
+1190,Sherpa,Toronto,Canada,Travel,0,2022-07-29,22,,Unknown,11.000
+1193,Yabonza,Sydney,Australia,Real Estate,0,2022-07-29,,1.000000,Unknown,6.000
+1194,Ribbon,New York City,United States,Real Estate,0,2022-07-28,136,,Series C,405.000
+1195,Career Karma,SF Bay Area,United States,Education,0,2022-07-28,60,0.330000,Series B,51.000
+1196,Metromile,SF Bay Area,United States,Finance,0,2022-07-28,60,0.200000,Acquired,510.000
+1197,Laybuy,Auckland,New Zealand,Finance,0,2022-07-28,45,,Post-IPO,130.000
+1198,Allbirds,SF Bay Area,United States,Retail,0,2022-07-28,23,,Post-IPO,202.000
+1199,TextNow,Waterloo,Canada,Consumer,0,2022-07-28,22,,Seed,1.000
+1200,2U,Washington D.C.,United States,Education,0,2022-07-28,,0.200000,Post-IPO,426.000
+1203,Change.org,SF Bay Area,United States,Other,0,2022-07-28,,0.190000,Series D,72.000
+1205,Turntide,SF Bay Area,United States,Energy,0,2022-07-28,,0.200000,Unknown,491.000
+1206,Rivian,Detroit,United States,Transportation,0,2022-07-27,840,0.060000,Post-IPO,10700.000
+1207,Vox Media,Washington D.C.,United States,Media,0,2022-07-27,39,0.020000,Series F,307.000
+1208,Coinsquare,Toronto,Canada,Crypto,0,2022-07-27,30,0.240000,Unknown,98.000
+1209,Skai,Tel Aviv,Israel,Marketing,0,2022-07-27,30,0.040000,Series E,60.000
+1210,Shopify,Ottawa,Canada,Retail,0,2022-07-26,1000,0.100000,Post-IPO,122.000
+1211,McMakler,Berlin,Germany,Real Estate,0,2022-07-26,90,,Unknown,214.000
+1212,Fiverr,Tel Aviv,Israel,Other,0,2022-07-26,60,0.080000,Post-IPO,111.000
+1213,InDebted,Sydney,Australia,Finance,0,2022-07-26,40,0.170000,Series B,41.000
+1214,Outbrain,New York City,United States,Marketing,0,2022-07-26,38,0.030000,Post-IPO,394.000
+1215,Dover,SF Bay Area,United States,Recruiting,0,2022-07-26,23,0.300000,Series A,22.000
+1216,Immutable,Sydney,Australia,Crypto,0,2022-07-26,20,0.060000,Series C,279.000
+1217,Zymergen,SF Bay Area,United States,Other,0,2022-07-25,80,,Acquired,974.000
+1218,Pear Therapeutics,Boston,United States,Healthcare,0,2022-07-25,25,0.090000,Post-IPO,409.000
+1219,Included Health,SF Bay Area,United States,Healthcare,0,2022-07-25,,0.060000,Series E,272.000
+1220,Soluto,Tel Aviv,Israel,Support,0,2022-07-24,120,1.000000,Acquired,18.000
+1221,Eucalyptus,Sydney,United States,Healthcare,0,2022-07-22,50,0.200000,Series C,69.000
+1222,Workstream,SF Bay Area,United States,HR,0,2022-07-22,45,,Series B,58.000
+1223,Quanto,Sao Paulo,Brazil,Finance,0,2022-07-22,28,0.220000,Series A,15.000
+1224,Clarify Health,SF Bay Area,United States,Healthcare,0,2022-07-22,15,0.050000,Series D,328.000
+1226,Boosted Commerce,Los Angeles,United States,Retail,0,2022-07-22,,0.050000,Series B,137.000
+1230,Blockchain.com,London,United Kingdom,Crypto,0,2022-07-21,150,0.250000,Series D,490.000
+1231,Callisto Media,SF Bay Area,United States,Media,0,2022-07-21,140,0.350000,Series D,
+1232,AppGate,Miami,United States,Security,0,2022-07-21,130,0.220000,Post-IPO,
+1233,WHOOP,Boston,United States,Fitness,0,2022-07-21,95,0.150000,Series F,404.000
+1234,Rad Power Bikes,Seattle,United States,Transportation,0,2022-07-21,63,0.100000,Series D,329.000
+1235,Lunchbox,New York City,United States,Food,0,2022-07-21,60,0.330000,Series B,72.000
+1236,RealSelf,Seattle,United States,Healthcare,0,2022-07-21,11,0.050000,Series B,42.000
+1237,98point6,Seattle,United States,Healthcare,0,2022-07-21,,0.100000,Series E,247.000
+1239,InVision,New York City,United States,Product,0,2022-07-21,,0.500000,Series F,356.000
+1242,Just Eat Takeaway,Amsterdam,Netherlands,Food,0,2022-07-20,390,,Post-IPO,2800.000
+1243,Flyhomes,Seattle,United States,Real Estate,0,2022-07-20,200,0.200000,Series C,310.000
+1244,Varo,SF Bay Area,United States,Finance,0,2022-07-20,75,,Series E,992.000
+1245,BlueStacks,SF Bay Area,United States,Other,0,2022-07-20,60,,Series C,48.000
+1246,Lyft,SF Bay Area,United States,Transportation,0,2022-07-20,60,0.020000,Post-IPO,4900.000
+1247,Introhive,Ferdericton,Canada,Sales,0,2022-07-20,57,0.160000,Series C,125.000
+1248,Zencity,Tel Aviv,Israel,Other,0,2022-07-20,30,0.200000,Unknown,51.000
+1249,Splice,New York City,United States,Media,0,2022-07-20,23,,Series D,159.000
+1250,Forma.ai,Toronto,Canada,Sales,0,2022-07-20,15,0.090000,Series B,58.000
+1251,Arc,SF Bay Area,United States,HR,0,2022-07-20,13,,Seed,1.000
+1252,Invitae,SF Bay Area,United States,Healthcare,0,2022-07-19,1000,,Post-IPO,2000.000
+1253,Olive,Columbus,United States,Healthcare,0,2022-07-19,450,0.310000,Series H,856.000
+1254,M1,Chicago,United States,Finance,0,2022-07-19,38,,Series E,323.000
+1255,SellerX,Berlin,Germany,Retail,0,2022-07-19,28,,Unknown,766.000
+1256,Stint,London,United Kingdom,HR,0,2022-07-19,28,0.200000,Unknown,
+1257,Capsule,New York City,United States,Healthcare,0,2022-07-19,,0.130000,Series D,570.000
+1258,PACT Pharma,SF Bay Area,United States,Healthcare,0,2022-07-18,94,,Series C,200.000
+1259,Gemini,New York City,United States,Crypto,0,2022-07-18,68,0.070000,Unknown,423.000
+1260,Lusha,New York City,United States,Marketing,0,2022-07-18,30,0.100000,Series B,245.000
+1262,Freshly,New York City,United States,Food,0,2022-07-18,,0.250000,Acquired,107.000
+1263,Hydrow,Boston,United States,Fitness,0,2022-07-18,,0.350000,Series D,269.000
+1265,Vimeo,New York City,United States,Consumer,0,2022-07-18,,0.060000,Post-IPO,450.000
+1266,Bright Money,Bengaluru,India,Finance,0,2022-07-15,100,0.500000,Series A,31.000
+1267,Project44,Chicago,United States,Logistics,0,2022-07-15,63,0.050000,Unknown,817.000
+1268,Heroes,London,United States,Retail,0,2022-07-15,24,0.200000,Unknown,265.000
+1269,Aspire,SF Bay Area,United States,Marketing,0,2022-07-15,23,,Series A,27.000
+1270,StyleSeat,SF Bay Area,United States,Consumer,0,2022-07-15,,0.170000,Series C,40.000
+1271,Zego,London,United Kingdom,Finance,0,2022-07-14,85,0.170000,Series C,202.000
+1272,The Mom Project,Chicago,United States,HR,0,2022-07-14,54,0.150000,Series C,115.000
+1273,Unstoppable Domains,SF Bay Area,United States,Crypto,0,2022-07-14,42,0.250000,Series B,7.000
+1274,Kiavi,SF Bay Area,United States,Real Estate,0,2022-07-14,39,0.070000,Series E,240.000
+1277,OpenSea,New York City,United States,Crypto,0,2022-07-14,,0.200000,Series C,427.000
+1278,Wave,Dakar,Senegal,Finance,0,2022-07-13,300,0.150000,Series A,292.000
+1279,Tonal,SF Bay Area,United States,Fitness,0,2022-07-13,262,0.350000,Series E,450.000
+1280,Fabric,New York City,United States,Logistics,0,2022-07-13,120,0.400000,Series C,336.000
+1281,Bryter,Berlin,Germany,Product,0,2022-07-13,100,0.300000,Series B,89.000
+1282,ChowNow,Los Angeles,United States,Food,0,2022-07-13,100,0.200000,Series C,64.000
+1283,Involves,Florianópolis,Brazil,Retail,0,2022-07-13,70,0.180000,Unknown,23.000
+1284,100 Thieves,Los Angeles,United States,Consumer,0,2022-07-13,12,,Series C,120.000
+1285,Nuro,SF Bay Area,United States,Transportation,0,2022-07-13,7,,Series D,2100.000
+1286,Arrival,London,United Kingdom,Transportation,0,2022-07-13,,0.300000,Post-IPO,629.000
+1288,Papa,Miami,United States,Other,0,2022-07-13,,0.150000,Series D,241.000
+1289,Gopuff,Philadelphia,United States,Food,0,2022-07-12,1500,0.100000,Series H,3400.000
+1290,Fraazo,Mumbai,India,Food,0,2022-07-12,150,,Series B,63.000
+1291,Babylon,London,United Kingdom,Healthcare,0,2022-07-12,100,,Post-IPO,1100.000
+1292,Hubilo,SF Bay Area,United States,Marketing,0,2022-07-12,45,0.120000,Series B,153.000
+1293,Airlift,Lahore,Pakistan,Logistics,0,2022-07-12,,1.000000,Series B,109.000
+1296,Hopin,London,United Kingdom,Other,0,2022-07-11,242,0.290000,Series D,1000.000
+1297,Alice,Sao Paulo,Brazil,Healthcare,0,2022-07-11,63,,Series C,174.000
+1298,SundaySky,New York City,United States,Marketing,0,2022-07-11,24,0.130000,Series D,74.000
+1300,Forward,SF Bay Area,United States,Healthcare,0,2022-07-11,,0.050000,Series D,225.000
+1301,Ignite,SF Bay Area,United States,Crypto,0,2022-07-11,,0.500000,Series A,9.000
+1303,PuduTech,Shenzhen,China,Other,0,2022-07-08,1500,,Series C,184.000
+1304,Butler Hospitality,New York City,United States,Food,0,2022-07-08,1000,1.000000,Series B,50.000
+1305,Calibrate,New York City,United States,Healthcare,0,2022-07-08,156,0.240000,Series B,127.000
+1306,NextRoll,SF Bay Area,United States,Marketing,0,2022-07-08,,0.030000,Unknown,108.000
+1307,Argo AI,Pittsburgh,United States,Transportation,0,2022-07-07,150,0.050000,Unknown,3600.000
+1308,Next Insurance,SF Bay Area,United States,Finance,0,2022-07-07,150,0.170000,Series E,881.000
+1309,Adwerx,Durham,United States,Marketing,0,2022-07-07,40,,Unknown,20.000
+1310,Emotive,Los Angeles,United States,Marketing,0,2022-07-07,30,0.180000,Series B,78.000
+1311,Cedar,New York City,United States,Healthcare,0,2022-07-07,,0.240000,Series D,351.000
+1313,Remote,SF Bay Area,United States,HR,0,2022-07-06,100,0.090000,Series C,496.000
+1314,Shopify,Ottawa,Canada,Retail,0,2022-07-06,50,,Post-IPO,122.000
+1315,Anodot,Tel Aviv,United States,Data,0,2022-07-06,35,0.270000,Series C,64.000
+1316,SQream,New York City,United States,Data,0,2022-07-06,30,0.180000,Series B,77.000
+1318,Loft,Sao Paulo,Brazil,Real Estate,0,2022-07-05,384,0.120000,Unknown,788.000
+1319,Bizzabo,New York City,United States,Marketing,0,2022-07-05,120,0.300000,Series E,194.000
+1320,eToro,Tel Aviv,Israel,Finance,0,2022-07-05,100,0.060000,Unknown,322.000
+1321,Verbit,New York City,United States,Data,0,2022-07-05,80,0.100000,Series E,569.000
+1322,Outschool,SF Bay Area,United States,Education,0,2022-07-05,31,0.180000,Series D,240.000
+1323,Bullish,Hong Kong,Hong Kong,Crypto,0,2022-07-05,30,0.080000,Unknown,300.000
+1324,Transmit Security,Boston,United States,Security,0,2022-07-05,27,0.070000,Series A,583.000
+1325,Thimble,New York City,United States,Fin-Tech,0,2022-07-05,20,0.330000,Series A,28.000
+1326,Syte,Tel Aviv,Israel,Retail,0,2022-07-05,13,0.080000,Series C,71.000
+1327,Lightricks,Jerusalem,Israel,Consumer,0,2022-07-04,80,0.120000,Series D,335.000
+1328,Chessable,London,United Kingdom,Consumer,0,2022-07-04,29,,Acquired,0.000
+1329,Sendle,Sydney,Australia,Logistics,0,2022-07-04,27,0.120000,Series C,69.000
+1330,Lendis,Berlin,Germany,Other,0,2022-07-04,18,0.150000,Series A,90.000
+1332,Gorillas,Berlin,Germany,Food,0,2022-07-03,540,,Series C,1300.000
+1333,Celsius,New York City,United States,Crypto,0,2022-07-03,150,0.250000,Series B,864.000
+1336,Zepto,Brisbane,Australia,Finance,0,2022-07-02,,0.100000,Series A,25.000
+1337,WanderJaunt,SF Bay Area,United States,Travel,0,2022-07-01,85,1.000000,Series B,26.000
+1338,Canoo,Los Angeles,United States,Transportation,0,2022-07-01,58,0.060000,Post-IPO,300.000
+1339,Bamboo Health,Louisville,United States,Healthcare,0,2022-07-01,52,,Unknown,
+1340,Teleport,SF Bay Area,United States,Infrastructure,0,2022-07-01,15,0.060000,Series C,169.000
+1342,Enjoy,SF Bay Area,United States,Retail,0,2022-06-30,400,0.180000,Post-IPO,310.000
+1343,Crejo.Fun,Bengaluru,India,Education,0,2022-06-30,170,1.000000,Seed,3.000
+1344,Stash Financial,New York City,United States,Finance,0,2022-06-30,40,0.080000,Unknown,480.000
+1345,Nate,New York City,United States,Retail,0,2022-06-30,30,0.200000,Series A,47.000
+1346,Snyk,Boston,United States,Security,0,2022-06-30,30,,Series F,849.000
+1347,Stream,Boulder,United States,Product,0,2022-06-30,20,0.120000,Series B,58.000
+1348,Finleap Connect,Hamburg,Germany,Finance,0,2022-06-30,14,0.100000,Series A,22.000
+1349,Abra,SF Bay Area,United States,Crypto,0,2022-06-30,12,0.050000,Series C,106.000
+1350,Gavelytics,Los Angeles,United States,Legal,0,2022-06-30,,1.000000,Seed,5.000
+1352,Sundae,SF Bay Area,United States,Real Estate,0,2022-06-30,,0.150000,Series C,135.000
+1353,Toppr,Mumbai,India,Education,0,2022-06-29,350,,Acquired,112.000
+1354,Unity,SF Bay Area,United States,Other,0,2022-06-29,200,0.040000,Post-IPO,1300.000
+1355,Niantic,SF Bay Area,United States,Consumer,0,2022-06-29,85,0.080000,Series D,770.000
+1356,AvantStay,Los Angeles,United States,Travel,0,2022-06-29,80,,Unknown,811.000
+1357,Qumulo,Seattle,United States,Data,0,2022-06-29,80,0.190000,Series E,347.000
+1358,Clutch,Toronto,Canada,Transportation,0,2022-06-29,76,0.220000,Series B,153.000
+1359,Parallel Wireless,Nashua,United States,Infrastructure,0,2022-06-29,60,,Unknown,8.000
+1360,Oye Rickshaw,New Delhi,India,Transportation,0,2022-06-29,40,0.200000,Unknown,13.000
+1361,Rows,Berlin,Germany,Other,0,2022-06-29,18,0.300000,Series B,25.000
+1362,Baton,SF Bay Area,United States,Transportation,0,2022-06-29,16,0.250000,Series A,13.000
+1363,Substack,SF Bay Area,United States,Media,0,2022-06-29,13,0.140000,Series B,82.000
+1365,Degreed,SF Bay Area,United States,Education,0,2022-06-29,,0.150000,Series D,411.000
+1366,HomeLight,SF Bay Area,United States,Real Estate,0,2022-06-29,,0.190000,Series D,743.000
+1368,Volt Bank,Sydney,Australia,Finance,0,2022-06-29,,1.000000,Series E,90.000
+1369,Huobi,Beijing,China,Crypto,0,2022-06-28,300,0.300000,Unknown,2.000
+1370,WhiteHat Jr,Mumbai,India,Education,0,2022-06-28,300,,Acquired,11.000
+1371,StockX,Detroit,United States,Retail,0,2022-06-28,120,0.080000,Series E,690.000
+1372,Sidecar Health,Los Angeles,United States,Healthcare,0,2022-06-28,110,0.400000,Series C,163.000
+1373,StockX,Detroit,United States,Retail,0,2022-06-28,80,,Series E,690.000
+1374,Vezeeta,Dubai,United Arab Emirates,Healthcare,0,2022-06-28,50,0.100000,Series D,71.000
+1375,Bright Machines,SF Bay Area,Israel,Data,0,2022-06-28,30,0.080000,Unknown,250.000
+1376,HealthMatch,Sydney,Australia,Healthcare,0,2022-06-28,18,0.500000,Series B,20.000
+1378,Nova Benefits,Bengaluru,India,Healthcare,0,2022-06-28,,0.300000,Series B,41.000
+1379,Una Brands,Singapore,Singapore,Retail,0,2022-06-28,,0.100000,Series A,55.000
+1380,AppLovin,SF Bay Area,United States,Marketing,0,2022-06-27,300,0.120000,Post-IPO,1600.000
+1381,UiPath,New York City,United States,Data,0,2022-06-27,210,0.050000,Post-IPO,2000.000
+1382,Udaan,Bengaluru,India,Retail,0,2022-06-27,180,0.040000,Unknown,1500.000
+1383,Cue,San Diego,United States,Healthcare,0,2022-06-27,170,,Post-IPO,999.000
+1384,Banxa,Melbourne,Australia,Crypto,0,2022-06-27,70,0.300000,Post-IPO,13.000
+1385,SafeGraph,SF Bay Area,United States,Data,0,2022-06-27,27,0.250000,Series B,61.000
+1386,Amount,Chicago,United States,Finance,0,2022-06-27,,0.180000,Unknown,283.000
+1387,Postscript,SF Bay Area,United States,Marketing,0,2022-06-26,43,,Series C,106.000
+1388,Bitpanda,Vienna,Austria,Crypto,0,2022-06-24,270,0.270000,Series C,546.000
+1389,Sunday,Atlanta,United States,Finance,0,2022-06-24,90,0.230000,Series A,124.000
+1390,Bestow,Dallas,United States,Finance,0,2022-06-24,41,0.140000,Series C,137.000
+1391,Ethos Life,SF Bay Area,United States,Finance,0,2022-06-24,40,0.120000,Series D,406.000
+1394,Netflix,SF Bay Area,United States,Media,0,2022-06-23,300,0.030000,Post-IPO,121900.000
+1395,Aura,Boston,United States,Security,0,2022-06-23,70,0.090000,Series F,500.000
+1396,Pipl,Spokane,United States,Security,0,2022-06-23,22,0.130000,Unknown,19.000
+1397,Vouch,SF Bay Area,United States,Finance,0,2022-06-23,15,0.070000,Series C,159.000
+1398,Voyage SMS,Los Angeles,United States,Marketing,0,2022-06-23,8,0.130000,Unknown,10.000
+1399,Esper,Seattle,United States,Other,0,2022-06-23,,0.120000,Series A,10.000
+1400,Kune,Nairobi,Kenya,Food,0,2022-06-23,,1.000000,Seed,1.000
+1402,Orchard,New York City,United States,Real Estate,0,2022-06-23,,0.100000,Series D,472.000
+1403,Ro,New York City,United States,Healthcare,0,2022-06-23,,0.180000,Unknown,1000.000
+1404,StreamElements,Tel Aviv,Israel,Media,0,2022-06-23,,0.200000,Series B,111.000
+1405,MasterClass,SF Bay Area,United States,Education,0,2022-06-22,120,0.200000,Series E,461.000
+1406,IronNet,Washington D.C.,United States,Security,0,2022-06-22,90,0.350000,Post-IPO,410.000
+1407,Bungalow,SF Bay Area,United States,Real Estate,0,2022-06-22,70,,Series C,171.000
+1408,IronNet,Washington D.C.,United States,Security,0,2022-06-22,55,0.170000,Post-IPO,410.000
+1409,Sprinklr,New York City,United States,Support,0,2022-06-22,50,,Post-IPO,429.000
+1410,Superpedestrian,Boston,United States,Transportation,0,2022-06-22,35,0.070000,Series C,261.000
+1411,Voi,Stockholm,United States,Transportation,0,2022-06-22,35,0.100000,Series D,515.000
+1412,Balto,St. Louis,United States,Sales,0,2022-06-22,30,,Series B,51.000
+1413,Ritual,Toronto,Canada,Food,0,2022-06-22,23,0.160000,Series C,134.000
+1415,Voly,Sydney,Australia,Food,0,2022-06-22,,0.500000,Seed,13.000
+1416,Ebanx,Curitiba,Brazil,Finance,0,2022-06-21,340,0.200000,Series B,460.000
+1417,TaskUs,Los Angeles,United States,Support,0,2022-06-21,52,0.000000,Post-IPO,279.000
+1418,Community,Los Angeles,United States,Marketing,0,2022-06-21,40,0.300000,Unknown,40.000
+1419,Sourcegraph,SF Bay Area,United States,Product,0,2022-06-21,24,0.080000,Series D,248.000
+1420,Frubana,Bogota,Colombia,Food,0,2022-06-21,,0.030000,Series C,202.000
+1421,SuperLearn,Bengaluru,India,Education,0,2022-06-21,,1.000000,Seed,0.000
+1422,Tray.io,SF Bay Area,United States,Data,0,2022-06-21,,0.100000,Series C,109.000
+1423,Bybit,Singapore,Singapore,Crypto,0,2022-06-20,600,0.300000,Unknown,
+1424,SummerBio,SF Bay Area,United States,Healthcare,0,2022-06-20,101,1.000000,Unknown,7.000
+1425,Trax,Singapore,Singapore,Retail,0,2022-06-20,100,0.120000,Series E,1000.000
+1426,Aqgromalin,Chennai,India,Food,0,2022-06-20,80,0.300000,Unknown,12.000
+1427,Bonsai,Toronto,Canada,Retail,0,2022-06-20,30,0.550000,Series A,27.000
+1428,Brighte,Sydney,Australia,Energy,0,2022-06-20,30,0.150000,Series C,145.000
+1429,Buzzer,New York City,United States,Media,0,2022-06-20,,0.200000,Unknown,32.000
+1431,CityMall,Gurugram,India,Retail,0,2022-06-19,191,0.300000,Series C,112.000
+1432,BitOasis,Dubai,United Arab Emirates,Crypto,0,2022-06-19,9,0.050000,Series B,30.000
+1433,Unacademy,Bengaluru,India,Education,0,2022-06-18,150,0.030000,Series H,838.000
+1434,Bytedance,Shanghai,China,Consumer,0,2022-06-17,150,,Unknown,9400.000
+1435,Socure,Reno,United States,Finance,0,2022-06-17,69,0.130000,Series E,646.000
+1436,Finite State,Columbus,United States,Security,0,2022-06-17,16,0.200000,Series B,49.000
+1437,JOKR,New York City,United States,Food,0,2022-06-16,50,0.050000,Series B,430.000
+1438,Zumper,SF Bay Area,United States,Real Estate,0,2022-06-16,45,0.150000,Series D,178.000
+1439,PharmEasy,Mumbai,India,Healthcare,0,2022-06-16,40,,Unknown,1600.000
+1440,Circulo Health,Columbus,United States,Healthcare,0,2022-06-16,,0.500000,Series A,50.000
+1441,Swappie,Helsinki,Finland,Retail,0,2022-06-15,250,0.170000,Series C,169.000
+1442,Wealthsimple,Toronto,Canada,Finance,0,2022-06-15,159,0.130000,Unknown,900.000
+1443,Weee!,SF Bay Area,United States,Food,0,2022-06-15,150,0.100000,Series E,863.000
+1444,Notarize,Boston,United States,Legal,0,2022-06-15,110,0.250000,Series D,213.000
+1445,Elementor,Tel Aviv,Israel,Media,0,2022-06-15,60,0.150000,Unknown,65.000
+1446,Tonkean,SF Bay Area,United States,Other,0,2022-06-15,23,0.230000,Series B,83.000
+1447,Airtame,Copenhagen,Denmark,Consumer,0,2022-06-15,15,,Unknown,7.000
+1448,OpenWeb,Tel Aviv,Israel,Media,0,2022-06-15,14,0.050000,Series E,223.000
+1449,Swyft,Toronto,Canada,Logistics,0,2022-06-15,10,0.300000,Series A,20.000
+1451,JetClosing,Seattle,United States,Real Estate,0,2022-06-15,,1.000000,Series B,44.000
+1452,Coinbase,SF Bay Area,United States,Crypto,0,2022-06-14,1100,0.180000,Post-IPO,549.000
+1453,Redfin,Seattle,United States,Real Estate,0,2022-06-14,470,0.080000,Post-IPO,319.000
+1454,Compass,New York City,United States,Real Estate,0,2022-06-14,450,0.100000,Post-IPO,1600.000
+1455,Sami,Sao Paulo,Brazil,Healthcare,0,2022-06-14,75,0.150000,Unknown,36.000
+1456,Breathe,New Delhi,India,Healthcare,0,2022-06-14,50,0.330000,Series A,6.000
+1457,Hunty,Bogota,Colombia,HR,0,2022-06-14,30,,Seed,6.000
+1458,TIFIN,Boulder,United States,Crypto,0,2022-06-14,24,0.100000,Series D,204.000
+1461,BlockFi,New York City,United States,Crypto,0,2022-06-13,250,0.200000,Series E,1000.000
+1462,Wave Sports and Entertainment,Los Angeles,United States,Media,0,2022-06-13,56,0.330000,Series B,65.000
+1463,Studio,SF Bay Area,United States,Education,0,2022-06-13,33,0.400000,Series B,50.000
+1465,Desktop Metal,Boston,United States,Other,0,2022-06-13,,0.120000,Post-IPO,811.000
+1466,Crypto.com,Singapore,Singapore,Crypto,0,2022-06-10,260,0.050000,Unknown,156.000
+1467,FarEye,New Delhi,India,Logistics,0,2022-06-10,250,0.300000,Series E,150.000
+1468,Berlin Brands Group,Berlin,Germany,Retail,0,2022-06-10,100,0.100000,Unknown,1000.000
+1469,Sanar,Sao Paulo,Brazil,Healthcare,0,2022-06-10,60,0.200000,Unknown,11.000
+1470,Freetrade,London,United Kingdom,Finance,0,2022-06-10,45,0.150000,Unknown,133.000
+1471,Albert,Los Angeles,United States,Finance,0,2022-06-10,20,0.080000,Series C,175.000
+1474,Ziroom,Beijing,China,Real Estate,0,2022-06-10,,0.200000,Unknown,2100.000
+1475,OneTrust,Atlanta,United States,Security,0,2022-06-09,950,0.250000,Series C,926.000
+1476,Stitch Fix,SF Bay Area,United States,Retail,0,2022-06-09,330,0.150000,Post-IPO,79.000
+1477,Daniel Wellington,Stockholm,Sweden,Retail,0,2022-06-09,200,0.150000,Unknown,
+1478,Convoy,Seattle,United States,Logistics,0,2022-06-09,90,0.070000,Series E,1100.000
+1479,Hologram,Chicago,United States,Infrastructure,0,2022-06-09,80,0.400000,Series B,82.000
+1480,Boozt,Malmö,Sweden,Retail,0,2022-06-09,70,0.050000,Post-IPO,56.000
+1481,The Grommet,Boston,United States,Retail,0,2022-06-09,40,1.000000,Acquired,5.000
+1482,Stashaway,Singapore,Singapore,Finance,0,2022-06-09,31,0.140000,Series D,61.000
+1483,Preply,Boston,United States,Education,0,2022-06-09,26,0.050000,Series C,100.000
+1484,Jellysmack,New York City,United States,Media,0,2022-06-09,,0.080000,Series C,22.000
+1485,Starship,SF Bay Area,United States,Transportation,0,2022-06-09,,0.110000,Series B,197.000
+1487,Sonder,SF Bay Area,United States,Travel,0,2022-06-08,250,0.210000,Post-IPO,839.000
+1488,Kavak,Sao Paulo,Brazil,Transportation,0,2022-06-08,150,,Series E,1600.000
+1489,Truepill,SF Bay Area,United States,Healthcare,0,2022-06-08,150,0.150000,Series D,255.000
+1490,iPrice Group,Kuala Lumpur,Malaysia,Retail,0,2022-06-08,50,0.200000,Unknown,26.000
+1491,Memmo,Stockholm,Sweden,Consumer,0,2022-06-08,,0.400000,Unknown,24.000
+1492,Cazoo,London,United Kingdom,Transportation,0,2022-06-07,750,0.150000,Post-IPO,2000.000
+1494,Rupeek,Bengaluru,India,Finance,0,2022-06-07,180,0.150000,Unknown,172.000
+1495,Lummo,Jakarta,Indonesia,Marketing,0,2022-06-07,150,,Series C,149.000
+1496,Bird,Los Angeles,United States,Transportation,0,2022-06-07,138,0.230000,Post-IPO,783.000
+1497,ID.me,Washington D.C.,United States,Security,0,2022-06-07,130,,Unknown,275.000
+1498,KiwiCo,SF Bay Area,United States,Retail,0,2022-06-07,40,,Unknown,11.000
+1501,Propzy,Ho Chi Minh City,Vietnam,Real Estate,0,2022-06-07,,0.500000,Series A,33.000
+1502,Clearco,Toronto,Canada,Finance,0,2022-06-06,60,,Series C,681.000
+1503,Dutchie,Bend,United States,Other,0,2022-06-06,50,0.070000,Series D,603.000
+1505,Deep Instinct,New York City,United States,Security,0,2022-06-06,,0.100000,Series D,259.000
+1506,Sendoso,SF Bay Area,United States,Marketing,0,2022-06-06,,0.140000,Series C,152.000
+1507,Eruditus,Mumbai,India,Education,0,2022-06-04,40,,Series E,1200.000
+1508,Afterverse,Brasilia,Brazil,Consumer,0,2022-06-03,60,0.200000,Unknown,
+1509,Superhuman,SF Bay Area,United States,Consumer,0,2022-06-03,23,0.220000,Series C,108.000
+1510,Food52,New York City,United States,Food,0,2022-06-03,21,0.150000,Acquired,176.000
+1511,5B Solar,Sydney,Australia,Energy,0,2022-06-03,,0.250000,Series A,12.000
+1513,Tesla,Austin,United States,Transportation,0,2022-06-03,,0.100000,Post-IPO,20200.000
+1514,Carbon Health,SF Bay Area,United States,Healthcare,0,2022-06-02,250,0.080000,Series D,522.000
+1515,Favo,Sao Paulo,Brazil,Food,0,2022-06-02,170,,Series A,31.000
+1516,PolicyGenius,New York City,United States,Finance,0,2022-06-02,170,0.250000,Series E,286.000
+1517,Yojak,Gurugram,India,Construction,0,2022-06-02,140,0.500000,Seed,3.000
+1518,Envato,Melbourne,Australia,Marketing,0,2022-06-02,100,,Unknown,
+1519,Gemini,New York City,United States,Crypto,0,2022-06-02,100,0.100000,Unknown,423.000
+1520,Stord,Atlanta,United States,Logistics,0,2022-06-02,59,0.080000,Series D,325.000
+1521,Gather,SF Bay Area,United States,Consumer,0,2022-06-02,30,0.330000,Series B,76.000
+1522,Shef,SF Bay Area,United States,Food,0,2022-06-02,29,,Series A,28.000
+1523,IRL,SF Bay Area,United States,Consumer,0,2022-06-02,25,0.250000,Series C,197.000
+1525,Kaodim,Selangor,United States,Consumer,0,2022-06-02,,1.000000,Series B,17.000
+1527,TomTom,Amsterdam,Netherlands,Transportation,0,2022-06-01,500,0.100000,Post-IPO,
+1528,Cybereason,Boston,United States,Security,0,2022-06-01,100,0.060000,Series F,750.000
+1529,Udayy,Gurugram,India,Education,0,2022-06-01,100,1.000000,Seed,2.000
+1530,2TM,Sao Paulo,Brazil,Crypto,0,2022-06-01,90,0.120000,Unknown,250.000
+1531,Curve,London,United Kingdom,Finance,0,2022-06-01,65,0.100000,Series C,182.000
+1532,Loom,SF Bay Area,United States,Product,0,2022-06-01,34,0.140000,Series C,203.000
+1533,Skillshare,New York City,United States,Education,0,2022-06-01,31,,Unknown,136.000
+1534,Impala,London,United Kingdom,Travel,0,2022-06-01,30,0.350000,Series B,32.000
+1535,Eaze,SF Bay Area,United States,Consumer,0,2022-06-01,25,,Series D,202.000
+1536,Side,SF Bay Area,United States,Real Estate,0,2022-06-01,,0.100000,Unknown,313.000
+1537,Truck It In,Karachi,Pakistan,Logistics,0,2022-06-01,,0.300000,Seed,17.000
+1538,Playtika,Tel Aviv,Israel,Consumer,0,2022-05-31,250,0.060000,Post-IPO,
+1539,Replicated,Los Angeles,United States,Infrastructure,0,2022-05-31,50,,Series C,85.000
+1540,Tomo,Stamford,United States,Finance,0,2022-05-31,44,0.330000,Series A,110.000
+1541,Getta,Tel Aviv,Israel,Transportation,0,2022-05-31,30,,Series A,49.000
+1542,BookClub,Salt Lake City,United States,Education,0,2022-05-31,12,0.250000,Series A,26.000
+1544,SWVL,Dubai,United Arab Emirates,Transportation,0,2022-05-30,400,0.320000,Post-IPO,132.000
+1545,Mobile Premier League,Bengaluru,India,Consumer,0,2022-05-30,100,0.100000,Series E,375.000
+1546,SumUp,Sao Paulo,Brazil,Finance,0,2022-05-30,100,0.030000,Unknown,50.000
+1548,FrontRow,Bengaluru,India,Education,0,2022-05-27,145,0.300000,Series A,17.000
+1549,Daloopa,New Delhi,India,Data,0,2022-05-27,40,,Series A,23.000
+1550,Uncapped,London,United Kingdom,Finance,0,2022-05-27,29,0.260000,Unknown,118.000
+1554,VTEX,Sao Paulo,Brazil,Retail,0,2022-05-26,200,0.130000,Post-IPO,365.000
+1555,Bitso,Mexico City,Mexico,Crypto,0,2022-05-26,80,0.110000,Series C,378.000
+1556,Foodpanda,Bucharest,Romania,Food,0,2022-05-26,80,,Acquired,749.000
+1557,Dazn,London,United Kingdom,Consumer,0,2022-05-26,50,0.020000,Unknown,
+1558,Lacework,SF Bay Area,United States,Security,0,2022-05-25,300,0.200000,Series D,1900.000
+1559,Bolt,SF Bay Area,United States,Finance,0,2022-05-25,240,0.270000,Series E,1300.000
+1560,PeerStreet,Los Angeles,United States,Finance,0,2022-05-25,75,,Series C,121.000
+1561,Kontist,Berlin,Germany,Finance,0,2022-05-25,50,0.250000,Series B,53.000
+1562,Nuri,Berlin,Germany,Finance,0,2022-05-25,45,0.200000,Series B,42.000
+1563,Coterie Insurance,Cincinnati,United States,Finance,0,2022-05-25,30,0.200000,Series B,70.000
+1564,Airlift,Lahore,Pakistan,Logistics,0,2022-05-25,,0.310000,Series B,109.000
+1565,Getir,Istanbul,Turkey,Food,0,2022-05-25,,0.140000,Series E,1800.000
+1566,Zapp,London,United Kingdom,Food,0,2022-05-25,,0.100000,,300.000
+1567,Gorillas,Berlin,Germany,Food,0,2022-05-24,300,0.500000,Series C,1300.000
+1568,Zenius,Jakarta,Indonesia,Education,0,2022-05-24,200,,Series B,20.000
+1569,The Zebra,Austin,United States,Finance,0,2022-05-24,40,,Series D,256.000
+1570,Klarna,Stockholm,Sweden,Finance,0,2022-05-23,700,0.100000,Unknown,3700.000
+1571,PayPal,SF Bay Area,United States,Finance,0,2022-05-23,83,,Post-IPO,216.000
+1572,Buenbit,Buenos Aires,Argentina,Crypto,0,2022-05-23,80,0.450000,Series A,11.000
+1573,BeyondMinds,Tel Aviv,Israel,Data,0,2022-05-23,65,1.000000,Series A,16.000
+1574,ClickUp,San Diego,United States,Other,0,2022-05-23,60,0.070000,Series C,537.000
+1575,Airtime,New York City,United States,Consumer,0,2022-05-23,30,0.200000,Series B,33.000
+1577,MFine,Bengaluru,India,Healthcare,0,2022-05-21,600,0.750000,Series C,97.000
+1578,Latch,New York City,United States,Security,0,2022-05-20,130,0.280000,Post-IPO,342.000
+1579,Outside,Boulder,United States,Media,0,2022-05-20,87,0.150000,Series B,174.000
+1580,Skillz,SF Bay Area,United States,Consumer,0,2022-05-20,70,0.100000,Post-IPO,287.000
+1581,Cars24,Gurugram,India,Transportation,0,2022-05-19,600,0.060000,Series G,1300.000
+1582,Vedantu,Bengaluru,India,Education,0,2022-05-18,424,0.070000,Series E,292.000
+1583,Netflix,SF Bay Area,United States,Media,0,2022-05-17,150,0.010000,Post-IPO,121900.000
+1584,Kry,Stockholm,Sweden,Healthcare,0,2022-05-17,100,0.100000,Series D,568.000
+1585,Picsart,Miami,United States,Consumer,0,2022-05-17,90,0.080000,Series C,195.000
+1586,Zak,Sao Paulo,United States,Food,0,2022-05-16,100,0.400000,Series A,29.000
+1588,AliExpress Russia,Moscow,Russia,Retail,0,2022-05-14,400,0.400000,Acquired,60.000
+1589,Thirty Madison,New York City,United States,Healthcare,0,2022-05-14,24,,Acquired,209.000
+1590,CommonBond,New York City,United States,Finance,0,2022-05-13,22,,Series D,130.000
+1591,Subspace,Los Angeles,United States,Infrastructure,0,2022-05-13,,1.000000,Series B,
+1592,Zwift,Los Angeles,United States,Fitness,0,2022-05-12,150,,Series C,619.000
+1593,Section4,New York City,United States,Education,0,2022-05-12,32,,Series A,37.000
+1595,DataRobot,Boston,United States,Data,0,2022-05-11,70,0.070000,Series G,1000.000
+1596,Carvana,Phoenix,United States,Transportation,1,2022-05-10,2500,0.120000,Post-IPO,1600.000
+1597,Doma,SF Bay Area,United States,Finance,0,2022-05-10,310,0.150000,Post-IPO,679.000
+1598,Pollen,London,United Kingdom,Travel,0,2022-05-10,200,0.330000,Series C,238.000
+1599,Latch,New York City,United States,Security,0,2022-05-10,30,0.060000,Post-IPO,342.000
+1600,Meero,Paris,France,Other,0,2022-05-09,350,0.500000,Series C,293.000
+1601,Vroom,New York City,United States,Transportation,0,2022-05-09,270,0.140000,Post-IPO,1300.000
+1602,Reef,Miami,United States,Transportation,0,2022-05-06,750,0.050000,Unknown,1500.000
+1603,divvyDOSE,Davenport,United States,Healthcare,0,2022-05-06,62,,Acquired,0.000
+1604,Vedantu,Bengaluru,India,Education,0,2022-05-05,200,0.030000,Series E,292.000
+1605,Mural,SF Bay Area,United States,Product,0,2022-05-05,90,0.100000,Series C,192.000
+1606,On Deck,SF Bay Area,United States,Education,0,2022-05-05,72,0.250000,Series A,20.000
+1607,SEND,Sydney,Australia,Food,0,2022-05-04,300,1.000000,Seed,3.000
+1608,Colossus,Boston,United States,Energy,0,2022-05-04,97,,Series A,41.000
+1609,Cameo,Chicago,United States,Consumer,0,2022-05-04,87,0.250000,Unknown,165.000
+1610,Mainstreet,SF Bay Area,United States,Finance,0,2022-05-04,45,0.300000,Series A,64.000
+1611,Ideoclick,Seattle,United States,Retail,0,2022-05-04,40,,Series A,7.000
+1612,Vise,New York City,United States,Finance,0,2022-05-04,25,,Series C,128.000
+1613,Bizpay,Sydney,Australia,Finance,0,2022-05-04,,0.300000,Unknown,45.000
+1615,Avo,Tel Aviv,Israel,Food,0,2022-05-01,500,0.670000,Series B,45.000
+1616,Noom,New York City,United States,Healthcare,0,2022-04-29,495,,Series F,657.000
+1617,Domestika,SF Bay Area,United States,Education,0,2022-04-28,150,0.190000,Series D,130.000
+1618,Netflix,SF Bay Area,United States,Media,0,2022-04-28,25,,Post-IPO,121900.000
+1619,Wahoo Fitness,Atlanta,United States,Fitness,0,2022-04-27,50,,Unknown,
+1620,Robinhood,SF Bay Area,United States,Finance,0,2022-04-26,340,0.090000,Post-IPO,5600.000
+1621,Bonsai,Toronto,Canada,Retail,0,2022-04-26,29,0.340000,Series A,27.000
+1622,Sigfox,Toulouse,France,Other,0,2022-04-25,64,,Acquired,277.000
+1623,Clyde,New York City,United States,Marketing,0,2022-04-25,22,,Series B,58.000
+1624,Xiaohongshu,Shanghai,China,Consumer,0,2022-04-21,180,0.090000,Series E,917.000
+1625,Facily,Sao Paulo,Brazil,Retail,0,2022-04-20,260,0.300000,Series D,502.000
+1626,Lemonade,New York City,United States,Finance,0,2022-04-20,52,,Post-IPO,481.000
+1627,Blend,SF Bay Area,United States,Finance,0,2022-04-19,200,0.100000,Post-IPO,665.000
+1628,QuintoAndar,Sao Paulo,Brazil,Real Estate,0,2022-04-19,160,0.040000,Series E,755.000
+1629,Loft,Sao Paulo,Brazil,Real Estate,0,2022-04-19,159,,Unknown,788.000
+1631,Automox,Boulder,United States,Infrastructure,0,2022-04-18,,0.110000,Series C,152.000
+1632,Humble,SF Bay Area,United States,Media,0,2022-04-15,10,,Acquired,4.000
+1633,Halcyon Health,New York City,United States,Healthcare,0,2022-04-15,,1.000000,Unknown,2.000
+1634,Ahead,SF Bay Area,United States,Healthcare,0,2022-04-14,44,1.000000,Unknown,9.000
+1636,Rad Power Bikes,Seattle,United States,Transportation,0,2022-04-12,100,0.140000,Series D,329.000
+1637,Meesho,Bengaluru,India,Retail,0,2022-04-11,150,,Series F,1100.000
+1638,Food52,New York City,United States,Food,0,2022-04-08,20,0.100000,Acquired,176.000
+1639,Unacademy,Bengaluru,India,Education,0,2022-04-07,1000,0.170000,Series H,838.000
+1640,Goodfood,Calgary,Canada,Food,0,2022-04-07,70,,Post-IPO,16.000
+1641,Workrise,Austin,United States,Energy,0,2022-04-05,450,,Series E,752.000
+1642,Fast,SF Bay Area,United States,Finance,0,2022-04-05,,1.000000,Series B,124.000
+1643,BitMEX,Non-U.S.,Seychelles,Crypto,0,2022-04-04,75,0.250000,Seed,0.000
+1644,Legible,Vancouver,Canada,Media,0,2022-04-04,23,0.380000,Post-IPO,3.000
+1645,Lightico,Tel Aviv,Israel,Finance,0,2022-03-31,20,,Series B,42.000
+1646,Sea,Bengaluru,India,Retail,0,2022-03-30,350,,Post-IPO,8600.000
+1647,Rasa,Berlin,Germany,Data,0,2022-03-30,59,0.400000,Series B,40.000
+1648,Gopuff,Philadelphia,United States,Food,0,2022-03-29,450,0.030000,Series H,3400.000
+1649,Thinkific,Vancouver,Canada,Education,0,2022-03-29,100,0.200000,Post-IPO,22.000
+1650,Furlenco,Bengaluru,India,Retail,0,2022-03-26,180,,Series D,228.000
+1651,Grove Collaborative,SF Bay Area,United States,Retail,0,2022-03-19,,0.170000,Series E,474.000
+1652,Storytel,Stockholm,Sweden,Media,0,2022-03-17,100,0.100000,Post-IPO,275.000
+1653,Curology,SF Bay Area,United States,Healthcare,0,2022-03-16,150,,Series D,19.000
+1654,Trell,Bengaluru,India,Retail,0,2022-03-15,300,0.500000,Series B,62.000
+1655,Knock,New York City,United States,Real Estate,0,2022-03-15,115,0.460000,Unknown,654.000
+1656,Talis Biomedical,SF Bay Area,United States,Healthcare,0,2022-03-15,,0.250000,Post-IPO,8.000
+1657,Sezzle,Minneapolis,United States,Finance,0,2022-03-10,,0.200000,Post-IPO,301.000
+1658,Better.com,New York City,United States,Real Estate,0,2022-03-08,3000,0.330000,Unknown,905.000
+1659,Adaptive Biotechnologies,Seattle,United States,Healthcare,0,2022-03-08,100,0.120000,Post-IPO,406.000
+1660,Hyperscience,New York City,United States,Data,0,2022-03-03,100,0.250000,Series E,289.000
+1661,WeDoctor,Non-U.S.,China,Healthcare,0,2022-03-02,500,,Series F,1400.000
+1662,Wish,SF Bay Area,United States,Retail,0,2022-03-01,190,0.150000,Post-IPO,1600.000
+1664,OKCredit,New Delhi,India,Finance,0,2022-02-24,30,,Series B,85.000
+1665,Lido,Mumbai,India,Education,0,2022-02-21,150,,Series A,24.000
+1666,Virgin Hyperloop,Los Angeles,United States,Transportation,0,2022-02-21,111,0.500000,Unknown,368.000
+1667,Trustly,Stockholm,Sweden,Finance,0,2022-02-17,120,,Acquired,28.000
+1668,Liv Up,Sao Paulo,Brazil,Food,0,2022-02-16,100,0.150000,Series D,118.000
+1669,Homie,Salt Lake City,United States,Real Estate,0,2022-02-14,119,0.290000,Series B,35.000
+1670,Hopin,London,United States,Other,0,2022-02-10,138,0.120000,Series D,1000.000
+1671,Daily Harvest,New York City,United States,Food,0,2022-02-10,60,0.200000,Series D,120.000
+1672,Peloton,New York City,United States,Fitness,0,2022-02-08,2800,0.200000,Post-IPO,1900.000
+1674,Rhino,New York City,United States,Real Estate,0,2022-02-03,57,0.200000,Unknown,133.000
+1675,Gopuff,Philadelphia,United States,Food,0,2022-01-26,100,,Series H,3400.000
+1676,Glossier,New York City,United States,Consumer,0,2022-01-26,80,0.330000,Series E,266.000
+1677,Root Insurance,Columbus,United States,Finance,0,2022-01-20,330,,Post-IPO,527.000
+1678,Spin,SF Bay Area,United States,Transportation,0,2022-01-08,,0.250000,Acquired,8.000
+1679,Delivery Hero,Berlin,Germany,Food,0,2021-12-22,300,,Post-IPO,8300.000
+1681,Better.com,New York City,United States,Real Estate,0,2021-12-01,900,0.090000,Unknown,905.000
+1682,BitTitan,Seattle,United States,Data,0,2021-11-18,70,0.270000,Acquired,46.000
+1683,Zillow,Seattle,United States,Real Estate,0,2021-11-02,2000,0.250000,Post-IPO,97.000
+1684,InVision,New York City,United States,Product,0,2021-10-05,22,,Unknown,356.000
+1685,Ozy Media,SF Bay Area,United States,Media,0,2021-10-01,,1.000000,Series C,70.000
+1686,Zymergen,SF Bay Area,United States,Other,0,2021-09-23,120,,Post-IPO,974.000
+1689,Treehouse,Portland,United States,Education,0,2021-09-14,41,0.900000,Series B,12.000
+1691,Tanium,Seattle,United States,Security,0,2021-08-30,30,,Unknown,1000.000
+1692,Flockjay,SF Bay Area,United States,Education,0,2021-08-24,37,0.500000,Series A,14.000
+1693,Bytedance,Shanghai,China,Consumer,0,2021-08-05,1800,,Unknown,9400.000
+1694,Pagarbook,Bengaluru,India,HR,0,2021-07-26,80,,Series A,17.000
+1695,Katerra,SF Bay Area,United States,Construction,0,2021-06-01,2434,1.000000,Unknown,1600.000
+1697,Lambda School,SF Bay Area,United States,Education,0,2021-04-29,65,,Series C,122.000
+1698,Madefire,SF Bay Area,United States,Media,0,2021-04-29,,1.000000,Series B,16.000
+1699,Patreon,SF Bay Area,United States,Media,0,2021-04-26,36,,Series D,165.000
+1700,New Relic,SF Bay Area,United States,Infrastructure,0,2021-04-06,160,0.070000,Post-IPO,214.500
+1702,HuffPo,New York City,United States,Media,0,2021-03-09,47,,Acquired,37.000
+1706,Ninjacart,Bengaluru,India,Food,0,2021-02-23,200,,Unknown,194.000
+1707,Bounce,Bengaluru,India,Transportation,0,2021-02-22,200,0.400000,Series D,214.200
+1708,ThredUp,Chicago,United States,Retail,0,2021-02-09,243,,Series F,305.000
+1709,Indigo,Boston,United States,Other,0,2021-02-09,80,,Series F,1200.000
+1710,Limelight,New York City,United States,Recruiting,0,2021-02-04,13,1.000000,Unknown,
+1711,Quandoo,Berlin,Germany,Food,0,2021-02-03,87,0.200000,Acquired,39.000
+1712,Hubba,Toronto,Canada,Retail,0,2021-02-01,45,1.000000,Series B,61.000
+1713,Bytedance,Mumbai,India,Consumer,0,2021-01-27,1800,,Unknown,7400.000
+1714,Privitar,London,United Kingdom,Data,0,2021-01-27,20,,Series C,150.000
+1715,Shutterfly,SF Bay Area,United States,Retail,0,2021-01-25,800,,Acquired,50.000
+1716,Postmates,SF Bay Area,United States,Food,0,2021-01-23,180,0.150000,Acquired,763.000
+1717,Instacart,SF Bay Area,United States,Food,0,2021-01-21,1877,,Unknown,2400.000
+1718,Pocketmath,Singapore,Singapore,Marketing,0,2021-01-20,21,1.000000,Unknown,20.000
+1719,Dropbox,SF Bay Area,United States,Other,0,2021-01-13,315,0.150000,Post-IPO,1700.000
+1720,Aura Financial,SF Bay Area,United States,Finance,0,2021-01-11,,1.000000,Unknown,584.000
+1721,Simple,Portland,United States,Finance,0,2021-01-07,,1.000000,Acquired,15.000
+1722,WhiteHat Jr,Mumbai,India,Education,0,2021-01-06,1800,,Acquired,11.000
+1723,Pulse Secure,SF Bay Area,United States,Security,0,2020-12-23,78,,Acquired,
+1724,Breather,Montreal,Canada,Real Estate,0,2020-12-16,120,0.800000,Series D,131.000
+1725,Actifio,Boston,United States,Data,0,2020-12-16,54,,Acquired,352.000
+1726,OYO,Gurugram,India,Travel,0,2020-12-08,600,,Series F,3200.000
+1728,Aya,Toronto,United States,Finance,0,2020-11-19,5,0.250000,Seed,3.000
+1729,Domio,New York City,United States,Real Estate,0,2020-11-18,,0.500000,Series B,116.000
+1730,Bridge Connector,Nashville,United States,Healthcare,0,2020-11-17,154,1.000000,Series B,45.000
+1731,Tidepool,SF Bay Area,United States,Healthcare,0,2020-11-17,18,0.400000,Unknown,
+1734,Worksmith,Austin,United States,Retail,0,2020-11-09,30,0.500000,Unknown,3.800
+1735,Rubica,Seattle,United States,Security,0,2020-11-05,,1.000000,Series A,14.000
+1736,Bossa Nova,SF Bay Area,United States,Retail,0,2020-11-02,,0.500000,Unknown,101.600
+1737,LivePerson,New York City,United States,Support,0,2020-11-01,30,,Post-IPO,42.000
+1738,Remedy,Austin,United States,Healthcare,0,2020-10-29,82,,Series A,12.500
+1739,Knotel,New York City,United States,Real Estate,0,2020-10-29,20,0.080000,Series C,560.000
+1741,CodeCombat,SF Bay Area,United States,Education,0,2020-10-23,8,,Series A,8.000
+1742,Quibi,Los Angeles,United States,Media,0,2020-10-21,,1.000000,Private Equity,1800.000
+1744,GetYourGuide,Berlin,Germany,Travel,0,2020-10-14,90,0.170000,Series E,656.000
+1745,OLX India,New Delhi,India,Marketing,0,2020-10-10,250,,Acquired,28.000
+1747,Alto Pharmacy,SF Bay Area,United States,Healthcare,0,2020-09-29,47,0.060000,Series D,356.000
+1751,Air,New York City,United States,Marketing,0,2020-09-16,,0.160000,Series A,18.000
+1752,NS8,Las Vegas,United States,Data,0,2020-09-11,240,0.950000,Series A,157.900
+1753,Bleacher Report,London,United Kingdom,Media,0,2020-09-11,20,,Acquired,40.500
+1754,HubHaus,SF Bay Area,United States,Real Estate,0,2020-09-11,,1.000000,Series A,13.400
+1755,Waze,SF Bay Area,United States,Transportation,0,2020-09-09,30,0.054000,Acquired,67.000
+1756,Ouster,SF Bay Area,United States,Transportation,0,2020-09-08,,0.100000,Series B,132.000
+1759,Awok,Dubai,United Arab Emirates,Retail,0,2020-09-02,,1.000000,Series A,30.000
+1760,Big Fish Games,Seattle,United States,Media,0,2020-09-01,250,,Acquired,95.200
+1761,GoBear,Singapore,Singapore,Finance,0,2020-09-01,22,0.110000,Unknown,97.000
+1762,MakeMyTrip,New Delhi,India,Travel,0,2020-08-31,350,0.100000,Post-IPO,548.000
+1763,Salesforce,SF Bay Area,United States,Sales,0,2020-08-26,1000,0.018500,Post-IPO,65.400
+1765,Superloop,Brisbane,Australia,Infrastructure,0,2020-08-24,30,,Post-IPO,36.000
+1768,Docly,London,United Kingdom,Healthcare,0,2020-08-19,8,0.800000,Seed,15.500
+1770,Lumina Networks,SF Bay Area,United States,Infrastructure,0,2020-08-18,,1.000000,Series A,10.000
+1772,Shopify,Ottawa,Canada,Retail,0,2020-08-14,30,,Post-IPO,122.300
+1775,Mozilla,SF Bay Area,United States,Consumer,0,2020-08-11,250,0.250000,Unknown,2.300
+1776,Eatsy,Singapore,Singapore,Food,0,2020-08-08,20,1.000000,Seed,0.976
+1777,Glossier,New York City,United States,Retail,0,2020-08-07,150,0.380000,Series D,186.400
+1779,Thriver,Toronto,Canada,Food,0,2020-08-06,75,0.500000,Series B,53.000
+1780,Vesta,Atlanta,United States,Sales,0,2020-08-05,56,,Unknown,20.000
+1781,Booking.com,Amsterdam,Netherlands,Travel,0,2020-07-30,4375,0.250000,Acquired,
+1782,Buy.com / Rakuten,SF Bay Area,United States,Retail,0,2020-07-30,87,1.000000,Acquired,42.400
+1785,Procore,Los Angeles,United States,Construction,0,2020-07-28,180,0.090000,Unknown,649.000
+1786,Swiggy,Bengaluru,India,Food,0,2020-07-27,350,0.050000,Series I,1600.000
+1787,Zeitgold,Berlin,Germany,Finance,0,2020-07-27,75,0.720000,Series B,60.180
+1789,Checkr,SF Bay Area,United States,HR,0,2020-07-23,64,0.120000,Series D,309.000
+1790,Sorabel,Jakarta,Indonesia,Retail,0,2020-07-23,,1.000000,Series B,27.000
+1791,LinkedIn,SF Bay Area,United States,Recruiting,0,2020-07-21,960,0.060000,Acquired,154.000
+1792,Lighter Capital,Seattle,United States,Finance,0,2020-07-20,22,0.490000,Series B,15.000
+1793,Curefit,Bengaluru,India,Fitness,0,2020-07-17,120,,Series D,404.600
+1795,Optimizely,SF Bay Area,United States,Marketing,0,2020-07-15,60,0.150000,Series D,251.200
+1796,Skyscanner,Edinburgh,United Kingdom,Travel,0,2020-07-14,300,0.200000,Acquired,197.200
+1798,Yelp,SF Bay Area,United States,Consumer,0,2020-07-13,63,,Post-IPO,56.000
+1799,Bizongo,Mumbai,India,Logistics,0,2020-07-10,140,,Series C,70.000
+1800,Zilingo,Singapore,Singapore,Retail,0,2020-07-09,100,0.120000,Series D,307.000
+1801,PaySense,Mumbai,India,Finance,0,2020-07-09,40,,Acquired,25.600
+1802,Funding Circle,SF Bay Area,United States,Finance,0,2020-07-08,85,,Post-IPO,746.000
+1804,The Wing,New York City,United States,Real Estate,0,2020-07-01,56,,Series C,117.000
+1805,Sharethrough,SF Bay Area,United States,Marketing,0,2020-07-01,18,,Series D,38.000
+1806,Kongregate,SF Bay Area,United States,Media,0,2020-07-01,12,,Series C,19.000
+1807,Havenly,Denver,United States,Consumer,0,2020-07-01,5,,Series C,57.800
+1808,G2,Chicago,United States,Marketing,0,2020-06-30,17,0.050000,Series C,100.800
+1810,Katerra,SF Bay Area,United States,Construction,0,2020-06-29,400,0.070000,Series E,1300.000
+1811,Bounce,Bengaluru,India,Transportation,0,2020-06-29,130,0.220000,Series D,214.200
+1812,Argo AI,Munich,Germany,Transportation,0,2020-06-29,100,,Unknown,3600.000
+1813,Bossa Nova,SF Bay Area,United States,Retail,0,2020-06-29,61,,Unknown,101.600
+1814,New Relic,Portland,United States,Infrastructure,0,2020-06-29,20,,Post-IPO,214.500
+1815,Engine eCommerce,Fayetteville,United States,Retail,0,2020-06-28,,1.000000,Unknown,4.000
+1818,GoDaddy,Austin,United States,Marketing,0,2020-06-24,451,0.060000,Post-IPO,
+1819,Sonos,New York City,United States,Consumer,0,2020-06-24,174,0.120000,Post-IPO,455.200
+1821,Gojek,Jakarta,Indonesia,Transportation,0,2020-06-23,430,0.090000,Series F,4800.000
+1822,ScaleFactor,Austin,United States,Finance,0,2020-06-23,90,0.900000,Series C,103.000
+1823,Dark,SF Bay Area,United States,Product,0,2020-06-23,6,1.000000,Seed,3.000
+1824,Intuit,SF Bay Area,United States,Finance,0,2020-06-22,715,0.070000,Post-IPO,18.000
+1825,WeWork,London,United Kingdom,Real Estate,0,2020-06-19,200,,Series H,19500.000
+1826,Atlas Obscura,New York City,United States,Media,0,2020-06-18,15,,Series B,32.000
+1827,Navi,Bengaluru,India,Finance,0,2020-06-17,40,0.250000,Private Equity,582.000
+1828,PaisaBazaar,Gurugram,India,Finance,0,2020-06-16,1500,0.500000,Series G,496.000
+1829,Grab,Singapore,Singapore,Transportation,0,2020-06-16,360,0.050000,Series I,9900.000
+1830,Splunk,SF Bay Area,United States,Data,0,2020-06-16,70,0.010000,Post-IPO,40.000
+1831,Redox,Madison,United States,Healthcare,0,2020-06-16,44,0.250000,Series C,50.000
+1832,Conga,Denver,United States,Data,0,2020-06-15,,0.110000,Acquired,117.000
+1833,Stockwell AI,SF Bay Area,United States,Retail,0,2020-06-15,,1.000000,Series B,10.000
+1834,Uber,Amsterdam,Netherlands,Transportation,0,2020-06-12,225,0.250000,Post-IPO,24700.000
+1835,SynapseFI,SF Bay Area,United States,Finance,0,2020-06-12,63,0.480000,Series B,50.000
+1836,ScaleFocus,Sofia,Bulgaria,Infrastructure,0,2020-06-11,120,0.100000,Unknown,
+1837,Branch,New York City,United States,Retail,0,2020-06-11,3,0.270000,Seed,2.000
+1838,Her Campus Media,Boston,United States,Media,0,2020-06-10,10,0.180000,Unknown,
+1839,Integrate.ai,Toronto,Canada,Support,0,2020-06-09,26,,Unknown,39.600
+1840,The Athletic,SF Bay Area,United States,Media,0,2020-06-05,46,0.080000,Series D,139.000
+1841,Ethos Life,SF Bay Area,United States,Finance,0,2020-06-05,18,0.140000,Series C,106.000
+1842,Lastline,SF Bay Area,United States,Security,0,2020-06-04,50,0.400000,Series C,52.000
+1843,Builder,Los Angeles,United States,Product,0,2020-06-04,39,0.140000,Series A,29.000
+1845,Monzo,London,United Kingdom,Finance,0,2020-06-03,120,0.080000,Series F,324.000
+1846,Kitty Hawk,SF Bay Area,United States,Aerospace,0,2020-06-03,70,,Unknown,1.000
+1847,SpotHero,Chicago,United States,Transportation,0,2020-06-03,40,0.210000,Series D,117.000
+1848,Credit Sesame,SF Bay Area,United States,Finance,0,2020-06-03,22,0.140000,Series F,120.000
+1849,Circ,Berlin,Germany,Transportation,0,2020-06-02,100,,Acquired,55.000
+1850,Rivian,Detroit,United States,Transportation,0,2020-06-02,40,0.020000,Private Equity,3100.000
+1851,Fundbox,SF Bay Area,United States,Finance,0,2020-06-02,14,0.150000,Series C,453.000
+1852,Descartes Labs,Santa Fe,United States,Data,0,2020-06-02,12,0.160000,Series B,58.000
+1853,MakerBot,New York City,United States,Consumer,0,2020-06-02,12,,Acquired,10.000
+1854,Stitch Fix,SF Bay Area,United States,Retail,0,2020-06-01,1400,0.180000,Post-IPO,79.000
+1855,MakeMyTrip,Gurugram,India,Travel,0,2020-06-01,350,0.100000,Post-IPO,548.000
+1856,CrowdStreet,Portland,United States,Real Estate,0,2020-06-01,24,0.220000,Series C,24.000
+1857,Brex,SF Bay Area,United States,Finance,0,2020-05-29,62,0.150000,Series C,732.000
+1858,Loftium,Seattle,United States,Real Estate,0,2020-05-29,32,0.600000,Series A,17.000
+1859,BookMyShow,Mumbai,India,Consumer,0,2020-05-28,270,0.180000,Unknown,224.000
+1860,TrueCar,Los Angeles,United States,Transportation,0,2020-05-28,219,0.300000,Post-IPO,340.000
+1861,StubHub,SF Bay Area,United States,Consumer,0,2020-05-28,200,,Acquired,19.000
+1862,Culture Amp,Melbourne,Australia,HR,0,2020-05-28,36,0.080000,Series E,157.000
+1863,The Sill,New York City,United States,Retail,0,2020-05-28,20,0.250000,Series A,7.000
+1864,Instructure,Salt Lake City,United States,Education,0,2020-05-27,150,0.120000,Acquired,89.000
+1865,Ebanx,Curitiba,Brazil,Finance,0,2020-05-27,62,0.080000,Unknown,30.000
+1866,Uber,Bengaluru,India,Transportation,0,2020-05-26,600,0.230000,Post-IPO,24700.000
+1867,Bluprint,Denver,United States,Education,0,2020-05-26,137,1.000000,Acquired,108.000
+1868,Acorns,Portland,United States,Finance,0,2020-05-26,50,,Unknown,207.000
+1869,CarDekho,Gurugram,India,Transportation,0,2020-05-25,200,,Series D,247.000
+1870,Teamwork,Cork,Ireland,Other,0,2020-05-22,21,,Unknown,
+1871,Cvent,Washington D.C.,United States,Marketing,0,2020-05-21,400,0.100000,Acquired,146.000
+1872,PickYourTrail,Chennai,India,Travel,0,2020-05-21,70,0.350000,Series A,3.000
+1873,Glitch,New York City,United States,Product,0,2020-05-21,18,0.360000,Series A,30.000
+1875,Ola,Bengaluru,India,Transportation,0,2020-05-20,1400,0.350000,Series J,3800.000
+1876,Samsara,SF Bay Area,United States,Logistics,0,2020-05-20,300,0.180000,Series F,530.000
+1877,Stay Alfred,Spokane,United States,Travel,0,2020-05-20,221,1.000000,Series B,62.000
+1878,SoFi,SF Bay Area,United States,Finance,0,2020-05-20,112,0.070000,Private Equity,2500.000
+1879,ShareChat,Bengaluru,India,Marketing,0,2020-05-20,101,0.250000,Series D,222.000
+1880,Intercom,SF Bay Area,United States,Support,0,2020-05-20,39,0.060000,Series D,240.000
+1881,Livspace,Bengaluru,India,Retail,0,2020-05-19,450,0.150000,Series D,157.000
+1882,Pollen,London,United Kingdom,Travel,0,2020-05-19,69,0.310000,Series B,88.000
+1883,Dotscience,London,United Kingdom,Product,0,2020-05-19,10,1.000000,Unknown,
+1885,Uber,SF Bay Area,United States,Transportation,0,2020-05-18,3000,0.130000,Post-IPO,24700.000
+1886,Agoda,Singapore,Singapore,Travel,0,2020-05-18,1500,0.250000,Acquired,
+1887,Swiggy,Bengaluru,India,Food,0,2020-05-18,1100,0.140000,Series I,1600.000
+1888,WeWork,New Delhi,India,Real Estate,0,2020-05-18,100,0.200000,Series H,19500.000
+1889,Rubrik,SF Bay Area,United States,Infrastructure,0,2020-05-18,57,,Series E,553.000
+1890,Intapp,SF Bay Area,United States,Legal,0,2020-05-18,45,0.050000,Private Equity,
+1892,Datera,SF Bay Area,United States,Infrastructure,0,2020-05-18,,0.100000,Series C,63.000
+1893,Magicbricks,Noida,India,Real Estate,0,2020-05-17,250,,Unknown,300.000
+1894,Zomato,Gurugram,India,Food,0,2020-05-15,520,0.130000,Series J,914.000
+1895,Lendingkart,Ahmedabad,India,Finance,0,2020-05-15,500,0.500000,Unknown,200.000
+1896,Lattice,SF Bay Area,United States,HR,0,2020-05-15,16,0.100000,Series C,49.000
+1897,Masse,New York City,United States,Retail,0,2020-05-15,,1.000000,Seed,3.000
+1898,Cruise,SF Bay Area,United States,Transportation,0,2020-05-14,150,0.080000,Acquired,5300.000
+1899,Quartz,New York City,United States,Media,0,2020-05-14,80,0.400000,Acquired,
+1900,Integral Ad Science,New York City,United States,Marketing,0,2020-05-14,70,0.100000,Acquired,116.000
+1901,Ridecell,SF Bay Area,United States,Transportation,0,2020-05-14,35,0.150000,Series B,73.000
+1902,Veem,SF Bay Area,United States,Finance,0,2020-05-14,30,,Unknown,69.000
+1905,Deliv,SF Bay Area,United States,Retail,0,2020-05-13,669,1.000000,Series C,80.000
+1906,Mercos,Joinville,Brazil,Sales,0,2020-05-13,51,0.400000,Unknown,2.000
+1907,Kickstarter,New York City,United States,Finance,0,2020-05-13,25,0.180000,Unknown,10.000
+1908,Intersect,Toronto,Canada,Product,0,2020-05-13,19,0.110000,Acquired,
+1909,Mode Analytics,SF Bay Area,United States,Data,0,2020-05-13,17,,Series C,46.000
+1911,WeFit,Hanoi,Vietnam,Fitness,0,2020-05-13,,1.000000,Seed,1.000
+1912,Zymergen,SF Bay Area,United States,Other,0,2020-05-13,,0.100000,Series C,574.000
+1913,Stone,Sao Paulo,Brazil,Finance,0,2020-05-12,1300,0.200000,Post-IPO,
+1914,Zeus Living,SF Bay Area,United States,Real Estate,0,2020-05-12,73,0.500000,Series B,79.000
+1915,Mixpanel,SF Bay Area,United States,Data,0,2020-05-12,65,0.190000,Series B,77.000
+1916,Hireology,Chicago,United States,Recruiting,0,2020-05-12,36,0.170000,Series D,52.000
+1917,Top Hat,Toronto,Canada,Education,0,2020-05-12,16,0.030000,Series D,104.000
+1920,Revolut,London,United Kingdom,Finance,0,2020-05-11,60,0.030000,Series D,837.000
+1921,Cadre,New York City,United States,Real Estate,0,2020-05-11,28,0.250000,Series C,133.000
+1922,N26,New York City,United States,Finance,0,2020-05-08,9,0.010000,Series D,782.000
+1923,Jump,New York City,United States,Transportation,0,2020-05-07,500,1.000000,Acquired,11.000
+1924,Glassdoor,SF Bay Area,United States,Recruiting,0,2020-05-07,300,0.300000,Acquired,204.000
+1925,Numbrs,Zurich,Switzerland,Finance,0,2020-05-07,62,0.500000,Series B,78.000
+1926,Flywire,Boston,United States,Finance,0,2020-05-07,60,0.120000,Series E,263.000
+1927,SalesLoft,Atlanta,United States,Sales,0,2020-05-07,55,,Series D,145.000
+1928,Tally,SF Bay Area,United States,Finance,0,2020-05-07,28,0.230000,Series C,92.000
+1929,Airy Rooms,Jakarta,Indonesia,Travel,0,2020-05-07,,1.000000,Unknown,
+1930,Uber,SF Bay Area,United States,Transportation,0,2020-05-06,3700,0.140000,Post-IPO,24700.000
+1931,Validity,Boston,United States,Data,0,2020-05-06,130,0.330000,Private Equity,
+1932,Flatiron School,New York City,United States,Education,0,2020-05-06,100,,Acquired,15.000
+1933,Rubicon Project,Los Angeles,United States,Marketing,0,2020-05-06,50,0.080000,Post-IPO,60.000
+1934,Segment,SF Bay Area,United States,Data,0,2020-05-06,50,0.100000,Series D,283.000
+1935,OPay,Lagos,Nigeria,Finance,0,2020-05-06,,0.700000,Series B,170.000
+1937,Airbnb,SF Bay Area,United States,Travel,0,2020-05-05,1900,0.250000,Private Equity,5400.000
+1938,Juul,SF Bay Area,United States,Consumer,0,2020-05-05,900,0.300000,Unknown,1500.000
+1939,Andela,New York City,United States,Recruiting,0,2020-05-05,135,0.100000,Series D,181.000
+1940,Stack Overflow,New York City,United States,Recruiting,0,2020-05-05,40,0.150000,Series D,68.000
+1941,Pipedrive,Tallinn,Estonia,Sales,0,2020-05-05,31,,Series C,90.000
+1942,Workable,Boston,United States,Recruiting,0,2020-05-05,25,0.100000,Series C,84.000
+1946,CureFit,Bengaluru,India,Fitness,0,2020-05-04,800,0.160000,Series D,404.000
+1947,Careem,Dubai,United Arab Emirates,Transportation,0,2020-05-04,536,0.310000,Acquired,771.000
+1948,Oriente,Hong Kong,Hong Kong,Finance,0,2020-05-04,400,0.200000,Series B,175.000
+1949,Veriff,Tallinn,Estonia,Security,0,2020-05-04,63,0.210000,Series A,7.000
+1950,Element AI,Montreal,Canada,Other,0,2020-05-04,62,0.150000,Series B,257.000
+1951,Deputy,Sydney,Australia,HR,0,2020-05-04,60,0.300000,Series B,106.000
+1952,Loopio,Toronto,Canada,Sales,0,2020-05-04,11,0.080000,Series A,11.000
+1953,Castlight Health,SF Bay Area,United States,Healthcare,0,2020-05-04,,0.130000,Post-IPO,184.000
+1955,Trax,Tel Aviv,Israel,Retail,0,2020-05-03,120,0.100000,Series D,386.000
+1956,LiveTiles,New York City,United States,Other,0,2020-05-03,50,,Post-IPO,46.000
+1957,OYO,London,United Kingdom,Travel,0,2020-05-01,150,,Series F,2400.000
+1958,Namely,New York City,United States,HR,0,2020-05-01,110,0.400000,Series E,217.000
+1959,Culture Trip,London,United Kingdom,Media,0,2020-05-01,95,0.320000,Series B,102.000
+1960,Sandbox VR,SF Bay Area,United States,Consumer,0,2020-05-01,80,0.800000,Series A,82.000
+1961,Virtudent,Boston,United States,Healthcare,0,2020-05-01,70,,Series A,10.000
+1962,Monese,Lisbon,Portugal,Finance,0,2020-05-01,35,,Unknown,80.000
+1963,TheSkimm,New York City,United States,Media,0,2020-05-01,26,0.200000,Series C,28.000
+1964,Automatic,SF Bay Area,United States,Transportation,0,2020-05-01,,1.000000,Acquired,24.000
+1966,Bullhorn,Boston,United States,Sales,0,2020-04-30,100,,Acquired,32.000
+1967,Care.com,Boston,United States,Consumer,0,2020-04-30,81,,Acquired,156.000
+1970,Fandom,SF Bay Area,United States,Media,0,2020-04-30,,0.140000,Series E,145.000
+1971,PicoBrew,Seattle,United States,Food,0,2020-04-30,,1.000000,Series A,15.000
+1972,Lyft,SF Bay Area,United States,Transportation,0,2020-04-29,982,0.170000,Post-IPO,4900.000
+1973,WeWork,SF Bay Area,United States,Real Estate,0,2020-04-29,300,,Series H,2250.000
+1974,Kayak / OpenTable,Stamford,United States,Travel,0,2020-04-29,160,0.080000,Acquired,229.000
+1975,Kitopi,New York City,United States,Food,0,2020-04-29,124,,Series B,89.000
+1976,Lime,SF Bay Area,United States,Transportation,0,2020-04-29,80,0.130000,Series D,765.000
+1977,Transfix,New York City,United States,Logistics,0,2020-04-29,24,0.100000,Series D,128.000
+1979,TripAdvisor,Boston,United States,Travel,0,2020-04-28,900,0.250000,Post-IPO,3.000
+1980,Renmoney,Lagos,Nigeria,Finance,0,2020-04-28,391,0.500000,Unknown,
+1981,Deliveroo,London,United Kingdom,Food,0,2020-04-28,367,0.150000,Series G,1500.000
+1982,App Annie,SF Bay Area,United States,Data,0,2020-04-28,80,0.180000,Unknown,156.000
+1983,OpenX,Los Angeles,United States,Marketing,0,2020-04-28,35,0.150000,Unknown,70.000
+1984,PayJoy,SF Bay Area,United States,Finance,0,2020-04-28,27,0.250000,Series B,71.000
+1985,Shipsi,Los Angeles,United States,Retail,0,2020-04-28,20,0.500000,Seed,2.000
+1987,Migo,SF Bay Area,United States,Finance,0,2020-04-28,,0.250000,Series B,37.000
+1988,Automation Anywhere,SF Bay Area,United States,Other,0,2020-04-27,260,0.100000,Series B,840.000
+1989,JetClosing,Seattle,United States,Real Estate,0,2020-04-27,20,0.200000,Series A,24.000
+1990,Qwick,Phoenix,United States,Recruiting,0,2020-04-27,,0.700000,Seed,4.000
+1991,OYO,Sao Paulo,Brazil,Travel,0,2020-04-25,500,,Series F,2400.000
+1992,Stoqo,Jakarta,Indonesia,Food,0,2020-04-25,250,1.000000,Series A,
+1993,Submittable,Missoula,United States,Other,0,2020-04-25,30,0.200000,Series B,17.000
+1994,Divergent 3D,Los Angeles,United States,Transportation,0,2020-04-24,57,0.360000,Series B,88.000
+1995,Ada Support,Toronto,Canada,Support,0,2020-04-24,36,0.230000,Series B,60.000
+1996,UPshow,Chicago,United States,Marketing,0,2020-04-24,19,0.300000,Series A,7.000
+1997,Lighter Capital,Seattle,United States,Finance,0,2020-04-24,18,0.220000,Series B,15.000
+1998,Horizn Studios,Berlin,Germany,Travel,0,2020-04-24,15,0.250000,Series B,30.000
+1999,Welkin Health,SF Bay Area,United States,Healthcare,0,2020-04-24,10,0.330000,Series B,29.000
+2000,Jiobit,Chicago,United States,Consumer,0,2020-04-24,6,0.210000,Unknown,12.000
+2001,TutorMundi,Sao Paulo,Brazil,Education,0,2020-04-24,4,1.000000,Series A,2.000
+2004,StockX,Detroit,United States,Retail,0,2020-04-23,100,0.120000,Series C,160.000
+2005,Zenefits,SF Bay Area,United States,HR,0,2020-04-23,87,0.150000,Series C,583.000
+2006,Sisense,New York City,United States,Data,0,2020-04-23,80,0.090000,Series F,274.000
+2007,Oscar Health,New York City,United States,Healthcare,0,2020-04-23,70,0.050000,Unknown,1300.000
+2008,Simon Data,New York City,United States,Marketing,0,2020-04-23,6,,Series C,68.000
+2009,Convoy,Seattle,United States,Logistics,0,2020-04-23,,0.010000,Series D,665.000
+2012,Magic Leap,Miami,United States,Consumer,0,2020-04-22,1000,0.500000,Series E,2600.000
+2013,When I Work,Minneapolis,United States,HR,0,2020-04-22,55,0.350000,Series B,24.000
+2014,Ike,SF Bay Area,United States,Transportation,0,2020-04-22,10,0.140000,Series A,52.000
+2015,Airy Rooms,Jakarta,Indonesia,Travel,0,2020-04-22,,0.700000,Unknown,
+2018,Nearmap,Sydney,Australia,Construction,0,2020-04-22,,0.100000,Post-IPO,15.000
+2019,Swiggy,Bengaluru,India,Food,0,2020-04-21,800,,Series I,1600.000
+2020,Paytm,New Delhi,India,Finance,0,2020-04-21,500,,Unknown,2200.000
+2021,Lending Club,SF Bay Area,United States,Finance,0,2020-04-21,460,0.300000,Post-IPO,392.000
+2022,Houzz,SF Bay Area,United States,Consumer,0,2020-04-21,155,0.100000,Series E,613.000
+2023,Casper,New York City,United States,Retail,0,2020-04-21,78,0.210000,Post-IPO,339.000
+2024,RealSelf,Seattle,United States,Healthcare,0,2020-04-21,40,0.130000,Series B,42.000
+2025,Freshbooks,Toronto,Canada,Finance,0,2020-04-21,38,0.090000,Series B,75.000
+2026,Patreon,SF Bay Area,United States,Media,0,2020-04-21,30,0.130000,Series D,165.000
+2027,Lambda School,SF Bay Area,United States,Education,0,2020-04-21,19,,Series B,48.000
+2028,Politico / Protocol,Washington D.C.,United States,Media,0,2020-04-21,13,,Unknown,
+2029,Bringg,Tel Aviv,Israel,Logistics,0,2020-04-21,10,0.100000,Series D,84.000
+2030,Klook,Hong Kong,Hong Kong,Travel,0,2020-04-20,300,0.150000,Series D,521.000
+2031,ConsenSys,New York City,United States,Crypto,0,2020-04-20,91,0.140000,Unknown,10.000
+2032,GumGum,Los Angeles,United States,Marketing,0,2020-04-20,90,0.250000,Series D,58.000
+2033,Kueski,Guadalajara,Mexico,Finance,0,2020-04-20,90,0.300000,Series B,38.000
+2034,Movidesk,Blumenau,Brazil,Support,0,2020-04-20,33,0.250000,Seed,1.000
+2035,Zum,SF Bay Area,United States,Transportation,0,2020-04-20,28,,Series C,71.000
+2036,Komodo Health,SF Bay Area,United States,Healthcare,0,2020-04-20,23,0.090000,Series C,50.000
+2037,Forward,SF Bay Area,United States,Healthcare,0,2020-04-20,10,0.030000,Series C,100.000
+2038,Hipcamp,SF Bay Area,United States,Travel,0,2020-04-20,,0.600000,Series B,40.500
+2039,Motif Investing,SF Bay Area,United States,Finance,0,2020-04-18,,1.000000,Series E,126.000
+2040,BlackBuck,Bengaluru,India,Logistics,0,2020-04-17,200,,Series D,293.000
+2041,ContaAzul,Joinville,Brazil,Education,0,2020-04-17,140,0.350000,Series D,37.000
+2042,Greenhouse Software,New York City,United States,Recruiting,0,2020-04-17,120,0.280000,Series D,110.000
+2043,QuintoAndar,Sao Paulo,Brazil,Real Estate,0,2020-04-17,88,0.080000,Series D,335.000
+2044,Loft,Sao Paulo,Brazil,Real Estate,0,2020-04-17,47,0.100000,Series C,263.000
+2045,Zilingo,Singapore,Singapore,Retail,0,2020-04-17,44,0.050000,Series D,307.000
+2046,Labster,Copenhagen,Denmark,Education,0,2020-04-17,40,,Series B,34.000
+2047,Sweetgreen,Los Angeles,United States,Food,0,2020-04-17,35,0.100000,Series I,478.000
+2048,People.ai,SF Bay Area,United States,Marketing,0,2020-04-17,30,0.180000,Series C,100.000
+2049,Tor,Boston,United States,Security,0,2020-04-17,13,0.370000,Unknown,1.000
+2050,BitGo,SF Bay Area,United States,Crypto,0,2020-04-17,,0.120000,Series B,69.000
+2051,Dispatch,Boston,United States,Other,0,2020-04-17,,0.380000,Series A,18.000
+2054,CarGurus,Boston,United States,Transportation,0,2020-04-16,130,0.130000,Post-IPO,1.000
+2055,Funding Societies,Singapore,Singapore,Finance,0,2020-04-16,65,0.180000,Series B,42.000
+2056,CleverTap,Mumbai,India,Marketing,0,2020-04-16,60,0.200000,Series C,76.000
+2061,Purse,SF Bay Area,United States,Crypto,0,2020-04-16,,1.000000,Seed,1.000
+2063,Opendoor,SF Bay Area,United States,Real Estate,0,2020-04-15,600,0.350000,Series E,1500.000
+2064,GoPro,SF Bay Area,United States,Consumer,0,2020-04-15,200,0.200000,Post-IPO,288.000
+2065,Shop101,Mumbai,India,Retail,0,2020-04-15,200,0.400000,Series C,19.000
+2066,Zume,SF Bay Area,United States,Food,0,2020-04-15,200,0.670000,Unknown,423.000
+2067,Carta,SF Bay Area,United States,Finance,0,2020-04-15,161,0.160000,Series E,447.000
+2068,Akulaku,Jakarta,Indonesia,Finance,0,2020-04-15,100,,Series D,160.000
+2069,Parsable,SF Bay Area,United States,HR,0,2020-04-15,40,0.250000,Series C,72.000
+2070,Kodiak Robotics,SF Bay Area,United States,Transportation,0,2020-04-15,15,0.200000,Series A,40.000
+2071,Tulip Retail,Toronto,Canada,Retail,0,2020-04-15,14,,Series B,51.000
+2072,Trove Recommerce,SF Bay Area,United States,Retail,0,2020-04-15,13,,Series C,34.000
+2073,Dude Solutions,Raleigh,United States,Other,0,2020-04-15,,0.200000,Acquired,100.000
+2074,SweetEscape,Jakarta,Indonesia,Consumer,0,2020-04-15,,0.300000,Series A,7.000
+2076,The RealReal,SF Bay Area,United States,Retail,0,2020-04-14,235,0.100000,Post-IPO,358.000
+2077,TouchBistro,Toronto,Canada,Food,0,2020-04-14,131,0.230000,Series E,224.000
+2078,Envoy,SF Bay Area,United States,HR,0,2020-04-14,58,0.300000,Series B,59.000
+2079,VSCO,SF Bay Area,United States,Consumer,0,2020-04-14,45,0.350000,Series B,90.000
+2080,Skillz,SF Bay Area,United States,Consumer,0,2020-04-14,21,,Series D,132.000
+2081,DataStax,SF Bay Area,United States,Data,0,2020-04-14,15,,Series E,190.000
+2082,Xerpa,Sao Paulo,Brazil,HR,0,2020-04-14,10,,Unknown,5.000
+2085,Groupon,Chicago,United States,Retail,0,2020-04-13,2800,0.440000,Post-IPO,1400.000
+2086,Zoox,SF Bay Area,United States,Transportation,0,2020-04-13,100,0.100000,Series B,955.000
+2087,Neon,Sao Paulo,Brazil,Finance,0,2020-04-13,70,0.100000,Series B,120.000
+2088,EasyPost,SF Bay Area,United States,Logistics,0,2020-04-13,50,0.250000,Series A,12.000
+2089,Clearbanc,Toronto,Canada,Finance,0,2020-04-13,17,0.080000,Series B,119.000
+2090,Meow Wolf,Santa Fe,United States,Media,0,2020-04-10,201,,Unknown,185.000
+2091,Frontdesk,Milwaukee,United States,Travel,0,2020-04-10,35,0.160000,Unknown,3.000
+2092,BeeTech,Sao Paulo,Brazil,Finance,0,2020-04-10,30,,Series B,14.000
+2093,Built In,Chicago,United States,Recruiting,0,2020-04-10,28,,Series C,29.000
+2094,NuoDB,Boston,United States,Data,0,2020-04-10,20,0.290000,Unknown,85.000
+2095,Rhumbix,SF Bay Area,United States,Construction,0,2020-04-10,16,0.270000,Series B,35.000
+2096,Atsu,Seattle,United States,Infrastructure,0,2020-04-10,6,1.000000,Unknown,1.000
+2097,Geekwire,Seattle,United States,Media,0,2020-04-10,5,0.310000,Unknown,
+2099,Yelp,SF Bay Area,United States,Consumer,0,2020-04-09,1000,0.170000,Post-IPO,56.000
+2100,Monzo,Las Vegas,United States,Finance,0,2020-04-09,165,,Series F,324.000
+2101,OneTrust,Atlanta,United States,Legal,0,2020-04-09,150,0.100000,Series B,410.000
+2102,Omie,Sao Paulo,Brazil,Finance,0,2020-04-09,136,0.310000,Series B,26.000
+2103,Domo,Salt Lake City,United States,Data,0,2020-04-09,90,0.100000,Post-IPO,689.000
+2104,Matterport,SF Bay Area,United States,Data,0,2020-04-09,90,0.340000,Series D,114.000
+2105,Clinc,Ann Arbor,United States,Support,0,2020-04-09,40,0.320000,Series B,59.000
+2106,Mejuri,Toronto,Canada,Retail,0,2020-04-09,36,0.150000,Series B,28.000
+2107,Code42,Minneapolis,United States,Data,0,2020-04-09,25,0.050000,Series B,137.500
+2108,Lighthouse Labs,Toronto,Canada,Education,0,2020-04-09,14,0.070000,Unknown,
+2109,LoopMe,London,United Kingdom,Marketing,0,2020-04-09,8,0.040000,Unknown,32.000
+2111,Elliptic,London,United Kingdom,Crypto,0,2020-04-09,,0.300000,Series B,40.000
+2113,Eventbrite,SF Bay Area,United States,Consumer,0,2020-04-08,500,0.450000,Post-IPO,332.000
+2114,Meesho,Bengaluru,India,Retail,0,2020-04-08,200,0.280000,Series D,215.000
+2115,Scoop,SF Bay Area,United States,Transportation,0,2020-04-08,92,0.330000,Series C,95.000
+2116,Unison,SF Bay Area,United States,Finance,0,2020-04-08,89,0.450000,Series B,40.000
+2117,Lever,SF Bay Area,United States,Recruiting,0,2020-04-08,86,0.400000,Series C,72.000
+2118,Unbabel,Lisbon,Portugal,Support,0,2020-04-08,80,0.350000,Series C,91.000
+2119,Button,New York City,United States,Marketing,0,2020-04-08,48,0.350000,Series C,64.000
+2120,Eden / Managed By Q,New York City,United States,Real Estate,0,2020-04-08,40,0.400000,Series B,40.000
+2121,Quantcast,SF Bay Area,United States,Marketing,0,2020-04-08,30,0.050000,Series C,65.000
+2122,BVAccel,San Diego,United States,Marketing,0,2020-04-08,25,0.250000,Unknown,
+2123,VideoAmp,Los Angeles,United States,Marketing,0,2020-04-08,21,0.100000,Series C,106.000
+2124,Kenoby,Sao Paulo,Brazil,Recruiting,0,2020-04-08,18,0.160000,Unknown,23.000
+2125,Connected,Toronto,Canada,Product,0,2020-04-08,17,0.100000,Unknown,
+2126,GetNinjas,Sao Paulo,Brazil,Consumer,0,2020-04-08,11,0.100000,Series B,16.000
+2127,Spyce,Boston,United States,Food,0,2020-04-08,4,0.120000,Series A,26.000
+2128,Creditas,Sao Paulo,Brazil,Finance,0,2020-04-08,,0.060000,Series D,314.000
+2130,RedDoorz,Singapore,Singapore,Travel,0,2020-04-08,,0.100000,Series C,134.000
+2133,Zola,New York City,United States,Retail,0,2020-04-08,,0.200000,Series D,140.000
+2134,Toast,Boston,United States,Food,0,2020-04-07,1300,0.500000,Series F,902.000
+2135,ezCater,Boston,United States,Food,0,2020-04-07,400,0.440000,Series D,319.000
+2136,Sage Therapeutics,Boston,United States,Healthcare,0,2020-04-07,340,0.530000,Post-IPO,438.000
+2137,Redfin,Seattle,United States,Real Estate,0,2020-04-07,236,0.070000,Post-IPO,319.000
+2138,Branch Metrics,SF Bay Area,United States,Marketing,0,2020-04-07,100,0.200000,Series E,367.000
+2139,Newfront Insurance,SF Bay Area,United States,Finance,0,2020-04-07,94,,Unknown,
+2140,Ibotta,Denver,United States,Retail,0,2020-04-07,87,0.150000,Series D,85.000
+2141,Virta Health,SF Bay Area,United States,Healthcare,0,2020-04-07,65,,Series C,175.000
+2142,Away,New York City,United States,Retail,0,2020-04-07,60,0.100000,Series D,181.000
+2143,MediaMath,New York City,United States,Marketing,0,2020-04-07,53,0.080000,Private Equity,607.000
+2144,Group Nine Media,New York City,United States,Media,0,2020-04-07,50,0.070000,Unknown,190.000
+2145,Payfactors,Boston,United States,HR,0,2020-04-07,46,,Unknown,
+2146,Nav,Salt Lake City,United States,Finance,0,2020-04-07,30,,Series C,99.000
+2149,Metromile,SF Bay Area,United States,Finance,0,2020-04-06,100,0.330000,Series E,293.000
+2150,Rock Content,Belo Horizonte,Brazil,Marketing,0,2020-04-06,100,0.200000,Series A,0.700
+2151,BounceX,New York City,United States,Marketing,0,2020-04-06,77,0.200000,Series B,75.000
+2152,C6 Bank,Sao Paulo,Brazil,Finance,0,2020-04-06,60,0.060000,Unknown,
+2153,Wordstream,Boston,United States,Marketing,0,2020-04-06,26,0.100000,Acquired,28.000
+2154,Cogito,Boston,United States,Support,0,2020-04-06,24,0.140000,Series C,92.000
+2155,BusBud,Montreal,Canada,Transportation,0,2020-04-06,23,0.320000,Series B,21.000
+2156,Borrowell,Toronto,Canada,Finance,0,2020-04-06,15,0.200000,Series B,72.000
+2157,PerkSpot,Chicago,United States,HR,0,2020-04-06,10,0.100000,Private Equity,50.000
+2161,Astra,SF Bay Area,United States,Aerospace,0,2020-04-05,40,0.250000,Unknown,100.000
+2162,Iflix,Kuala Lumpur,Malaysia,Consumer,0,2020-04-04,50,0.120000,Unknown,348.000
+2163,Gympass,Sao Paulo,Brazil,Fitness,0,2020-04-03,467,0.330000,Series D,300.000
+2164,Sojern,SF Bay Area,United States,Marketing,0,2020-04-03,300,0.500000,Series D,162.000
+2165,MaxMilhas,Belo Horizonte,Brazil,Travel,0,2020-04-03,167,0.420000,Unknown,
+2166,Minted,SF Bay Area,United States,Retail,0,2020-04-03,147,0.370000,Series E,297.000
+2167,Velodyne Lidar,SF Bay Area,United States,Transportation,0,2020-04-03,140,,Unknown,225.000
+2168,Zoox,SF Bay Area,United States,Transportation,0,2020-04-03,120,,Series B,955.000
+2169,Traveloka,Jakarta,Indonesia,Travel,0,2020-04-03,100,0.100000,Unknown,
+2170,Arrive Logistics,Austin,United States,Logistics,0,2020-04-03,75,0.070000,Series B,35.000
+2171,Salsify,Boston,United States,Retail,0,2020-04-03,60,0.130000,Series D,97.000
+2172,Jetty,New York City,United States,Finance,0,2020-04-03,35,0.400000,Series B,40.000
+2173,D2iQ,SF Bay Area,United States,Infrastructure,0,2020-04-03,34,0.130000,Series D,247.000
+2174,Bustle Digital Group,New York City,United States,Media,0,2020-04-03,24,0.080000,Series E,80.000
+2175,Bustle Digital Group,New York City,United States,Media,0,2020-04-03,19,,Series E,80.000
+2176,Opencare,Toronto,Canada,Healthcare,0,2020-04-03,18,0.250000,Series A,24.000
+2177,Anagram,Los Angeles,United States,Healthcare,0,2020-04-03,17,,Series A,14.000
+2178,G/O Media Group,New York City,United States,Media,0,2020-04-03,14,0.050000,Unknown,
+2179,DSCO,Salt Lake City,United States,Retail,0,2020-04-03,12,,Series A,4.000
+2180,Tripbam,Dallas,United States,Travel,0,2020-04-03,10,0.250000,Unknown,
+2181,Avantage Entertainment,Minneapolis,United States,Media,0,2020-04-03,5,0.200000,Unknown,
+2187,The Wing,New York City,United States,Real Estate,0,2020-04-03,,0.500000,Series C,117.000
+2188,MindBody,San Luis Obispo,United States,Fitness,0,2020-04-02,700,0.350000,Post-IPO,114.000
+2189,Katerra,SF Bay Area,United States,Construction,0,2020-04-02,240,0.030000,Series D,1200.000
+2190,Ritual,Toronto,Canada,Food,0,2020-04-02,196,0.540000,Series C,112.000
+2191,ClassPass,New York City,United States,Fitness,0,2020-04-02,154,0.220000,Series E,549.000
+2192,eGym,Munich,Germany,Fitness,0,2020-04-02,100,0.250000,Series D,109.000
+2193,Voi,Stockholm,Sweden,Transportation,0,2020-04-02,100,,Series B,167.000
+2194,Industrious,New York City,United States,Real Estate,0,2020-04-02,90,0.200000,Series D,222.000
+2195,1stdibs,New York City,United States,Retail,0,2020-04-02,70,0.170000,Series D,253.000
+2196,ThirdLove,SF Bay Area,United States,Retail,0,2020-04-02,65,0.300000,Series B,68.000
+2197,Latch,New York City,United States,Security,0,2020-04-02,60,,Series B,152.000
+2198,The Predictive Index,Boston,United States,HR,0,2020-04-02,59,0.250000,Acquired,65.000
+2199,Shuttl,New Delhi,India,Transportation,0,2020-04-02,40,,Series C,122.000
+2200,Jobcase,Boston,United States,Recruiting,0,2020-04-02,39,0.200000,Private Equity,118.000
+2201,Copper,SF Bay Area,United States,Marketing,0,2020-04-02,35,,Series C,102.000
+2202,Dynamic Signal,SF Bay Area,United States,HR,0,2020-04-02,35,0.190000,Series E,114.000
+2203,FiscalNote,Washington D.C.,United States,Media,0,2020-04-02,30,,Series D,50.000
+2204,Sauce Labs,SF Bay Area,United States,Infrastructure,0,2020-04-02,30,0.150000,Unknown,151.000
+2205,Humu,SF Bay Area,United States,HR,0,2020-04-02,26,,Series B,40.000
+2206,TripleLift,New York City,United States,Marketing,0,2020-04-02,23,0.070000,Series B,16.000
+2207,Coding Dojo,Seattle,United States,Education,0,2020-04-02,7,0.070000,Unknown,2.000
+2208,Instamojo,Bengaluru,India,Finance,0,2020-04-02,6,0.060000,Unknown,8.000
+2209,Synergysuite,Salt Lake City,United States,Food,0,2020-04-02,5,0.070000,Series A,6.000
+2210,Atlanta Tech Village,Atlanta,United States,Real Estate,0,2020-04-02,,0.500000,Unknown,
+2213,The Modist,Dubai,United Arab Emirates,Retail,0,2020-04-02,,1.000000,Unknown,
+2215,Booksy,SF Bay Area,United States,Consumer,0,2020-04-01,200,,Series B,48.000
+2216,Flymya,Yangon,Myanmar,Travel,0,2020-04-01,200,0.330000,Unknown,
+2217,PatientPop,Los Angeles,United States,Healthcare,0,2020-04-01,100,0.200000,Series B,75.000
+2218,Showpad,Chicago,United States,Marketing,0,2020-04-01,52,0.120000,Series D,159.000
+2219,Highsnobiety,Berlin,Germany,Media,0,2020-04-01,51,0.250000,Series A,8.500
+2220,Earnin,SF Bay Area,United States,Finance,0,2020-04-01,50,0.200000,Series C,190.000
+2221,Wonolo,SF Bay Area,United States,Recruiting,0,2020-04-01,46,0.130000,Series C,52.000
+2222,Acko,Mumbai,India,Finance,0,2020-04-01,45,0.090000,Unknown,143.000
+2223,Moovel,Portland,United States,Transportation,0,2020-04-01,28,0.370000,Unknown,
+2224,Aqua Security,Tel Aviv,Israel,Security,0,2020-04-01,24,0.090000,Series C,100.000
+2225,Crayon,Boston,United States,Marketing,0,2020-04-01,20,0.200000,Series A,16.000
+2226,Pana,Denver,United States,Travel,0,2020-04-01,18,,Series A,11.000
+2227,Sensibill,Toronto,Canada,Finance,0,2020-04-01,17,0.200000,Series B,50.000
+2228,Usermind,Seattle,United States,Marketing,0,2020-04-01,15,0.250000,Series C,46.000
+2229,Incredible Health,SF Bay Area,United States,Healthcare,0,2020-04-01,9,0.400000,Series A,15.000
+2232,Le Tote,SF Bay Area,United States,Retail,0,2020-04-01,,0.500000,Series C,62.000
+2234,Pebblepost,New York City,United States,Marketing,0,2020-04-01,,0.600000,Series C,81.000
+2235,WhyHotel,Washington D.C.,United States,Travel,0,2020-04-01,,0.500000,Series B,33.000
+2236,KeepTruckin,SF Bay Area,United States,Logistics,0,2020-03-31,349,0.180000,Series D,227.000
+2237,AdRoll,Salt Lake City,United States,Marketing,0,2020-03-31,210,0.300000,Series C,89.000
+2238,Rover,Seattle,United States,Consumer,0,2020-03-31,194,0.410000,Series G,310.000
+2239,Turo,SF Bay Area,United States,Transportation,0,2020-03-31,108,0.300000,Series E,467.000
+2240,uShip,Austin,United States,Logistics,0,2020-03-31,65,0.370000,Series D,69.000
+2241,SkySlope,Sacramento,United States,Real Estate,0,2020-03-31,50,0.250000,Acquired,
+2242,Siteimprove,Minneapolis,United States,Marketing,0,2020-03-31,40,,Unknown,55.000
+2243,AngelList,SF Bay Area,United States,Recruiting,0,2020-03-31,20,,Series B,26.000
+2244,Zenoti,Seattle,United States,Fitness,0,2020-03-31,17,0.040000,Series C,91.000
+2245,DialSource,Sacramento,United States,Marketing,0,2020-03-31,5,0.140000,Series B,26.000
+2248,Domio,New York City,United States,Travel,0,2020-03-31,,0.300000,Series B,116.000
+2249,Kazoo,Austin,United States,HR,0,2020-03-31,,0.350000,Series A,8.000
+2252,Thumbtack,SF Bay Area,United States,Consumer,0,2020-03-30,250,0.300000,Series F,423.000
+2253,RigUp,Austin,United States,Energy,0,2020-03-30,120,0.250000,Series D,423.000
+2254,FabHotels,New Delhi,India,Travel,0,2020-03-30,80,0.200000,Series B,48.000
+2255,Hibob,Tel Aviv,Israel,HR,0,2020-03-30,70,0.300000,Series A,45.000
+2256,PeerStreet,Los Angeles,United States,Finance,0,2020-03-30,51,0.300000,Series C,110.000
+2257,Maven,Seattle,United States,Media,0,2020-03-30,31,0.090000,Post-IPO,77.000
+2258,Blume Global,SF Bay Area,United States,Logistics,0,2020-03-30,30,0.100000,Unknown,
+2259,Catalant,Boston,United States,Other,0,2020-03-30,30,,Series E,110.000
+2260,Starship Technologies,Tallinn,Estonia,Transportation,0,2020-03-30,30,,Series A,82.000
+2261,Loftsmart,New York City,United States,Real Estate,0,2020-03-30,25,0.750000,Series A,18.000
+2262,Caliva,SF Bay Area,United States,Retail,0,2020-03-30,20,,Series A,75.000
+2263,Iris Nova,New York City,United States,Food,0,2020-03-30,9,0.500000,Seed,15.000
+2265,ZipRecruiter,Los Angeles,United States,Recruiting,0,2020-03-29,400,0.390000,Series B,219.000
+2266,Amplero,Seattle,United States,Marketing,0,2020-03-29,17,1.000000,Series B,25.000
+2267,Polarr,SF Bay Area,United States,Consumer,0,2020-03-29,10,,Series A,13.000
+2268,TravelTriangle,Gurugram,India,Travel,0,2020-03-28,250,0.500000,Series D,47.000
+2269,WeWork,New York City,United States,Real Estate,0,2020-03-28,250,,Series H,2250.000
+2271,OneWeb,London,United Kingdom,Aerospace,0,2020-03-27,451,0.850000,Unknown,3000.000
+2272,Bird,Los Angeles,United States,Transportation,0,2020-03-27,406,0.300000,Series D,623.000
+2273,HOOQ,Singapore,Singapore,Consumer,0,2020-03-27,250,1.000000,Unknown,95.000
+2274,Everlane,SF Bay Area,United States,Retail,0,2020-03-27,227,,Unknown,18.000
+2275,DataRobot,Boston,United States,Data,0,2020-03-27,200,,Series E,430.000
+2276,Restaurant365,Los Angeles,United States,Food,0,2020-03-27,175,,Series C,127.000
+2277,Blueground,New York City,United States,Real Estate,0,2020-03-27,130,0.250000,Series B,77.000
+2278,Knotel,New York City,United States,Real Estate,0,2020-03-27,127,0.300000,Series C,560.000
+2279,Getaround,SF Bay Area,United States,Transportation,0,2020-03-27,100,0.250000,Series D,403.000
+2280,Zipcar,Boston,United States,Transportation,0,2020-03-27,100,0.200000,Acquired,107.000
+2281,Mogo,Vancouver,Canada,Finance,0,2020-03-27,78,0.300000,Post-IPO,201.000
+2282,DISCO,Austin,United States,Legal,0,2020-03-27,75,,Series E,133.000
+2283,Raken,San Diego,United States,Construction,0,2020-03-27,60,,Series A,12.000
+2284,Bench,Vancouver,Canada,Finance,0,2020-03-27,47,0.100000,Series B,49.000
+2285,Loft,Sao Paulo,Brazil,Real Estate,0,2020-03-27,47,,Series C,263.000
+2286,Oh My Green,SF Bay Area,United States,Food,0,2020-03-27,40,,Seed,20.000
+2287,Bevi,Boston,United States,Food,0,2020-03-27,30,0.200000,Series C,60.000
+2288,Textio,Seattle,United States,Recruiting,0,2020-03-27,30,0.200000,Unknown,41.000
+2289,Opal,Portland,United States,Marketing,0,2020-03-27,20,,Series B,25.000
+2290,ThirdLove,New York City,United States,Retail,0,2020-03-27,10,,Series B,68.000
+2294,B8ta,SF Bay Area,United States,Retail,0,2020-03-26,250,0.500000,Series C,88.000
+2295,Fareportal,Gurugram,India,Travel,0,2020-03-26,200,,Unknown,
+2296,Puppet,Portland,United States,Infrastructure,0,2020-03-26,50,0.100000,Series F,149.000
+2297,Ecobee,Toronto,Canada,Energy,0,2020-03-26,47,0.100000,Series C,149.000
+2298,Passport,Charlotte,United States,Transportation,0,2020-03-26,44,,Series D,123.000
+2299,Peerspace,SF Bay Area,United States,Real Estate,0,2020-03-26,41,0.750000,Series B,34.000
+2300,GoSpotCheck,Denver,United States,Retail,0,2020-03-26,23,0.200000,Series B,47.000
+2301,Consider.co,SF Bay Area,United States,Other,0,2020-03-26,13,1.000000,Seed,5.000
+2302,Nativo,Los Angeles,United States,Marketing,0,2020-03-26,,0.400000,Series B,35.000
+2303,TripActions,SF Bay Area,United States,Travel,0,2020-03-25,300,0.250000,Series D,981.000
+2304,Lyric,SF Bay Area,United States,Real Estate,0,2020-03-25,100,,Series B,179.100
+2305,Rangle,Toronto,Canada,Product,0,2020-03-25,78,0.300000,Unknown,
+2306,O'Reilly Media,SF Bay Area,United States,Media,0,2020-03-25,75,0.150000,Unknown,
+2307,WanderJaunt,SF Bay Area,United States,Travel,0,2020-03-25,56,0.230000,Series B,26.000
+2308,OutboundEngine,Austin,United States,Marketing,0,2020-03-25,52,0.280000,Series C,48.000
+2309,Wonderschool,SF Bay Area,United States,Education,0,2020-03-25,50,0.750000,Series A,24.000
+2310,Overtime,New York City,United States,Media,0,2020-03-25,30,0.230000,Series B,35.000
+2311,Jama,Portland,United States,Product,0,2020-03-25,12,0.050000,Unknown,233.000
+2312,Element Analytics,SF Bay Area,United States,Data,0,2020-03-25,10,,Series A,22.000
+2314,Clutter,Los Angeles,United States,Consumer,0,2020-03-25,,0.300000,Series D,296.000
+2315,Divvy Homes,SF Bay Area,United States,Real Estate,0,2020-03-25,,0.080000,Series B,180.000
+2317,Sonder,SF Bay Area,United States,Travel,0,2020-03-24,400,0.330000,Series D,359.000
+2318,Takl,Nashville,United States,Consumer,0,2020-03-24,130,,Unknown,
+2319,Foodsby,Minneapolis,United States,Food,0,2020-03-24,87,0.670000,Series B,20.000
+2320,Zeus Living,SF Bay Area,United States,Real Estate,0,2020-03-24,80,0.300000,Series B,79.000
+2321,TravelBank,SF Bay Area,United States,Travel,0,2020-03-24,20,,Series B,35.000
+2322,Flowr,Toronto,Canada,Retail,0,2020-03-24,,0.250000,Unknown,
+2323,Peerfit,Tampa Bay,United States,HR,0,2020-03-24,,0.400000,Unknown,47.000
+2325,Compass,New York City,United States,Real Estate,0,2020-03-23,375,0.150000,Series G,1600.000
+2326,Convene,New York City,United States,Real Estate,0,2020-03-23,150,0.180000,Series D,280.000
+2327,Leafly,Seattle,United States,Retail,0,2020-03-23,91,0.500000,Acquired,2.000
+2328,The Guild,Austin,United States,Travel,0,2020-03-23,38,0.220000,Series B,36.000
+2329,Drip,Salt Lake City,United States,Marketing,0,2020-03-23,20,,Acquired,0.000
+2330,GrayMeta,Los Angeles,United States,Data,0,2020-03-23,20,0.400000,Unknown,7.000
+2331,Triplebyte,SF Bay Area,United States,Recruiting,0,2020-03-23,15,0.170000,Series B,48.000
+2332,Ladder Life,SF Bay Area,United States,Finance,0,2020-03-23,13,0.250000,Series C,94.000
+2333,Cabin,SF Bay Area,United States,Travel,0,2020-03-23,,0.200000,Seed,3.000
+2334,Eight Sleep,New York City,United States,Retail,0,2020-03-23,,0.200000,Series C,70.000
+2336,Flywheel Sports,New York City,United States,Fitness,0,2020-03-20,784,0.980000,Acquired,120.000
+2337,Peek,Salt Lake City,United States,Travel,0,2020-03-20,45,,Series B,39.000
+2338,CTO.ai,Vancouver,Canada,Infrastructure,0,2020-03-20,30,0.500000,Seed,7.000
+2339,Yonder,Austin,United States,Media,0,2020-03-20,18,,Series A,16.000
+2340,Service,Los Angeles,United States,Travel,0,2020-03-20,,1.000000,Seed,5.000
+2342,Bounce,Bengaluru,India,Transportation,0,2020-03-19,120,,Series D,214.000
+2343,Ejento,SF Bay Area,United States,Recruiting,0,2020-03-19,84,1.000000,Unknown,
+2344,Remote Year,Chicago,United States,Travel,0,2020-03-19,50,0.500000,Series B,17.000
+2345,Lola,Boston,United States,Travel,0,2020-03-19,34,,Series C,81.000
+2347,Popin,New York City,United States,Fitness,0,2020-03-19,,1.000000,Unknown,13.000
+2349,Flytedesk,Boulder,United States,Marketing,0,2020-03-18,4,0.200000,Seed,4.000
+2350,Inspirato,Denver,United States,Travel,0,2020-03-16,130,0.220000,Series C,79.000
+2351,Help.com,Austin,United States,Support,0,2020-03-16,16,1.000000,Seed,6.000
+2352,Service,Los Angeles,United States,Travel,0,2020-03-16,,1.000000,Seed,5.100
+2353,HopSkipDrive,Los Angeles,United States,Transportation,0,2020-03-13,8,0.100000,Unknown,45.000
+2354,Panda Squad,SF Bay Area,United States,Consumer,0,2020-03-13,6,0.750000,Seed,1.000
+2355,Tamara Mellon,Los Angeles,United States,Retail,0,2020-03-12,20,0.400000,Series C,90.000
+2356,EasyPost,Salt Lake City,United States,Logistics,0,2020-03-11,75,,Series A,12.000
+2357,Blackbaud,Charleston,United States,Other,0,,500,0.140000,Post-IPO,
